@@ -277,7 +277,7 @@ body::after{
    so nothing is ever clipped while the wall keeps a steady optical rhythm. */
 .logo-wall{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
   gap:clamp(18px,2.6vw,34px) clamp(22px,3.4vw,48px);margin-top:clamp(32px,4vw,58px)}
-.logo-cell{flex:0 0 clamp(116px,13.5vw,168px);height:clamp(50px,6.2vw,72px);display:flex;align-items:center;justify-content:center}
+.logo-cell{flex:0 0 clamp(116px,13.5vw,168px);height:clamp(46px,5.4vw,58px);display:flex;align-items:center;justify-content:center}
 .logo-cell img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;
   opacity:.85;transition:opacity .35s var(--ease),transform .35s var(--ease)}
 .logo-cell:hover img{opacity:1;transform:translateY(-2px)}
@@ -460,7 +460,7 @@ body.is-locked{overflow:hidden}
   .cue{display:none}
   .ticker__track{gap:22px}
   .ticker__track span{font-size:.7rem}
-  .logo-cell{flex:0 0 30%;height:42px}
+  .logo-cell{flex:0 0 30%;height:36px}
   .logo-wall{gap:20px 16px;margin-top:30px}
   .section__title{letter-spacing:-.04em}
   .form{padding:22px 18px}
