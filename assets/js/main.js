@@ -303,15 +303,15 @@
     });
 
   /* ---------------- clients ---------------- */
-  const track = $('#logoTrack');
+  const logoTrack = $('#logoTrack');
   fetch('data/clients.json', { cache: 'no-cache' })
     .then(r => r.json())
     .then(d => {
       const tiles = (d.clients || []).map(c =>
         `<div class="logo-tile"><img src="assets/img/clients/${c.file}" alt="${c.name}" loading="lazy" decoding="async"></div>`).join('');
-      track.innerHTML = tiles + tiles;  /* duplicated for seamless loop */
+      logoTrack.innerHTML = tiles + tiles;  /* duplicated for seamless loop */
     })
-    .catch(() => { track.innerHTML = ''; });
+    .catch(() => { logoTrack.innerHTML = ''; });
 
   /* ---------------- career ---------------- */
   fetch('data/career.json', { cache: 'no-cache' })
