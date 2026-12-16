@@ -1,0 +1,96 @@
+{
+ "clients": [
+  {
+   "file": "01.png",
+   "name": "국가평생교육진흥원"
+  },
+  {
+   "file": "02.png",
+   "name": "한국생산성본부"
+  },
+  {
+   "file": "03.png",
+   "name": "인천광역시"
+  },
+  {
+   "file": "04.png",
+   "name": "서울특별시"
+  },
+  {
+   "file": "05.png",
+   "name": "안산시"
+  },
+  {
+   "file": "06.png",
+   "name": "Expedia"
+  },
+  {
+   "file": "07.png",
+   "name": "인터파크"
+  },
+  {
+   "file": "08.png",
+   "name": "태백김치"
+  },
+  {
+   "file": "09.png",
+   "name": "MUH"
+  },
+  {
+   "file": "10.png",
+   "name": "너와"
+  },
+  {
+   "file": "11.png",
+   "name": "아모레퍼시픽"
+  },
+  {
+   "file": "12.png",
+   "name": "밀알복지재단"
+  },
+  {
+   "file": "13.png",
+   "name": "두산"
+  },
+  {
+   "file": "14.png",
+   "name": "더다듬"
+  },
+  {
+   "file": "15.png",
+   "name": "문화체육관광부 국립중앙박물관"
+  },
+  {
+   "file": "16.png",
+   "name": "롯데"
+  },
+  {
+   "file": "17.png",
+   "name": "WBSC"
+  },
+  {
+   "file": "18.png",
+   "name": "쿠나"
+  },
+  {
+   "file": "19.png",
+   "name": "푸드어셈블"
+  },
+  {
+   "file": "20.png",
+   "name": "비발디파크"
+  },
+  {
+   "file": "21.png",
+   "name": "어띠스"
+  },
+  {
+   "file": "22.png",
+   "name": "캥스터즈"
+  },
+  {
+   "file": "23.png",
+   "name": "휘슬러"
+  }
+ ]
+}
