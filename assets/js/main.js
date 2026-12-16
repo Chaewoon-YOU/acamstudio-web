@@ -261,6 +261,7 @@
   /* ---------------- inquiry form ---------------- */
   const form = $('#inquiryForm');
   const formError = $('#formError');
+  const formValidate = $('#formValidate');
   const done = $('#formDone');
   const submitBtn = $('#submitBtn');
   const privacy = $('#privacyModal');
@@ -282,6 +283,7 @@
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     formError.hidden = true;
+    formValidate.hidden = true;
 
     const data = {
       name: $('#fName').value.trim(),
@@ -293,10 +295,12 @@
     };
     const agree = $('#fAgree').checked;
 
-    if (!data.name) { formError.textContent = '이름을 입력해 주세요.'; formError.hidden = false; $('#fName').focus(); return; }
-    if (!data.phone) { formError.textContent = '연락처를 입력해 주세요.'; formError.hidden = false; $('#fPhone').focus(); return; }
-    if (!data.message) { formError.textContent = '문의 내용을 입력해 주세요.'; formError.hidden = false; $('#fMessage').focus(); return; }
-    if (!agree) { formError.textContent = '개인정보 수집 및 이용에 동의해 주세요.'; formError.hidden = false; $('#fAgree').focus(); return; }
+    formValidate.hidden = true;
+    const invalid = (msg, el) => { formValidate.textContent = msg; formValidate.hidden = false; el.focus(); return true; };
+    if (!data.name) return invalid('이름을 입력해 주세요.', $('#fName'));
+    if (!data.phone) return invalid('연락처를 입력해 주세요.', $('#fPhone'));
+    if (!data.message) return invalid('문의 내용을 입력해 주세요.', $('#fMessage'));
+    if (!agree) return invalid('개인정보 수집 및 이용에 동의해 주세요.', $('#fAgree'));
 
     submitBtn.disabled = true;
     form.classList.add('is-sending');
@@ -324,10 +328,10 @@
       done.hidden = false;
       done.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
     } catch (err) {
-      formError.innerHTML = `전송에 실패했습니다. 잠시 후 다시 시도하시거나
-        <a href="${mailtoFallback(data)}">메일로 바로 보내기</a>를 이용해 주세요.
-        (${MAIL})`;
+      const m = $('#errorMailto');
+      if (m) m.href = mailtoFallback(data);
       formError.hidden = false;
+      formError.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
     } finally {
       clearTimeout(timer);
       submitBtn.disabled = false;
