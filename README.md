@@ -123,7 +123,7 @@ GitHub 웹에서 해당 파일을 열고 ✏️ → 수정 → **Commit changes*
 | `llms.txt` | AI 검색·요약 엔진(ChatGPT·Perplexity·Gemini 등)이 인용할 수 있는 공식 사이트 요약 |
 | `index.html` 의 JSON-LD | Organization · ProfessionalService/LocalBusiness · WebSite · FAQPage · BreadcrumbList · OfferCatalog |
 | `sitemap.xml` / `robots.txt` | 검색엔진 수집 경로 (robots.txt에 llms.txt·sitemap 명시) |
-| `assets/img/og.jpg` | 검색·SNS 공유 썸네일 (1200×630) |
+| `assets/img/og-image-v2.jpg` | 검색·SNS 공유 썸네일 (1200×630, 촬영 현장 스틸) |
 
 ### 검색엔진 등록 (도메인 연결 후 1회)
 
