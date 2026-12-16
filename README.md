@@ -63,6 +63,11 @@ acamstudio-web/
 `assets/img/works/` 에 같은 파일명으로 덮어쓰면 그대로 반영됩니다.
 권장 크기: 가로 1500~2000px, JPG 품질 80% 내외.
 
+### CSS·JS를 고쳤을 때 (중요)
+브라우저 캐시 때문에 `assets/css/style.css`·`assets/js/main.js` 를 수정하면
+`index.html` 의 `?v=20261216a` 부분을 `?v=20261216b` 처럼 **한 글자만 바꿔** 주세요.
+그래야 방문자에게 새 디자인이 바로 보입니다. (`data/*.json` 은 자동으로 새로 읽습니다.)
+
 ### 저장(배포) 방법
 GitHub 웹에서 해당 파일을 열고 ✏️ → 수정 → **Commit changes** 를 누르면
 1~2분 뒤 사이트에 자동 반영됩니다. (Actions 탭에서 배포 진행 상황 확인)
