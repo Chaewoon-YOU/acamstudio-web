@@ -16,7 +16,7 @@ acamstudio-web/
 ├── 404.html                # 없는 주소로 들어왔을 때
 ├── robots.txt  sitemap.xml # 검색엔진용
 ├── data/
-│   ├── portfolio.json      # ★ 포트폴리오 242건 (제목·고객·분류·연도·유튜브 링크)
+│   ├── portfolio.json      # ★ 포트폴리오 244건 (제목·고객·분류·연도·유튜브 링크)
 │   ├── career.json         # ★ 연혁·수상·강의·MOU
 │   └── clients.json        # 고객사 로고 목록
 ├── assets/

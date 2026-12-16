@@ -1,6 +1,6 @@
 {
  "generatedAt": "2026-12-16",
- "total": 242,
+ "total": 244,
  "items": [
   {
    "id": "w74",
@@ -3173,6 +3173,32 @@
    "thumb": "https://i.ytimg.com/vi/drHtXApIcTY/maxresdefault.jpg",
    "featured": false,
    "playlist": "Dance Video"
+  },
+  {
+   "id": "w243",
+   "title": "에이캠스튜디오 쇼릴 (Native Ad Show-reel)",
+   "client": "에이캠스튜디오",
+   "category": "video",
+   "year": null,
+   "type": "video",
+   "videoId": "nWXP0f-TaY4",
+   "url": "https://youtu.be/nWXP0f-TaY4",
+   "thumb": "https://i.ytimg.com/vi/nWXP0f-TaY4/maxresdefault.jpg",
+   "featured": false,
+   "playlist": "채널 업로드"
+  },
+  {
+   "id": "w244",
+   "title": "MUH DR 플러스 더마샴푸 광고",
+   "client": "MUH",
+   "category": "video",
+   "year": null,
+   "type": "video",
+   "videoId": "iASQG1wN5ic",
+   "url": "https://youtu.be/iASQG1wN5ic",
+   "thumb": "https://i.ytimg.com/vi/iASQG1wN5ic/maxresdefault.jpg",
+   "featured": false,
+   "playlist": "채널 업로드"
   }
  ]
 }
