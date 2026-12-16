@@ -103,6 +103,19 @@ GitHub 웹에서 해당 파일을 열고 ✏️ → 수정 → **Commit changes*
 가비아 네임서버를 Cloudflare로 지정 → Cloudflare DNS에 위 A 레코드 + `www` CNAME을 넣고
 프록시(주황 구름)를 켜면 HTTPS·캐시·속도까지 함께 관리됩니다. (SSL 모드는 Full)
 
+## 6. 배포 방식 (현재 / 옵션)
+
+현재는 **브랜치 배포**를 사용합니다. Settings → Pages → Source: *Deploy from a branch* → Branch: `main` / `/ (root)`.
+`main` 에 푸시하면 1~2분 뒤 자동 반영됩니다.
+
+`.github/workflows/deploy.yml`(GitHub Actions 배포) 방식도 준비되어 있습니다. 이 파일은 저장소에
+`docs/deploy-workflow.yml` 로 보관되어 있는데, 처음 푸시할 때 권한 제한으로 `.github/workflows/`에
+올리지 못했기 때문입니다. Actions 배포로 바꾸고 싶다면:
+
+1. GitHub 웹에서 `Add file → Create new file` → 파일 이름 `.github/workflows/deploy.yml`
+2. `docs/deploy-workflow.yml` 내용을 그대로 붙여넣고 Commit
+3. Settings → Pages → Source 를 **GitHub Actions** 로 변경
+
 ## 5. 로컬에서 미리 보기
 
 ```bash
