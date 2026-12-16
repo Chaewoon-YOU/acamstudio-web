@@ -74,11 +74,16 @@ GitHub 웹에서 해당 파일을 열고 ✏️ → 수정 → **Commit changes*
 
 ## 3. 문의 폼
 
-- `index.html` 의 폼은 **FormSubmit** 을 통해 `acamstudio@naver.com` 으로 전송됩니다.
-- **최초 1회**: 폼으로 첫 문의가 들어오면 FormSubmit이 `acamstudio@naver.com` 으로
-  "Activate" 확인 메일을 보냅니다. 그 메일의 링크를 한 번 눌러야 이후 문의가 계속 도착합니다.
-- 네트워크 오류 시에는 화면에 "메일로 바로 보내기" 링크가 나타나 메일 앱으로 연결됩니다.
-- 수신 주소를 바꾸려면 `assets/js/main.js` 의 `const MAIL = '...'` 한 줄만 수정합니다.
+- `index.html` 의 폼은 **FormSubmit**(활성화 완료)을 통해 `acamstudio@naver.com` 으로 전송됩니다.
+- 엔드포인트는 이메일 주소 대신 발급받은 코드(`680751af6ea3160509465e9b4cdff8a8`)를 사용합니다 —
+  페이지 소스에 이메을 주소가 노출되지 않습니다. (`assets/js/main.js` 의 `FORM_ENDPOINT`,
+  `index.html` 의 `<form action="...">` 두 곳)
+- FormSubmit은 거절해도 HTTP 200 + `{"success":"false"}` 를 돌려주므로, 스크립트는 **본문의 success 값까지 확인**해
+  실패 시에만 "메일로 보내기·전화하기" 패널을 보여줍니다. (예전에는 200만 보고 성공으로 처리하는 버그가 있었음)
+- FormSubmit은 가끔 지연·장애가 있습니다(2026-12 기준 월 가용성 약 91%). 그래서 응답 제한시간을 9초로 두고,
+  실패하면 입력 내용이 자동으로 크워진 메일 링크가 나옵니다.
+- 서비스가 불안정하게 느껴지면 Web3Forms(액세스 키를 메일로 받는 방식, 계정 비밀번호 없음)나
+  Google Forms로 바꿀 수 있습니다 — `FORM_ENDPOINT` 한 줄만 교체하면 됩니다.
 
 ## 4. 도메인 연결 (acamstudio.co.kr → GitHub Pages)
 

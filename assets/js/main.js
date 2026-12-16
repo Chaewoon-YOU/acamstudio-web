@@ -11,6 +11,8 @@
   const CAT_LABEL = { video: '영상·광고', shortform: '매장 숏폼 광고', design: '웹·디자인·교재', campaign: '캠페인·공공', event: '행사·라이브' };
   const PAGE_SIZE = 12;
   const MAIL = 'acamstudio@naver.com';
+  /* FormSubmit 활성화 후 발급된 주소 (이메일 주소를 페이지에 노출하지 않기 위한 값) */
+  const FORM_ENDPOINT = 'https://formsubmit.co/ajax/680751af6ea3160509465e9b4cdff8a8';
 
 
   /* =====================================================================
@@ -398,16 +400,20 @@
     };
 
     const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), 15000);
+    const timer = setTimeout(() => ctrl.abort(), 9000);
 
     try {
-      const res = await fetch(`https://formsubmit.co/ajax/${MAIL}`, {
+      const res = await fetch(FORM_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(payload),
         signal: ctrl.signal
       });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
+      /* FormSubmit은 거절해도 HTTP 200 + {"success":"false"} 를 돌려주므로 본문까지 확인한다 */
+      const result = await res.json().catch(() => ({}));
+      const accepted = result && (result.success === true || String(result.success).toLowerCase() === 'true');
+      if (!res.ok || !accepted) throw new Error((result && result.message) || ('HTTP ' + res.status));
+
       track('generate_lead', { category: data.category, budget: data.budget, method: 'form' });
       form.hidden = true;
       done.hidden = false;
