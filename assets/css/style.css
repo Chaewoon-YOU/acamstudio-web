@@ -165,7 +165,7 @@ body::after{
 .hero__kicker{font-family:var(--font-ui);font-size:clamp(.66rem,1.15vw,.82rem);font-weight:500;letter-spacing:.34em;color:var(--gold)}
 .hero__big{font-family:var(--font-en);font-weight:700;font-size:clamp(2.5rem,7.6vw,6.6rem);line-height:.94;letter-spacing:-.045em;text-transform:uppercase}
 .hero__big em{font-style:normal;-webkit-text-stroke:1px rgba(244,244,245,.62);color:transparent;display:inline-block}
-.hero__lede{margin-top:30px;color:rgba(244,244,245,.74);font-size:clamp(.94rem,1.15vw,1.08rem);line-height:1.85;max-width:640px}
+.hero__lede{margin-top:30px;color:rgba(244,244,245,.74);font-size:clamp(.94rem,1.15vw,1.08rem);line-height:1.85;max-width:700px;word-break:keep-all}
 .hero__actions{margin-top:38px;display:flex;gap:12px;flex-wrap:wrap}
 .hero__foot{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;border-top:1px solid var(--line-soft);padding-top:22px}
 .stats{display:flex;gap:clamp(24px,4vw,60px);flex-wrap:wrap}
