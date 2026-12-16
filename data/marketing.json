@@ -1,0 +1,9 @@
+{
+  "_readme": "여기에 ID를 넣으면 사이트를 다시 배포하지 않아도 다음 방문부터 바로 추적이 시작됩니다. 비워 두면 아무 것도 로드되지 않습니다.",
+  "ga4": "",
+  "googleAds": "",
+  "metaPixel": "",
+  "naverAnalytics": "",
+  "naverAdscript": "",
+  "debug": false
+}

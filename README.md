@@ -121,6 +121,63 @@ Google Cloud 프로젝트에 있다면, 네임서버를 건드리지 않고 **�
 2. `docs/deploy-workflow.yml` 내용을 그대로 붙여넣고 Commit
 3. Settings → Pages → Source 를 **GitHub Actions** 로 변경
 
+## 7. 검색 최적화 (SEO · GEO)
+
+| 파일 | 역할 |
+| --- | --- |
+| `llms.txt` | AI 검색·요약 엔진(ChatGPT·Perplexity·Gemini 등)이 인용할 수 있는 공식 사이트 요약 |
+| `index.html` 의 JSON-LD | Organization · ProfessionalService/LocalBusiness · WebSite · FAQPage · BreadcrumbList · OfferCatalog |
+| `sitemap.xml` / `robots.txt` | 검색엔진 수집 경로 (robots.txt에 llms.txt·sitemap 명시) |
+| `assets/img/og.jpg` | 검색·SNS 공유 썸네일 (1200×630) |
+
+### 검색엔진 등록 (도메인 연결 후 1회)
+
+1. **구글 서치콘솔** — https://search.google.com/search-console → 속성 추가 → `acamstudio.co.kr`
+   → "HTML 태그" 방식을 고르면 `<meta name="google-site-verification" content="...">` 코드가 나옵니다.
+   `index.html` 의 주석 처리된 자리에 붙여넣고 커밋 → 소유권 확인 → **Sitemaps** 에 `sitemap.xml` 제출.
+2. **네이버 서치어드바이저** — https://searchadvisor.naver.com → 웹사이트 등록 → "HTML 태그" 방식
+   → `<meta name="naver-site-verification" content="...">` 를 같은 방식으로 붙여넣기 → 수집 요청 + 사이트맵 제출.
+3. (선택) **빙 웹마스터도구** — 같은 방식으로 `<meta name="msvalidate.01">`.
+
+> 구글은 도메인 소유권을 DNS TXT 레코드로도 확인할 수 있습니다. 도메인 연결 후에는 그 방법이 더 간단합니다.
+
+### 문구를 고칠 때 키워드 가이드
+- 제목(H1)·첫 문단에는 `영상제작 · 홍보영상 · 유튜브 제작 · 홈페이지 제작 · 상세페이지·교재 디자인 · 수원·안산·수도권` 중 2~3개를 자연스럽게 넣습니다.
+- `llms.txt` 의 서비스·레퍼런스·FAQ는 사이트 내용을 바꾸면 함께 갱신합니다.
+
+## 8. 마케팅 추적 ID 설정 (GA4 · Meta Pixel · Google Ads · 네이버)
+
+`data/marketing.json` 한 파일만 고치면 됩니다. **ID가 비어 있으면 아무 스크립트도 로드되지 않습니다.**
+
+```json
+{
+  "ga4": "G-XXXXXXXXXX",
+  "googleAds": "AW-XXXXXXXXX",
+  "metaPixel": "123456789012345",
+  "naverAnalytics": "네이버 애널리틱스 사이트 ID",
+  "naverAdscript": "네이버 광고 스크립트 ID",
+  "debug": false
+}
+```
+
+### 자동으로 수집되는 전환 이벤트
+
+| 이벤트 | 발생 시점 |
+| --- | --- |
+| `click_cta` | `프로젝트 문의`·상담 버튼 클릭 |
+| `generate_lead` | 문의 폼 전송 성공 |
+| `lead_fallback` | 폼 전송 실패 후 "메일로 보내기" 클릭 |
+| `click_call` / `click_email` | 전화·메일 링크 클릭 |
+| `view_portfolio_video` | 포트폴리오 영상 모달 열기 (video_id 포함) |
+| `view_portfolio_gallery` | 교재 갤러리 열기 |
+| `filter_portfolio` | 카테고리 필터 선택 |
+| `load_more_works` | 더보기 클릭 |
+
+- GA4 관리 화면에서 `generate_lead` 를 **전환**으로 지정하면 유입 채널별 문의 전환을 볼 수 있습니다.
+- 브라우저 콘솔에서 `acamTrack('test_event', {a:1})` 로 바로 테스트할 수 있습니다.
+- `debug: true` 로 두면 발생한 이벤트가 콘솔에 찍힙니다.
+
+
 ## 5. 로컬에서 미리 보기
 
 ```bash

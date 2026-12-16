@@ -12,6 +12,79 @@
   const PAGE_SIZE = 12;
   const MAIL = 'acamstudio@naver.com';
 
+
+  /* =====================================================================
+     마케팅 설정 — data/marketing.json 에 ID를 넣으면 자동 활성화
+     ga4: G-XXXXXXX · googleAds: AW-XXXXXXX · metaPixel: 숫자 ID
+     naverAnalytics: 네이버 애널리틱스 사이트 ID · naverAdscript: 네이버 광고 스크립트 ID
+     비어 있으면 아무 것도 로드하지 않습니다(에러 없음).
+     ===================================================================== */
+  const MARKETING = { ga4: '', googleAds: '', metaPixel: '', naverAnalytics: '', naverAdscript: '', debug: false };
+  const hasId = (v) => typeof v === 'string' && v.trim().length > 3;
+
+  function track(name, params = {}) {
+    try {
+      if (window.gtag) window.gtag('event', name, params);
+      if (window.fbq) window.fbq('trackCustom', name, params);
+      if (window.wcs) window.wcs_add && (window.wcs.inflow ? window.wcs_do() : null);
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: name, ...params });
+      if (MARKETING.debug) console.info('[acam:track]', name, params);
+    } catch (e) { /* 추적 실패가 사이트 동작을 막지 않게 */ }
+  }
+  window.acamTrack = track;
+
+  function initMarketing() {
+    const { ga4, googleAds, metaPixel, naverAnalytics, naverAdscript } = MARKETING;
+
+    /* --- Google Analytics 4 / Google Ads (gtag.js 공용) --- */
+    if (hasId(ga4) || hasId(googleAds)) {
+      const gid = hasId(ga4) ? ga4.trim() : googleAds.trim();
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      if (hasId(ga4)) window.gtag('config', ga4.trim(), { anonymize_ip: true });
+      if (hasId(googleAds)) window.gtag('config', googleAds.trim());
+      const s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gid);
+      document.head.appendChild(s);
+    }
+
+    /* --- Meta Pixel --- */
+    if (hasId(metaPixel)) {
+      !function (f, b, e, v, n, t, s) {
+        if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
+        t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s);
+      }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+      window.fbq('init', metaPixel.trim());
+      window.fbq('track', 'PageView');
+    }
+
+    /* --- 네이버 애널리틱스 / 광고 --- */
+    if (hasId(naverAnalytics)) {
+      window.wcs_add = { wa: naverAnalytics.trim() };
+      const s = document.createElement('script');
+      s.src = '//wcs.naver.net/wcslog.js';
+      s.async = true;
+      s.onload = () => { if (window.wcs_do) window.wcs_do(); };
+      document.head.appendChild(s);
+    }
+    if (hasId(naverAdscript)) {
+      const s = document.createElement('script');
+      s.src = '//script.mkt.naver.net/js/naver_ad_script.js?id=' + encodeURIComponent(naverAdscript.trim());
+      s.async = true;
+      document.head.appendChild(s);
+    }
+  }
+
+  fetch('data/marketing.json', { cache: 'no-cache' })
+    .then(r => (r.ok ? r.json() : {}))
+    .then(cfg => { Object.assign(MARKETING, cfg || {}); })
+    .catch(() => {})
+    .finally(() => initMarketing());
+
   /* ---------------- header / progress ---------------- */
   const head = $('#siteHead');
   const bar = $('#progressBar');
@@ -92,6 +165,7 @@
   });
 
   const playVideo = (id, title) => {
+    track('view_portfolio_video', { video_id: id, video_title: title || '' });
     const holder = $('#videoHolder');
     holder.innerHTML = `<iframe src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0&modestbranding=1&playsinline=1"
       title="${(title || '').replace(/"/g, '&quot;')}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -119,6 +193,7 @@
     $$('#galThumbs button').forEach((b, i) => b.classList.toggle('is-active', i === galIndex));
   };
   const openGallery = (items, start = 0) => {
+    track('view_portfolio_gallery', { item_count: items.length });
     gallery = items; galIndex = start;
     $('#galThumbs').innerHTML = items.map((it, i) =>
       `<button type="button" data-i="${i}" aria-label="${it.caption || i + 1}"><img src="${it.src}" alt="" loading="lazy"></button>`).join('');
@@ -202,6 +277,7 @@
   };
 
   const setFilter = (k, scroll) => {
+    track('filter_portfolio', { category: k });
     filter = k; shown = PAGE_SIZE;
     $$('.chip').forEach(c => {
       const on = c.dataset.filter === k;
@@ -213,7 +289,7 @@
   };
 
   $$('.chip').forEach(c => c.addEventListener('click', () => setFilter(c.dataset.filter)));
-  moreBtn.addEventListener('click', () => { shown += PAGE_SIZE; paint(); });
+  moreBtn.addEventListener('click', () => { shown += PAGE_SIZE; paint(); track('load_more_works', { shown }); });
   $$('[data-filter]').forEach(a => {
     if (a.classList.contains('chip')) return;
     a.addEventListener('click', (e) => { e.preventDefault(); setFilter(a.dataset.filter, true); });
@@ -324,6 +400,7 @@
         signal: ctrl.signal
       });
       if (!res.ok) throw new Error('HTTP ' + res.status);
+      track('generate_lead', { category: data.category, budget: data.budget, method: 'form' });
       form.hidden = true;
       done.hidden = false;
       done.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
@@ -353,6 +430,18 @@
     formError.hidden = true;
     $('#fName').focus();
   });
+
+  /* ---------------- CTA · 연락 클릭 추적 ---------------- */
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a, button');
+    if (!a) return;
+    const href = a.getAttribute('href') || '';
+    let label = (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 40);
+    if (a.id === 'errorMailto') return track('lead_fallback', { method: 'mailto' });
+    if (href.startsWith('tel:')) return track('click_call', { label });
+    if (href.startsWith('mailto:')) return track('click_email', { label });
+    if (a.classList.contains('btn--gold') || href === '#contact') return track('click_cta', { label, href });
+  }, { passive: true });
 
   /* ---------------- smooth anchor offset ---------------- */
   $$('a[href^="#"]').forEach(a => {
