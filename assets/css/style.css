@@ -352,6 +352,8 @@ body::after{
 .form__error-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .form__error-note{margin-top:12px;font-size:.8rem;color:var(--dim)}
 .form__error-note a{color:var(--gold)}
+.form__error-actions .btn--gold{color:#0A0908}
+.form__error-actions .btn--line{color:var(--paper);border-color:rgba(244,244,245,.25)}
 .form__error a{color:var(--gold);text-decoration:underline}
 .form.is-sending{opacity:.6;pointer-events:none}
 .form-done{background:rgba(200,169,106,.06);border:1px solid rgba(200,169,106,.3);border-radius:10px;padding:clamp(32px,4vw,52px);text-align:center}

@@ -339,6 +339,13 @@
     }
   });
 
+  /* hide the inline validation note as soon as the visitor edits */
+  ['#fName', '#fPhone', '#fMessage', '#fEmail'].forEach(sel => {
+    const el = $(sel);
+    if (el) el.addEventListener('input', () => { if (formValidate) formValidate.hidden = true; });
+  });
+  $('#fAgree')?.addEventListener('change', () => { if (formValidate) formValidate.hidden = true; });
+
   $('#formReset')?.addEventListener('click', () => {
     form.reset();
     form.hidden = false;
