@@ -188,6 +188,8 @@ body::after{
 
 /* ---------- 8. Capabilities ---------- */
 .caps{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--line)}
+.caps__base{margin-top:28px;padding-top:22px;border-top:1px solid var(--line-soft);font-size:.9rem;line-height:1.8;color:var(--muted);word-break:keep-all}
+.caps__base strong{color:var(--paper);font-weight:600}
 .cap{position:relative;padding:clamp(28px,3.4vw,46px);border-bottom:1px solid var(--line);transition:background .45s var(--ease)}
 .cap:nth-child(odd){border-right:1px solid var(--line)}
 .cap::before{content:"";position:absolute;left:0;top:0;height:1px;width:0;background:var(--gold);transition:width .6s var(--ease)}
@@ -370,6 +372,7 @@ body::after{
 .site-foot__nav a:hover{color:var(--gold)}
 .site-foot__sns a{font-family:var(--font-ui);font-size:.68rem;letter-spacing:.18em;color:var(--gold)}
 .site-foot__center{margin-top:26px;font-size:.86rem;color:var(--muted)}
+.site-foot__area{margin-top:12px;font-size:.82rem;color:var(--muted);line-height:1.8;word-break:keep-all}
 .site-foot__biz{margin-top:10px;font-size:.8rem;color:var(--dim);line-height:1.9;word-break:keep-all}
 .site-foot__copy{margin-top:26px;font-family:var(--font-ui);font-size:.68rem;letter-spacing:.12em;color:#4A4A52}
 
