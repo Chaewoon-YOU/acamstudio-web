@@ -272,20 +272,15 @@ body::after{
 
 /* ---------- 11. Clients ---------- */
 .clients{background:linear-gradient(180deg,transparent,rgba(200,169,106,.035) 45%,transparent);border-block:1px solid var(--line-soft)}
-.logo-rail{position:relative;overflow:hidden;padding-block:8px;
-  mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
-  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
-}
-.logo-track{display:flex;gap:14px;width:max-content;animation:logoScroll 70s linear infinite}
-.logo-rail:hover .logo-track{animation-play-state:paused}
-@keyframes logoScroll{to{transform:translateX(-50%)}}
-.logo-tile{
-  width:184px;height:92px;flex:none;border-radius:8px;background:#F4F4F5;display:grid;place-items:center;padding:18px 22px;
-  transition:transform .4s var(--ease),box-shadow .4s,opacity .4s;opacity:.86;
-}
-.logo-tile:hover{transform:translateY(-3px);opacity:1;box-shadow:0 16px 40px -20px rgba(0,0,0,.9)}
-.logo-tile img{max-width:100%;max-height:100%;object-fit:contain;filter:grayscale(1) contrast(.95)}
-.logo-tile:hover img{filter:grayscale(0)}
+/* Logo wall: transparent white logos on the dark canvas, no tiles, no crop.
+   Each logo gets a fixed cell and object-fit:contain with an explicit height,
+   so nothing is ever clipped while the wall keeps a steady optical rhythm. */
+.logo-wall{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
+  gap:clamp(18px,2.6vw,34px) clamp(22px,3.4vw,48px);margin-top:clamp(32px,4vw,58px)}
+.logo-cell{flex:0 0 clamp(116px,13.5vw,168px);height:clamp(50px,6.2vw,72px);display:grid;place-items:center}
+.logo-cell img{width:100%;height:100%;object-fit:contain;object-position:center;
+  opacity:.78;transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.logo-cell:hover img{opacity:1;transform:translateY(-2px)}
 
 /* ---------- 12. Career ---------- */
 .career{border-top:1px solid var(--line)}
@@ -465,7 +460,8 @@ body.is-locked{overflow:hidden}
   .cue{display:none}
   .ticker__track{gap:22px}
   .ticker__track span{font-size:.7rem}
-  .logo-tile{width:132px;height:72px;padding:14px 16px}
+  .logo-cell{flex:0 0 30%;height:42px}
+  .logo-wall{gap:20px 16px;margin-top:30px}
   .section__title{letter-spacing:-.04em}
   .form{padding:22px 18px}
   .modal__close{top:-42px;right:0}
