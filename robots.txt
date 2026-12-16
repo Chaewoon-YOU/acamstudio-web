@@ -2,6 +2,6 @@ User-agent: *
 Allow: /
 
 # AI 검색·요약 엔진용 사이트 요약 (GEO)
-Llms-txt: https://chaewoon-you.github.io/acamstudio-web/llms.txt
+Llms-txt: https://acamstudio.co.kr/llms.txt
 
-Sitemap: https://chaewoon-you.github.io/acamstudio-web/sitemap.xml
+Sitemap: https://acamstudio.co.kr/sitemap.xml

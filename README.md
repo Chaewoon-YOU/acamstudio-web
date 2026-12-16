@@ -3,8 +3,8 @@
 영상 · 웹 · 디자인 · 마케팅을 한 곳에서 하는 올인원 제작 스튜디오 **에이캠스튜디오**의 공식 홈페이지입니다.
 정적 사이트(HTML/CSS/JS)로 만들어져 **GitHub에 푸시하면 자동으로 배포**됩니다.
 
-- 운영 주소(현재): https://chaewoon-you.github.io/acamstudio-web/
-- 사용 도메인(연결 후): `acamstudio.co.kr`
+- 운영 주소: https://acamstudio.co.kr/
+- GitHub Pages 주소: https://chaewoon-you.github.io/acamstudio-web/ (`acamstudio.co.kr` 로 연결됨)
 
 ---
 
@@ -85,38 +85,23 @@ GitHub 웹에서 해당 파일을 열고 ✏️ → 수정 → **Commit changes*
 - 서비스가 불안정하게 느껴지면 Web3Forms(액세스 키를 메일로 받는 방식, 계정 비밀번호 없음)나
   Google Forms로 바꿀 수 있습니다 — `FORM_ENDPOINT` 한 줄만 교체하면 됩니다.
 
-## 4. 도메인 연결 (acamstudio.co.kr → GitHub Pages)
+## 4. 도메인 연결 (acamstudio.co.kr → GitHub Pages) — 2026-12-16 완료
 
-도메인은 가비아에서 구매·관리 중이며, 현재 네임서버가 Google Cloud DNS(`ns-cloud-d1~d4.googledomains.com`)로
-되어 있습니다. **가비아 콘솔에서 연결하는 가장 간단한 순서**는 아래와 같습니다.
+도메인은 가비아에서 관리 중이며, 2026-12-16 아래와 같이 연결을 완료했습니다.
 
-1. 가비아 → My가비아 → 서비스 관리 → 도메인 통합 관리툴 → `acamstudio.co.kr` 선택 → **네임서버**
-   → 기존 `ns-cloud-d1~d4.googledomains.com` 을 지우고 가비아 기본 네임서버로 되돌립니다.
-   (`ns.gabia.co.kr`, `ns1.gabia.co.kr`, `ns.gabia.net` — '가비아 네임서버' 체크 시 자동 입력)
-2. 같은 화면의 **DNS 관리** 에서 아래 레코드를 추가/수정합니다.
-   - 기존 `A @ → 34.160.148.50`(크리에이터링크) 레코드는 **삭제**
-   - `A  @    185.199.108.153`
-   - `A  @    185.199.109.153`
-   - `A  @    185.199.110.153`
-   - `A  @    185.199.111.153`
-   - `CNAME  www  chaewoon-you.github.io.`
-   - 기존 `_acme-challenge` CNAME(크리에이터링크용)은 삭제해도 됩니다.
-3. GitHub 저장소 → Settings → Pages → **Custom domain** 에 `acamstudio.co.kr` 입력 → Save
-4. DNS 전파(10분~48시간) 후 **Enforce HTTPS** 체크.
-5. 저장소 루트에 `CNAME` 파일(`acamstudio.co.kr` 한 줄)이 자동 생성됩니다.
+- **네임서버**: `ns.gabia.co.kr`, `ns1.gabia.co.kr`, `ns.gabia.net` (가비아 기본 네임서버로 변경)
+- **DNS 레코드** (가비아 DNS 관리툴):
+  - `A  @    185.199.108.153`
+  - `A  @    185.199.109.153`
+  - `A  @    185.199.110.153`
+  - `A  @    185.199.111.153`
+  - `CNAME  www  chaewoon-you.github.io.`
+- **저장소 루트 `CNAME` 파일**: `acamstudio.co.kr`
+- `index.html` 의 `canonical`, `og:url`, `og:image`, JSON-LD 안의 주소와 `robots.txt`·`sitemap.xml`·`llms.txt` 주소를 `https://acamstudio.co.kr/` 로 갱신 완료.
+- GitHub 저장소 → Settings → Pages → **Custom domain** `acamstudio.co.kr` 및 **Enforce HTTPS** 설정.
 
-> 연결이 끝나면 `index.html` 의 `canonical`, `og:url`, `og:image`, JSON-LD 안의
-> `https://chaewoon-you.github.io/acamstudio-web/` 주소를 `https://acamstudio.co.kr/` 로 바꿔 주세요.
-> (`robots.txt` 의 Sitemap 주소, `sitemap.xml` 의 `loc` 도 함께)
-
-**더 빠른 대안 — Google Cloud DNS 존을 그대로 쓰는 경우**
-현재 네임서버(`ns-cloud-d1~d4.googledomains.com`)는 Google Cloud DNS입니다. 이 존이 본인 소유의
-Google Cloud 프로젝트에 있다면, 네임서버를 건드리지 않고 **그 존에서** 위 A 레코드 4개와 `www` CNAME만
-수정해도 됩니다(전파가 10분 내로 빠릅니다). Cloud DNS에 접근할 수 없다면 위 1~2번(가비아)으로 진행하세요.
-
-**Cloudflare 경유** 방법도 있습니다.
-가비아 네임서버를 Cloudflare로 지정 → Cloudflare DNS에 위 A 레코드 + `www` CNAME을 넣고
-프록시(주황 구름)를 켜면 HTTPS·캐시·속도까지 함께 관리됩니다. (SSL 모드는 Full)
+> 참고: 기존 네임서버(Google Cloud DNS, `ns-cloud-d1~d4.googledomains.com`)에 있던 크리에이터링크용
+> `A @ → 34.160.148.50` 레코드는 가비아 네임서버로 전환하면서 더 이상 사용되지 않습니다.
 
 ## 6. 배포 방식 (현재 / 옵션)
 
