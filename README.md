@@ -80,9 +80,9 @@ GitHub 웹에서 해당 파일을 열고 ✏️ → 수정 → **Commit changes*
 도메인은 가비아에서 구매·관리 중이며, 현재 네임서버가 Google Cloud DNS(`ns-cloud-d1~d4.googledomains.com`)로
 되어 있습니다. **가비아 콘솔에서 연결하는 가장 간단한 순서**는 아래와 같습니다.
 
-1. 가비아 → My가비아 → 도메인 → `acamstudio.co.kr` → **네임서버 변경**
-   → 1차~4차를 가비아 기본 네임서버로 되돌립니다.
-   (`ns1.gabia.co.kr`, `ns2.gabia.co.kr`, `ns.gabia.co.kr`, `ns.gabia.net`)
+1. 가비아 → My가비아 → 서비스 관리 → 도메인 통합 관리툴 → `acamstudio.co.kr` 선택 → **네임서버**
+   → 기존 `ns-cloud-d1~d4.googledomains.com` 을 지우고 가비아 기본 네임서버로 되돌립니다.
+   (`ns.gabia.co.kr`, `ns1.gabia.co.kr`, `ns.gabia.net` — '가비아 네임서버' 체크 시 자동 입력)
 2. 같은 화면의 **DNS 관리** 에서 아래 레코드를 추가/수정합니다.
    - 기존 `A @ → 34.160.148.50`(크리에이터링크) 레코드는 **삭제**
    - `A  @    185.199.108.153`
@@ -99,7 +99,12 @@ GitHub 웹에서 해당 파일을 열고 ✏️ → 수정 → **Commit changes*
 > `https://chaewoon-you.github.io/acamstudio-web/` 주소를 `https://acamstudio.co.kr/` 로 바꿔 주세요.
 > (`robots.txt` 의 Sitemap 주소, `sitemap.xml` 의 `loc` 도 함께)
 
-대안으로 Cloudflare를 경유하는 방법도 있습니다.
+**더 빠른 대안 — Google Cloud DNS 존을 그대로 쓰는 경우**
+현재 네임서버(`ns-cloud-d1~d4.googledomains.com`)는 Google Cloud DNS입니다. 이 존이 본인 소유의
+Google Cloud 프로젝트에 있다면, 네임서버를 건드리지 않고 **그 존에서** 위 A 레코드 4개와 `www` CNAME만
+수정해도 됩니다(전파가 10분 내로 빠릅니다). Cloud DNS에 접근할 수 없다면 위 1~2번(가비아)으로 진행하세요.
+
+**Cloudflare 경유** 방법도 있습니다.
 가비아 네임서버를 Cloudflare로 지정 → Cloudflare DNS에 위 A 레코드 + `www` CNAME을 넣고
 프록시(주황 구름)를 켜면 HTTPS·캐시·속도까지 함께 관리됩니다. (SSL 모드는 Full)
 
