@@ -8,7 +8,7 @@
   const $  = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const CAT_LABEL = { video: '영상·광고', shortform: '매장 숏폼 광고', design: '웹·디자인·교재', campaign: '캠페인·공공', event: '행사·라이브' };
+  const CAT_LABEL = { video: '영상·광고', shortform: '매장 숏폼 광고', design: '웹·디자인', campaign: '캠페인·공공', event: '행사·라이브' };
   const PAGE_SIZE = 12;
   const MAIL = 'acamstudio@naver.com';
   /* FormSubmit 활성화 후 발급된 주소 (이메일 주소를 페이지에 노출하지 않기 위한 값) */
@@ -350,6 +350,8 @@
   const formValidate = $('#formValidate');
   const done = $('#formDone');
   const submitBtn = $('#submitBtn');
+  const formHint = $('#formHint');
+  const HINT_DEFAULT = formHint ? formHint.textContent : '';
   const privacy = $('#privacyModal');
   $('#privacyOpen')?.addEventListener('click', (e) => { e.preventDefault(); openModal(privacy); });
 
@@ -390,6 +392,7 @@
 
     submitBtn.disabled = true;
     form.classList.add('is-sending');
+    if (formHint) formHint.textContent = '전송 중입니다…';
 
     const payload = {
       ...data,
@@ -400,7 +403,11 @@
     };
 
     const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), 9000);
+    const timer = setTimeout(() => ctrl.abort(), 20000);
+    /* FormSubmit이 느릴 때 방문자가 불안해하지 않도록 6초 뒤 안내를 바꿔 준다 */
+    const slowTimer = setTimeout(() => {
+      if (formHint) formHint.textContent = '전송이 조금 지연되고 있습니다. 잠시만 기다려 주세요…';
+    }, 6000);
 
     try {
       const res = await fetch(FORM_ENDPOINT, {
@@ -425,6 +432,8 @@
       formError.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
     } finally {
       clearTimeout(timer);
+      clearTimeout(slowTimer);
+      if (formHint) formHint.textContent = HINT_DEFAULT;
       submitBtn.disabled = false;
       form.classList.remove('is-sending');
     }
