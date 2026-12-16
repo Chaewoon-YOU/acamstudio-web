@@ -199,6 +199,7 @@ ul,ol{padding:0;list-style:none}
 .hero__veil{
   position:absolute;inset:0;z-index:-2;pointer-events:none;
   background:
+    linear-gradient(90deg,rgba(12,11,9,.82) 0%,rgba(12,11,9,.52) 34%,rgba(12,11,9,.12) 62%,rgba(12,11,9,0) 82%),
     radial-gradient(120% 95% at 72% 30%,rgba(12,11,9,0) 0%,rgba(12,11,9,.28) 55%,rgba(12,11,9,.82) 100%),
     linear-gradient(180deg,rgba(12,11,9,.62) 0%,rgba(12,11,9,.2) 30%,rgba(12,11,9,.6) 64%,#0c0b09 100%);
 }
@@ -671,6 +672,7 @@ body.is-ready .hero__stats{transition-delay:1.05s}
   .logo-wall{gap:20px 16px;margin-top:30px}
   .logo-cell{flex:0 0 30%;height:36px}
   .hero__slide{object-position:62% center}
+  .hero__veil{background:linear-gradient(180deg,rgba(12,11,9,.6) 0%,rgba(12,11,9,.28) 28%,rgba(12,11,9,.68) 55%,rgba(12,11,9,.88) 78%,#0c0b09 100%)}
   .hero__inner{padding-bottom:132px}
   .hero__meta{font-size:.56rem;letter-spacing:.16em;margin-bottom:30px}
   .eyebrow{letter-spacing:.16em;font-size:.64rem}
