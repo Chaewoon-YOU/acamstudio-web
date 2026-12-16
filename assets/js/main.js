@@ -115,9 +115,17 @@
     entries.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add('is-visible'); reveal.unobserve(e.target); }
     });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  }, { rootMargin: '0px 0px -2% 0px', threshold: 0.01 });
   const observeReveal = (el) => { if (el) { if (reduceMotion) el.classList.add('is-visible'); else reveal.observe(el); } };
   $$('[data-reveal]').forEach(observeReveal);
+  /* 화면 안에 있는데 옵저버가 놓친 요소가 남지 않도록 안전장치 */
+  window.addEventListener('load', () => setTimeout(() => {
+    $$('[data-reveal]').forEach(el => {
+      if (!el.classList.contains('is-visible') && el.getBoundingClientRect().top < window.innerHeight) {
+        el.classList.add('is-visible');
+      }
+    });
+  }, 700));
 
   /* ---------------- hero slideshow ---------------- */
   const slides = $$('.hero__slide');
