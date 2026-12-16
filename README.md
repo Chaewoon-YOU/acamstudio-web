@@ -16,14 +16,14 @@ acamstudio-web/
 ├── 404.html                # 없는 주소로 들어왔을 때
 ├── robots.txt  sitemap.xml # 검색엔진용
 ├── data/
-│   ├── portfolio.json      # ★ 포트폴리오 85건 (제목·고객·분류·연도·유튜브 링크)
+│   ├── portfolio.json      # ★ 포트폴리오 242건 (제목·고객·분류·연도·유튜브 링크)
 │   ├── career.json         # ★ 연혁·수상·강의·MOU
 │   └── clients.json        # 고객사 로고 목록
 ├── assets/
 │   ├── css/style.css       # 디자인 (색·타이포·레이아웃)
 │   ├── js/main.js          # 데이터 렌더링·모달·폼 전송
 │   └── img/
-│       ├── clients/        # 고객사 로고 23개
+│       ├── clients/        # 고객사 로고 28개 (대기업·공공기관 → 비영리·스타트업 순)
 │       ├── works/          # 이음 프로젝트 이미지·교재 목업
 │       └── hero/           # 히어로 배경 스틸
 └── .github/workflows/deploy.yml  # GitHub Pages 자동 배포
