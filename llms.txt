@@ -47,6 +47,11 @@
 - 인스타그램·블로그·유튜브 채널 운영 대행
 - 콘텐츠 캘린더 설계, 퍼포먼스 리포트
 
+### 포트폴리오 분류 (10개 필드 · 총 247편, 2026-12 기준)
+
+- TVC·브랜드필름 37편 · 기업·병원 홍보 32편 · NGO·공익캠페인 58편 · 매장·숏폼광고 9편 · 행사·스포츠 26편 · 라이브·공연 31편 · 뮤직비디오·프로필 24편 · 3D·모션그래픽 7편 · 유튜브·VR 콘텐츠 21편 · 웹·브랜드디자인 2편
+- 사이트에서는 `#fields`(분야 소개) → `#selected`(선택작 3D 쇼케이스) → `#works`(247편 아카이브·카테고리 필터) 순으로 볼 수 있습니다.
+
 ## 3. 주요 레퍼런스
 
 - **(주)이음커뮤니티센터** — 강사 소개 영상 시리즈(정승원·박은지·양승혁·김남영 강사 4편), 홈페이지(eum-gangwon.co.kr) 기획·제작·디자인, 장애이해 수업 교재 「우리는 장애를 극복하지 않았습니다」 기획·디자인 (2026)
@@ -86,7 +91,9 @@
 ## 6. 링크
 
 - 웹사이트: https://acamstudio.co.kr/
-- 포트폴리오(247건, 매장 숏폼 광고 9건 포함): https://acamstudio.co.kr/#works
+- 포트폴리오(247건, 10개 분야): https://acamstudio.co.kr/#works
+- 분야별 소개: https://acamstudio.co.kr/#fields
+- 선택작 쇼케이스: https://acamstudio.co.kr/#selected
 - 문의: https://acamstudio.co.kr/#contact
 - 이음 프로젝트 사례: https://eum-gangwon.co.kr/
 - 인스타그램: https://www.instagram.com/acam.studio/
