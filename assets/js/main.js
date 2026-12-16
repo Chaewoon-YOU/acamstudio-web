@@ -8,7 +8,7 @@
   const $  = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const CAT_LABEL = { video: '영상·광고', design: '웹·디자인·교재', campaign: '캠페인·공공', event: '행사·라이브' };
+  const CAT_LABEL = { video: '영상·광고', shortform: '매장 숏폼 광고', design: '웹·디자인·교재', campaign: '캠페인·공공', event: '행사·라이브' };
   const PAGE_SIZE = 12;
   const MAIL = 'acamstudio@naver.com';
 

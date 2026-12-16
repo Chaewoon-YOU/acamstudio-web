@@ -16,7 +16,7 @@ acamstudio-web/
 ├── 404.html                # 없는 주소로 들어왔을 때
 ├── robots.txt  sitemap.xml # 검색엔진용
 ├── data/
-│   ├── portfolio.json      # ★ 포트폴리오 76건 (제목·고객·분류·연도·유튜브 링크)
+│   ├── portfolio.json      # ★ 포트폴리오 85건 (제목·고객·분류·연도·유튜브 링크)
 │   ├── career.json         # ★ 연혁·수상·강의·MOU
 │   └── clients.json        # 고객사 로고 목록
 ├── assets/
@@ -50,7 +50,7 @@ acamstudio-web/
 }
 ```
 
-- `category` 값: `video`(영상·광고) · `design`(웹·디자인·교재) · `campaign`(캠페인·공공) · `event`(행사·라이브)
+- `category` 값: `video`(영상·광고) · `shortform`(매장 숏폼 광고) · `design`(웹·디자인·교재) · `campaign`(캠페인·공공) · `event`(행사·라이브)
 - `type` 값: `video`(유튜브 재생) · `web`(외부 링크 새 창) · `gallery`(이미지 갤러리)
 - 유튜브 ID는 주소 `youtu.be/` 뒤 또는 `watch?v=` 뒤 11자리입니다.
 - 맨 위 `total` 숫자도 함께 고쳐 주세요.
@@ -65,7 +65,7 @@ acamstudio-web/
 
 ### CSS·JS를 고쳤을 때 (중요)
 브라우저 캐시 때문에 `assets/css/style.css`·`assets/js/main.js` 를 수정하면
-`index.html` 의 `?v=20261216a` 부분을 `?v=20261216b` 처럼 **한 글자만 바꿔** 주세요.
+`index.html` 의 `?v=20261216f` 부분을 `?v=20261216g` 처럼 **한 글자만 바꿔** 주세요.
 그래야 방문자에게 새 디자인이 바로 보입니다. (`data/*.json` 은 자동으로 새로 읽습니다.)
 
 ### 저장(배포) 방법
