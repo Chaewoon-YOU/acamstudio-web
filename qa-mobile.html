@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>모바일 미리보기 (임시 QA)</title>
+<style>
+  html,body{margin:0;background:#111;color:#eee;font-family:sans-serif}
+  .wrap{display:flex;gap:24px;padding:16px;align-items:flex-start}
+  figure{margin:0}
+  figcaption{font:12px/1.6 sans-serif;color:#bbb;padding:4px 0}
+  iframe{width:393px;height:846px;border:1px solid #444;background:#0B0B0E;display:block}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <figure>
+    <figcaption>393×846 · #clients</figcaption>
+    <iframe id="a" src="/#clients" scrolling="yes"></iframe>
+  </figure>
+  <figure>
+    <figcaption>393×846 · #logoWall (상단)</figcaption>
+    <iframe id="b" src="/#logoWall" scrolling="yes"></iframe>
+  </figure>
+  <figure>
+    <figcaption>393×846 · #logoWall + 430px</figcaption>
+    <iframe id="c" src="/#logoWall" scrolling="yes"></iframe>
+  </figure>
+</div>
+<script>
+  var f = document.getElementById('c');
+  f.addEventListener('load', function () {
+    setTimeout(function () { try { f.contentWindow.scrollBy(0, 430); } catch (e) {} }, 1200);
+  });
+</script>
+</body>
+</html>
