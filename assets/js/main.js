@@ -318,7 +318,7 @@
     .then(r => r.json())
     .then(d => {
       logoWall.innerHTML = (d.clients || []).map(c =>
-        `<div class="logo-cell"><img src="assets/img/clients/${c.file}?v=20261216t" alt="${c.name}" loading="lazy" decoding="async"></div>`).join('');
+        `<div class="logo-cell"><img src="assets/img/clients/${c.file}?v=20261216u" alt="${c.name}" loading="lazy" decoding="async"></div>`).join('');
     })
     .catch(() => { logoWall.innerHTML = ''; });
 

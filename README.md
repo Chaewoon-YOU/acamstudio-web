@@ -16,7 +16,7 @@ acamstudio-web/
 ├── 404.html                # 없는 주소로 들어왔을 때
 ├── robots.txt  sitemap.xml # 검색엔진용
 ├── data/
-│   ├── portfolio.json      # ★ 포트폴리오 244건 (제목·고객·분류·연도·유튜브 링크)
+│   ├── portfolio.json      # ★ 포트폴리오 247건 (제목·고객·분류·연도·유튜브 링크)
 │   ├── career.json         # ★ 연혁·수상·강의·MOU
 │   └── clients.json        # 고객사 로고 목록
 ├── assets/
@@ -123,7 +123,7 @@ GitHub 웹에서 해당 파일을 열고 ✏️ → 수정 → **Commit changes*
 | `llms.txt` | AI 검색·요약 엔진(ChatGPT·Perplexity·Gemini 등)이 인용할 수 있는 공식 사이트 요약 |
 | `index.html` 의 JSON-LD | Organization · ProfessionalService/LocalBusiness · WebSite · FAQPage · BreadcrumbList · OfferCatalog |
 | `sitemap.xml` / `robots.txt` | 검색엔진 수집 경로 (robots.txt에 llms.txt·sitemap 명시) |
-| `assets/img/og-image-v2.jpg` | 검색·SNS 공유 썸네일 (1200×630, 촬영 현장 스틸) |
+| `assets/img/og-image-v3.jpg` | 검색·SNS 공유 썸네일 (1200×630, 다크 시네마 카메라 세트) |
 
 ### 검색엔진 등록 (도메인 연결 후 1회)
 
