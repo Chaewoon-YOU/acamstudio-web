@@ -21,7 +21,7 @@
   --gold-soft:rgba(201,169,106,.12);
   --red:#e5484d;
   --radius:22px;
-  --head-h:64px;
+  --head-h:76px;
   --ease-out:cubic-bezier(.2,.8,.2,1);
   --ease-shutter:cubic-bezier(.77,0,.18,1);
   --font-kr:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,system-ui,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
@@ -135,7 +135,7 @@ ul,ol{padding:0;list-style:none}
 .burger.is-open span:nth-child(2){transform:translateY(-4.25px) rotate(-45deg);width:24px}
 
 .brand{display:inline-flex;align-items:center;justify-content:center;justify-self:center;line-height:0}
-.brand__logo{height:21px;width:auto;display:block;filter:brightness(1.06)}
+.brand__logo{height:44px;width:auto;display:block;filter:brightness(1.08)}
 .brand__text{display:none}
 
 .site-head__right{justify-self:end;display:flex;align-items:center;gap:10px}
@@ -531,7 +531,7 @@ body.is-ready .hero__stats{transition-delay:1.05s}
 .site-foot{border-top:1px solid var(--line);background:#080706;padding:clamp(46px,6vw,78px) 0 34px;font-size:.8rem;color:var(--dim)}
 .site-foot__quote{text-align:center;font-size:.78rem;color:var(--dim);margin-bottom:34px}
 .site-foot__top{display:flex;align-items:center;justify-content:space-between;gap:20px 24px;flex-wrap:wrap;padding-bottom:24px;border-bottom:1px solid var(--line-soft)}
-.brand--foot .brand__logo{height:23px}
+.brand--foot .brand__logo{height:40px}
 .site-foot__nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-family:var(--font-ui);font-size:.64rem;letter-spacing:.2em;color:var(--muted)}
 .site-foot__nav a:hover{color:var(--gold)}
 .site-foot__sns a{font-family:var(--font-ui);font-size:.64rem;letter-spacing:.2em;color:var(--gold)}
@@ -627,7 +627,7 @@ body.is-ready .hero__stats{transition-delay:1.05s}
   .drawer__grid{gap:36px}
 }
 @media (max-width:900px){
-  :root{--head-h:60px}
+  :root{--head-h:68px}
   .section__head--row{display:block}
   .section__lede--right{text-align:left;margin-top:14px;max-width:560px}
   .fields__body{display:block}
@@ -718,7 +718,7 @@ body.is-ready .hero__stats{transition-delay:1.05s}
   .modal__panel--sheet .modal__close{top:10px;right:10px}
   .head-cta{padding:8px 12px;font-size:.72rem}
   .head-cta i{display:none}
-  .brand__logo{height:19px}
+  .brand__logo{height:36px}
   .drawer__inner{width:calc(100% - 36px)}
   .drawer__nav a{font-size:clamp(1.9rem,10.5vw,2.7rem);padding:13px 0;gap:12px}
   .drawer__nav a small{font-size:.66rem}
