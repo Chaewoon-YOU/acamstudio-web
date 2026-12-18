@@ -509,7 +509,7 @@ def header_block(cfg: dict) -> str:
     <div class="drawer__foot">
       <a href="tel:+821032708588">{cfg['phone']}</a>
       <a href="mailto:{cfg['email']}">{cfg['email']}</a>
-      <a href="{cfg['instagram']}" target="_blank" rel="noopener">INSTAGRAM ↗</a>
+      <a href="{cfg['instagram']}" target="_blank" rel="noopener">INSTAGRAM ↗</a> <a href="{cfg.get('youtube', 'https://www.youtube.com/@acamstudio9548')}" target="_blank" rel="noopener">YOUTUBE ↗</a>
     </div>
   </div>
 </div>
@@ -535,7 +535,7 @@ def footer_block(cfg: dict) -> str:
         <a href="/#contact">CONTACT</a>
       </nav>
       <div class="site-foot__sns">
-        <a href="{cfg['instagram']}" target="_blank" rel="noopener">INSTAGRAM ↗</a>
+        <a href="{cfg['instagram']}" target="_blank" rel="noopener">INSTAGRAM ↗</a> <a href="{cfg.get('youtube', 'https://www.youtube.com/@acamstudio9548')}" target="_blank" rel="noopener">YOUTUBE ↗</a>
       </div>
     </div>
     <p class="site-foot__center">고객센터 : +82)10 - 3270 - 8588&nbsp;&nbsp;운영시간 : 평일 09:00 ~ 18:00 (토, 일 공휴일 휴무)</p>
