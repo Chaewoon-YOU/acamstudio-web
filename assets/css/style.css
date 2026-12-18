@@ -534,6 +534,7 @@ body.is-ready .hero__stats{transition-delay:1.05s}
 .brand--foot .brand__logo{height:40px}
 .site-foot__nav{display:flex;flex-wrap:wrap;gap:8px 22px;font-family:var(--font-ui);font-size:.64rem;letter-spacing:.2em;color:var(--muted)}
 .site-foot__nav a:hover{color:var(--gold)}
+.site-foot__sns{display:flex;flex-wrap:wrap;gap:8px 18px}
 .site-foot__sns a{font-family:var(--font-ui);font-size:.64rem;letter-spacing:.2em;color:var(--gold)}
 .site-foot__center{margin-top:22px;color:var(--muted);text-align:center;font-size:.78rem}
 .site-foot__area{margin-top:8px;color:var(--dim);text-align:center;font-size:.76rem}
