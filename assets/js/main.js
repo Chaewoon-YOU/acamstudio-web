@@ -565,6 +565,14 @@
     if (img.src.includes('maxresdefault')) img.src = img.src.replace('maxresdefault', 'hqdefault');
     else img.closest('.card__media, .feat__media, .field__th')?.classList.add('is-empty');
   };
+  /* maxresdefault 가 없는 영상은 120x90 회색 플레이스홀더가 로드돼
+     error 이벤트가 안 걸릴 수 있어 naturalWidth 로도 확인한다. */
+  const watchThumb = (img) => {
+    img.addEventListener('error', thumbFallback);
+    img.addEventListener('load', () => { if (img.naturalWidth <= 120) thumbFallback({ target: img }); });
+    if (img.complete && img.naturalWidth <= 120) thumbFallback({ target: img });
+  };
+  document.querySelectorAll('img').forEach(watchThumb);
 
   const cardHTML = (w) => {
     const flag = w.isNew ? '<span class="card__flag card__flag--new">NEW</span>'
@@ -592,7 +600,7 @@
     const list = filter === 'all' ? works : works.filter(w => w.field === filter);
     const slice = list.slice(0, shown);
     grid.innerHTML = slice.map(cardHTML).join('');
-    grid.querySelectorAll('img').forEach(img => img.addEventListener('error', thumbFallback));
+    grid.querySelectorAll('img').forEach(watchThumb);
     $$('.card', grid).forEach(btn => btn.addEventListener('click', () => {
       const w = works.find(x => x.id === btn.dataset.id);
       if (w) openWork(w);
@@ -658,7 +666,7 @@
     }
     const cards = $$('.ring-card', trackEl);
     const dots = dotsEl ? $$('button', dotsEl) : [];
-    cards.forEach(c => c.addEventListener('error', thumbFallback, true));
+    cards.forEach(c => c.querySelectorAll('img').forEach(watchThumb));
 
     trackEl.style.setProperty('--step', step + 'rad');
     function sizeRing() {
