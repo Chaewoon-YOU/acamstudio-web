@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-18T14:02:18+09:00",
+  "generated": "2026-12-18T14:02:27+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
