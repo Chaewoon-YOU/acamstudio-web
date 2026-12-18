@@ -148,7 +148,7 @@ category: case          # trend | case
 tags: 3D 제품 홍보영상, 기업홍보영상, 수원 영상제작
 cover: cover.jpg        # images/ 안의 대표 이미지
 coverAlt: 대표 이미지 설명
-readingMinutes: 8
+# readingMinutes: 8     # 생략하면 본문 글자 수(공백 제외 ÷ 480자/분)로 자동 계산
 ---
 
 도입 문단…

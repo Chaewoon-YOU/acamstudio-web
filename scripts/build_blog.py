@@ -50,6 +50,12 @@ KST = timezone(timedelta(hours=9))
 SITE_NAME = "에이캠스튜디오"
 SITE_NAME_EN = "ACAM STUDIO"
 
+# 한국어 묵독 기준: 공백 제외 분당 약 450~500자 (읽기 속도 연구·계산기 공통 기준값 500자의 보수적 중간값)
+READING_CHARS_PER_MIN = 480
+
+# 아티클 하단 CTA 가 가리키는 홈페이지 문의 폼 앵커
+INQUIRY_ANCHOR = "/#inquiry"
+
 
 # --------------------------------------------------------------------------
 # 유틸
@@ -293,6 +299,17 @@ def resolve_category(cfg: dict, value: str) -> dict:
     return {"id": value or "case", "ko": value or "제작 케이스", "en": "Case Study", "description": ""}
 
 
+def estimate_reading_minutes(text: str) -> int:
+    """본문 분량으로 읽는 시간을 계산한다.
+
+    한국어 묵독 기준(공백 제외 분당 약 450~500자)으로 계산한다.
+    기존에는 어절 수(단어) ÷ 420 을 썼는데, 한국어는 어절 하나가 3~4글자라
+    실제보다 훨씬 짧게(3분 내외) 나왔다. 글자 수 기준으로 바꾼다.
+    """
+    chars = len(re.sub(r"\s+", "", text))
+    return max(1, round(chars / READING_CHARS_PER_MIN))
+
+
 def inject_dims(html_body: str, folder: Path) -> str:
     """본문 이미지에 width/height 를 붙여 레이아웃 시프트(CLS)를 막는다."""
     if not HAS_PIL:
@@ -335,7 +352,7 @@ def load_posts(cfg: dict) -> list[dict]:
         cover = meta.get("cover", "cover.jpg")
         html_body = inject_dims(md_to_html(body), folder)
         text = strip_tags(html_body)
-        words = len(re.findall(r"[가-힣]+|[A-Za-z0-9]+", text))
+        reading = meta.get("readingMinutes") or estimate_reading_minutes(text)
         posts.append(
             {
                 "slug": slug,
@@ -352,7 +369,7 @@ def load_posts(cfg: dict) -> list[dict]:
                 "tags": parse_list(meta.get("tags", "")),
                 "cover": cover,
                 "cover_alt": meta.get("coverAlt", meta.get("title", "")),
-                "reading": meta.get("readingMinutes") or max(3, round(words / 420)),
+                "reading": reading,
                 "body": html_body,
                 "url": f"{cfg['baseUrl']}/blog/{slug}/",
                 "path": f"/blog/{slug}/",
@@ -601,7 +618,7 @@ def cta_block(cfg: dict) -> str:
         <h2>영상·웹·디자인을 한 팀에서.<br>기획부터 배포까지 에이캠스튜디오가 맡습니다.</h2>
         <p>제품 자료와 필요한 결과물만 알려주시면 범위와 견적을 정리해 드립니다.</p>
         <div class="blog-cta__links">
-          <a class="blog-btn blog-btn--gold" href="/#contact">프로젝트 문의 <i aria-hidden="true">↗</i></a>
+          <a class="blog-btn blog-btn--gold" href="{cfg['baseUrl']}{INQUIRY_ANCHOR}">프로젝트 문의하기 <i aria-hidden="true">→</i></a>
           <a class="blog-btn" href="mailto:{cfg['email']}">{cfg['email']}</a>
           <a class="blog-btn" href="tel:+821032708588">010-3270-8588</a>
         </div>
@@ -880,7 +897,8 @@ def build_post(cfg: dict, post: dict, posts: list[dict]) -> str:
         <h2>이런 영상이 필요하신가요?</h2>
         <p>제품 도면과 필요한 결과물만 알려주시면 범위·일정·견적을 정리해 드립니다. 영상부터 홈페이지·상세페이지까지 한 팀에서 진행합니다.</p>
         <div class="article__cta-links">
-          <a class="blog-btn blog-btn--gold" href="/#contact">프로젝트 문의 <i aria-hidden="true">↗</i></a>
+          <a class="blog-btn blog-btn--gold" href="{cfg['baseUrl']}{INQUIRY_ANCHOR}">프로젝트 문의하기 <i aria-hidden="true">→</i></a>
+          <a class="blog-btn" href="tel:+821032708588">010-3270-8588</a>
           <a class="blog-btn" href="mailto:{cfg['email']}">{cfg['email']}</a>
         </div>
       </aside>

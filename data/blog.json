@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-18T14:02:27+09:00",
+  "generated": "2026-12-18T14:25:05+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -26,7 +26,7 @@
   "posts": [
     {
       "slug": "3d-product-video-case",
-      "title": "3D 제품 홍보영상 제작 | 실물로 설명이 안 되는 기술을 화면으로",
+      "title": "3D 제품·기업홍보영상 제작 | 실물로 설명이 안 되는 기술을 화면으로",
       "subtitle": "콘스탄텍 피드체크 · 정우정밀 기업홍보영상 · 에어패스 시설영상 사례",
       "description": "사료빈 내부, 밸브 단면, 설치 현장처럼 카메라로 담을 수 없는 것을 3D로 만들고 실사와 합성한 기록. 콘스탄텍 피드체크 3D 제품 영상과 정우정밀·에어패스 기업홍보영상 제작 사례를 제작 순서와 스펙 카드, 견적 기준까지 정리했습니다.",
       "date": "2026-12-18",
@@ -56,7 +56,7 @@
       "cover": "https://acamstudio.co.kr/blog/3d-product-video-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/3d-product-video-case/",
       "path": "/blog/3d-product-video-case/",
-      "readingMinutes": "9"
+      "readingMinutes": 9
     },
     {
       "slug": "kia-nepal-campaign-case",
@@ -83,7 +83,7 @@
       "cover": "https://acamstudio.co.kr/blog/kia-nepal-campaign-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/kia-nepal-campaign-case/",
       "path": "/blog/kia-nepal-campaign-case/",
-      "readingMinutes": "9"
+      "readingMinutes": 10
     },
     {
       "slug": "eum-barrier-free-case",
@@ -105,12 +105,13 @@
         "교재 디자인",
         "올인원 제작",
         "수원 영상제작",
+        "강릉 영상제작",
         "에이캠스튜디오"
       ],
       "cover": "https://acamstudio.co.kr/blog/eum-barrier-free-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/eum-barrier-free-case/",
       "path": "/blog/eum-barrier-free-case/",
-      "readingMinutes": "9"
+      "readingMinutes": 9
     }
   ]
 }
