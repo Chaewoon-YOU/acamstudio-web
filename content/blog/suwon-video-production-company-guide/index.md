@@ -63,7 +63,7 @@ coverAlt: 수원 영상제작 업체 고르는 기준 — 촬영 현장 이미�
 
 ![영상과 함께 만든 홈페이지 — 채널을 한 팀에서 설계한 사례](https://acamstudio.co.kr/assets/img/works/eum-gangwon-web.jpg)
 
-![이음 강사 소개 영상 — 박은지 강사 (유튜브 썸네일, 자막 없는 화면)](https://i.ytimg.com/vi/iHZ1iv3CQ0A/maxresdefault.jpg)
+![이음 강사 소개 영상 — 박은지 강사 (유튜브 썸네일, 자막 없는 화면)](https://i.ytimg.com/vi/iHZ1iv3CQ0A/hqdefault.jpg)
 
 ![배리어프리 인터뷰 촬영 스틸컷 — 낮은 앵글로 보폭까지 담은 화면](https://acamstudio.co.kr/assets/img/works/eum-parkeunji.jpg)
 
