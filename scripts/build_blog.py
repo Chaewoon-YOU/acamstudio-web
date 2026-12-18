@@ -35,6 +35,13 @@ import sys
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
+try:
+    from PIL import Image  # 이미지 크기 주입(CLS 방지). 없으면 생략
+    HAS_PIL = True
+except ImportError:
+    HAS_PIL = False
+
+
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content" / "blog"
 OUT_BLOG = ROOT / "blog"
@@ -286,6 +293,28 @@ def resolve_category(cfg: dict, value: str) -> dict:
     return {"id": value or "case", "ko": value or "제작 케이스", "en": "Case Study", "description": ""}
 
 
+def inject_dims(html_body: str, folder: Path) -> str:
+    """본문 이미지에 width/height 를 붙여 레이아웃 시프트(CLS)를 막는다."""
+    if not HAS_PIL:
+        return html_body
+
+    def rep(m: re.Match) -> str:
+        src = m.group(1)
+        if not src.startswith("images/"):
+            return m.group(0)
+        path = folder / src
+        if not path.exists():
+            return m.group(0)
+        try:
+            with Image.open(path) as im:
+                w, h = im.size
+        except Exception:
+            return m.group(0)
+        return f'<img src="{src}" alt="{m.group(2)}" width="{w}" height="{h}"'
+
+    return re.sub(r'<img src="([^"]+)" alt="([^"]*)"', rep, html_body)
+
+
 def load_posts(cfg: dict) -> list[dict]:
     posts = []
     for folder in sorted(CONTENT.iterdir()):
@@ -304,7 +333,7 @@ def load_posts(cfg: dict) -> list[dict]:
             dt = datetime.now(KST)
         cat = resolve_category(cfg, meta.get("category", ""))
         cover = meta.get("cover", "cover.jpg")
-        html_body = md_to_html(body)
+        html_body = inject_dims(md_to_html(body), folder)
         text = strip_tags(html_body)
         words = len(re.findall(r"[가-힣]+|[A-Za-z0-9]+", text))
         posts.append(
