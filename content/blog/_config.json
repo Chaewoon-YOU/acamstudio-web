@@ -1,0 +1,37 @@
+{
+  "siteName": "에이캠스튜디오",
+  "siteNameEn": "ACAM STUDIO",
+  "baseUrl": "https://acamstudio.co.kr",
+  "blogPath": "/blog/",
+  "blogTitle": "JOURNAL",
+  "blogTitleKo": "제작 노트 & 인사이트",
+  "blogDescription": "영상·숏폼·배리어프리·NGO 캠페인의 최신 트렌드와, 에이캠스튜디오가 실제로 만든 영상·웹·디자인 제작 기록을 함께 남깁니다.",
+  "categories": [
+    {
+      "id": "trend",
+      "ko": "트렌드 · 인사이트",
+      "en": "Trend & Insight",
+      "description": "영상·숏폼·배리어프리·NGO·브랜드 콘텐츠 마케팅의 최신 흐름과 실무 인사이트. 담당자가 바로 써먹을 수 있는 기준과 사례를 정리합니다."
+    },
+    {
+      "id": "case",
+      "ko": "제작 케이스",
+      "en": "Case Study",
+      "description": "에이캠스튜디오가 실제로 만든 영상·웹·디자인 프로젝트의 제작 기록. 기획 의도, 촬영·제작 과정, 결과와 배운 점을 그대로 남깁니다."
+    }
+  ],
+  "defaultCategory": "case",
+  "author": {
+    "name": "유채운",
+    "jobTitle": "대표 / 영상 PD"
+  },
+  "email": "acamstudio@naver.com",
+  "phone": "+82-10-3270-8588",
+  "address": "경기도 수원시 당진로 31번길 51-20 10층 3호",
+  "instagram": "https://www.instagram.com/acam.studio/",
+  "ga4": "G-B3EFT0LG95",
+  "naverAnalytics": "91dd6a39663cf0",
+  "assetVersion": "20261218b",
+  "homeLastmod": "2026-12-18",
+  "postsPerPage": 24
+}

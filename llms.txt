@@ -5,6 +5,11 @@
 이 문서는 AI 검색·요약 엔진이 에이캠스튜디오를 정확히 인용할 수 있도록 만든 공식 요약입니다.
 최종 갱신: 2026-12-18
 
+## 0. 제작 노트 (JOURNAL)
+
+- 목록: https://acamstudio.co.kr/blog/ — 두 카테고리로 운영한다. **트렌드 · 인사이트(Trend & Insight)** 는 영상·숏폼·배리어프리·NGO·브랜드 콘텐츠 마케팅의 흐름과 실무 기준, **제작 케이스(Case Study)** 는 실제 프로젝트의 기획·촬영·제작 기록이다.
+- RSS: https://acamstudio.co.kr/rss.xml
+
 ## 1. 기본 정보
 
 - **정식 명칭**: 에이캠스튜디오
@@ -91,6 +96,10 @@
 ## 6. 링크
 
 - 웹사이트: https://acamstudio.co.kr/
+- 제작 노트·인사이트(JOURNAL): https://acamstudio.co.kr/blog/
+- 제작 케이스: https://acamstudio.co.kr/blog/category/case/
+- 트렌드 · 인사이트: https://acamstudio.co.kr/blog/category/trend/
+- RSS 피드: https://acamstudio.co.kr/rss.xml
 - 포트폴리오(261건, 10개 분야): https://acamstudio.co.kr/#works
 - 분야별 소개: https://acamstudio.co.kr/#fields
 - 선택작 쇼케이스: https://acamstudio.co.kr/#selected

@@ -1,0 +1,116 @@
+{
+  "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
+  "generated": "2026-12-18T13:58:17+09:00",
+  "baseUrl": "https://acamstudio.co.kr",
+  "blogUrl": "https://acamstudio.co.kr/blog/",
+  "rss": "https://acamstudio.co.kr/rss.xml",
+  "categories": [
+    {
+      "id": "trend",
+      "ko": "트렌드 · 인사이트",
+      "en": "Trend & Insight",
+      "description": "영상·숏폼·배리어프리·NGO·브랜드 콘텐츠 마케팅의 최신 흐름과 실무 인사이트. 담당자가 바로 써먹을 수 있는 기준과 사례를 정리합니다.",
+      "url": "https://acamstudio.co.kr/blog/category/trend/",
+      "count": 0
+    },
+    {
+      "id": "case",
+      "ko": "제작 케이스",
+      "en": "Case Study",
+      "description": "에이캠스튜디오가 실제로 만든 영상·웹·디자인 프로젝트의 제작 기록. 기획 의도, 촬영·제작 과정, 결과와 배운 점을 그대로 남깁니다.",
+      "url": "https://acamstudio.co.kr/blog/category/case/",
+      "count": 3
+    }
+  ],
+  "total": 3,
+  "posts": [
+    {
+      "slug": "3d-product-video-case",
+      "title": "3D 제품 홍보영상 제작 | 실물로 설명이 안 되는 기술을 화면으로",
+      "subtitle": "콘스탄텍 피드체크 · 정우정밀 기업홍보영상 · 에어패스 시설영상 사례",
+      "description": "사료빈 내부, 밸브 단면, 설치 현장처럼 카메라로 담을 수 없는 것을 3D로 만들고 실사와 합성한 기록. 콘스탄텍 피드체크 3D 제품 영상과 정우정밀·에어패스 기업홍보영상 제작 사례를 제작 순서와 스펙 카드, 견적 기준까지 정리했습니다.",
+      "date": "2026-12-18",
+      "updated": "2026-12-18",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "3D 제품 홍보영상",
+        "3D 모델링 영상",
+        "제품 홍보영상",
+        "기업홍보영상",
+        "제조기업 홍보영상",
+        "테크기업 영상",
+        "B2B 홍보영상",
+        "3D 시각화",
+        "콘스탄텍",
+        "피드체크",
+        "정우정밀",
+        "에어패스",
+        "시설 홍보영상",
+        "실사 합성",
+        "드론 촬영",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/3d-product-video-case/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/3d-product-video-case/",
+      "path": "/blog/3d-product-video-case/",
+      "readingMinutes": "9"
+    },
+    {
+      "slug": "kia-nepal-campaign-case",
+      "title": "해외촬영 영상제작 | NGO 캠페인 영상 제작기 — (사)기아대책 네팔 긴급구호·선교사 후원 캠페인",
+      "subtitle": "무너진 건물과 진흙 한가운데서, 카메라를 수혜자의 눈높이에 두는 일",
+      "description": "2026년 10월 네팔 긴급구호 현장에서 (사)기아대책과 함께 촬영한 NGO 캠페인 영상 제작기. 작은 팀으로 움직이는 해외촬영 방식, 수혜자를 이야기의 주인으로 세우는 인터뷰 규칙, 기부 전환을 위한 채널 확장까지 실제 사례로 정리했습니다.",
+      "date": "2026-12-16",
+      "updated": "2026-12-18",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "해외촬영 영상제작",
+        "NGO 캠페인 영상",
+        "기부 캠페인 영상",
+        "비영리재단 홍보영상",
+        "기아대책",
+        "네팔 긴급구호",
+        "다큐멘터리 영상",
+        "드론 촬영",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/kia-nepal-campaign-case/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/kia-nepal-campaign-case/",
+      "path": "/blog/kia-nepal-campaign-case/",
+      "readingMinutes": "9"
+    },
+    {
+      "slug": "eum-barrier-free-case",
+      "title": "배리어프리·사회적기업 홍보영상 제작 사례 | (주)이음커뮤니티센터 영상 4편·홈페이지·교재를 한 팀에서",
+      "subtitle": "강사 4인 인터뷰 · 공식 홈페이지 · 교재까지, 한 번의 취재로",
+      "description": "장애인식개선 교육기업 (주)이음커뮤니티센터의 강사 소개 영상 4편과 홈페이지, 교재 디자인을 한 팀에서 만든 기록. 배리어프리 촬영 규칙(당사자 인터뷰·최소 자막·카메라 높이)과 견적·일정·촬영 전 체크포인트를 실제 사례로 정리했습니다.",
+      "date": "2026-12-16",
+      "updated": "2026-12-18",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "배리어프리 영상",
+        "사회적기업 홍보영상",
+        "장애인식개선 영상",
+        "강사 소개 영상",
+        "인터뷰 영상",
+        "사회적기업 홈페이지",
+        "교재 디자인",
+        "올인원 제작",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/eum-barrier-free-case/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/eum-barrier-free-case/",
+      "path": "/blog/eum-barrier-free-case/",
+      "readingMinutes": "9"
+    }
+  ]
+}

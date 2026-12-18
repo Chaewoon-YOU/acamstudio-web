@@ -75,6 +75,127 @@ acamstudio-web/
 GitHub 웹에서 해당 파일을 열고 ✏️ → 수정 → **Commit changes** 를 누르면
 1~2분 뒤 사이트에 자동 반영됩니다. (Actions 탭에서 배포 진행 상황 확인)
 
+## 2-1. 블로그(JOURNAL) — /blog/ 추가·발행 방법
+
+홈페이지 안에 제작 노트 블로그가 들어 있습니다. 글은 **마크다운 한 개 + 이미지 폴더**로만 관리하고,
+빌드 스크립트가 목록·상세 페이지·RSS·사이트맵을 한꺼번에 만들어 줍니다.
+
+### 구조
+
+```
+content/blog/
+├── _config.json              # 사이트 정보·카테고리·에셋 버전
+├── 3d-product-video-case/
+│   ├── index.md              # 글 본문(프론트매터 + 마크다운)
+│   ├── cover.jpg             # 대표(OG) 이미지 1200×675
+│   └── images/               # 본문 이미지
+└── ...
+blog/                         # ★ 자동 생성 — 직접 수정하지 마세요
+├── index.html                # 전체 목록 + 카테고리 탭
+├── category/trend/index.html # 트렌드 · 인사이트
+├── category/case/index.html  # 제작 케이스
+└── <slug>/index.html         # 글 상세
+scripts/build_blog.py         # 빌드
+scripts/new_post.py           # 새 글 뼈대
+scripts/import_draft.py       # 네이버 초안 → 사이트 글 변환
+data/blog.json                # ★ 자동 생성 — 글 목록 데이터(외부 스크립트·자동화가 읽음)
+rss.xml                       # ★ 자동 생성 — RSS 2.0 피드
+sitemap.xml                   # ★ 자동 생성 — 홈 + /blog/ + 카테고리 + 전체 글
+```
+
+### 카테고리는 두 개
+
+| id | 이름 | 영문 | 내용 |
+| --- | --- | --- | --- |
+| `trend` | 트렌드 · 인사이트 | Trend & Insight | 영상·숏폼·배리어프리·NGO·브랜드 콘텐츠 마케팅의 최신 뉴스·트렌드·실무 인사이트 |
+| `case` | 제작 케이스 | Case Study | 에이캠스튜디오가 실제로 만든 영상·웹·디자인 제작사례 |
+
+카테고리를 늘리려면 `content/blog/_config.json` 의 `categories` 에 `{id, ko, en, description}` 을 추가하면
+목록 탭·카테고리 페이지·사이트맵·data/blog.json 이 함께 생성됩니다.
+
+### 글 한 편 추가하기 (3가지 중 하나)
+
+**① 네이버 블로그 초안을 그대로 가져오기 (매일 자동발행용)**
+
+```bash
+python3 scripts/import_draft.py --draft work/blog-draft-5 --slug store-shortform-ad --category case
+```
+
+- `--draft` : `post.md` + `images/` 가 있는 초안 폴더
+- `--slug` : 주소가 됩니다 → `/blog/store-shortform-ad/`
+- `--category` : `trend` 또는 `case`
+- `[[IMAGE:파일]]`, `*▲ 캡션*`, `▶ YouTube 영상: URL`, `**Q. …**` 를 사이트 형식으로 바꾸고,
+  이미지를 JPG로 변환해 복사합니다. 뒤쪽의 '제작 근거 기록·임시저장 상태·태그' 블록은 잘라냅니다.
+- 변환 후 `index.md` 를 열어 **제목·description·태그·캡션을 다듬는 것이 기본**입니다.
+
+**② 새 글 뼈대부터 쓰기**
+
+```bash
+python3 scripts/new_post.py --slug trend-shortform-2026 --title "2026 숏폼 트렌드" --category trend
+```
+
+**③ 폴더를 직접 만들기**
+`content/blog/<slug>/index.md` 를 아래 형식으로 만들면 됩니다.
+
+```markdown
+---
+title: 글 제목 (검색 키워드를 앞부분에)
+subtitle: 한 줄 부제 (없으면 비움)
+description: 메타 description — 150자 내외, 검색 결과에 보이는 문장
+date: 2026-12-20
+updated: 2026-12-20
+category: case          # trend | case
+tags: 3D 제품 홍보영상, 기업홍보영상, 수원 영상제작
+cover: cover.jpg        # images/ 안의 대표 이미지
+coverAlt: 대표 이미지 설명
+readingMinutes: 8
+---
+
+도입 문단…
+
+![캡션](images/01-shot.jpg)
+
+## 1. 프로젝트 요약
+
+| 구분 | 내용 |
+| --- | --- |
+| 클라이언트 |  |
+
+@video[유튜브ID11자리|영상 설명 · 러닝타임]
+```
+
+지원하는 마크다운: `##` `###` 제목, **굵게**, *기울임*, `-`/`1.` 목록, `>` 인용, `|` 표,
+`![캡션](이미지)`, `[링크](주소)`, `@video[ID|캡션]`(유튜브 카드).
+
+### 빌드 & 배포
+
+```bash
+python3 scripts/build_blog.py        # blog/ · data/blog.json · rss.xml · sitemap.xml 생성
+python3 scripts/build_blog.py --check  # 쓰지 않고 검사만
+git add -A && git commit -m "블로그: 새 글 제목" && git push origin main
+```
+
+푸시 후 1~2분이면 https://acamstudio.co.kr/blog/ 에 반영됩니다.
+빌드 결과물(`blog/`·`rss.xml`·`sitemap.xml`·`data/blog.json`)도 함께 커밋해야 라이브에 올라갑니다.
+
+### 매일 1편 자동 발행 규칙 (권장)
+
+1. 매일 아침 스케줄 작업(📝 네이버 블로그 매일 1편 임시저장)이 `work/blog-draft-N/post.md` + `images/` 를 만듭니다.
+2. 원고가 확정되면(사용자 확인 후) `scripts/import_draft.py` → `scripts/build_blog.py` → 커밋·푸시.
+3. **카테고리는 번갈아 발행합니다.** 예: 월·수·금은 `case`(제작 케이스), 화·목은 `trend`(트렌드 · 인사이트),
+   토요일은 그 주에 나온 뉴스·정책·트렌드를 묶은 `trend` 1편. 두 카테고리 모두 비어 있는 날이 없게 하는 것이 목표입니다.
+4. 하루 두 편을 올릴 때는 `case` 1편 + `trend` 1편을 함께 올립니다(같은 날짜면 최신 글이 위로).
+5. 제목은 카테고리별 공식을 따릅니다.
+   - `case` : `[프로젝트 유형] 제작 사례 | [클라이언트·결과] — [핵심 방법]`
+   - `trend` : `[키워드] [연도] | [담당자가 바로 쓸 수 있는 결론]`
+
+### 자주 하는 실수
+
+- `blog/` 폴더를 직접 고치면 다음 빌드에서 사라집니다. 반드시 `content/blog/` 를 고치세요.
+- 새 글에 `cover.jpg` 가 없으면 목록 카드·OG 이미지가 깨집니다. 1200×675 JPG를 넣으세요.
+- `assets/css/blog.css`·`assets/js/blog.js` 를 고쳤다면 `content/blog/_config.json` 의 `assetVersion` 을
+  `20261218b` → `20261218c` 처럼 올려 주세요(브라우저 캐시).
+
 ## 3. 문의 폼
 
 - `index.html` 의 폼은 **FormSubmit**(활성화 완료)을 통해 `acamstudio@naver.com` 으로 전송됩니다.
