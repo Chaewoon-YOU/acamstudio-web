@@ -40,6 +40,22 @@
     if (e.key === 'Escape' && drawer && !drawer.hidden) closeDrawer();
   });
 
+  /* ---------- 유튜브 썸네일 폴백 ----------
+     maxresdefault 가 없는 영상은 유튜브가 120x90 회색 플레이스홀더를
+     돌려줘서 onerror 가 안 걸릴 수 있다. naturalWidth 로도 확인한다. */
+  const fixThumb = (img) => {
+    if (!img.src.includes('i.ytimg.com') || img.dataset.fb) return;
+    if (img.src.includes('maxresdefault')) {
+      img.dataset.fb = '1';
+      img.src = img.src.replace('maxresdefault', 'hqdefault');
+    }
+  };
+  document.querySelectorAll('img').forEach((img) => {
+    img.addEventListener('error', () => fixThumb(img));
+    img.addEventListener('load', () => { if (img.naturalWidth <= 120) fixThumb(img); });
+    if (img.complete && img.naturalWidth <= 120) fixThumb(img);
+  });
+
   /* ---------- 본문 링크 추적 (GA4) ---------- */
   document.querySelectorAll('.prose a[href^="http"]').forEach((a) => {
     a.addEventListener('click', () => {
