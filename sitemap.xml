@@ -3,12 +3,20 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://acamstudio.co.kr/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://acamstudio.co.kr/assets/img/og-image-v3.jpg</image:loc>
       <image:title>에이캠스튜디오 ACAM STUDIO</image:title>
+    </image:image>
+      <image:image>
+      <image:loc>https://acamstudio.co.kr/assets/img/works/eum-jeongseungwon.jpg</image:loc>
+      <image:title>이음 정승원 강사 소개 영상 — 에이캠스튜디오</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://acamstudio.co.kr/assets/img/works/eum-gangwon-web.jpg</image:loc>
+      <image:title>이음 강원 홈페이지 — 에이캠스튜디오 웹·브랜드디자인</image:title>
     </image:image>
   </url>
 </urlset>

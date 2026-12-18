@@ -1,6 +1,22 @@
 User-agent: *
 Allow: /
 
+# AI 검색·답변 엔진 크롤러 허용 (GEO)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
+
 # AI 검색·요약 엔진용 사이트 요약 (GEO)
 Llms-txt: https://acamstudio.co.kr/llms.txt
 

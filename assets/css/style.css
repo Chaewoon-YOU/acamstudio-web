@@ -749,3 +749,9 @@ body.is-ready .hero__stats{transition-delay:1.05s}
   .field-row{opacity:1}
   .hero__slide{transition:none}
 }
+
+/* FAQ (SEO/GEO visible FAQ) */
+.faq__list{display:grid;gap:12px;max-width:880px}
+.faq__item{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px 20px}
+.faq__item summary{cursor:pointer;font-weight:700;line-height:1.5}
+.faq__item p{margin-top:10px;line-height:1.75;opacity:.85}
