@@ -30,7 +30,7 @@
   /* FormSubmit 활성화 후 발급된 주소 (이메일 주소를 페이지에 노출하지 않기 위한 값) */
   const FORM_ENDPOINT = 'https://formsubmit.co/ajax/680751af6ea3160509465e9b4cdff8a8';
   /* SELECTED WORKS 3D 링에 세울 작품 (portfolio.json의 실제 작업 id) */
-  const SHOWCASE_IDS = ['w74', 'w39', 'w44', 'w13', 'w08', 'w04', 'w120', 'w86', 'w229', 'w33', 'w206', 'w23'];
+  const SHOWCASE_IDS = ['w23', 'w31', 'w206', 'w39', 'w33', 'w34', 'w08', 'w04', 'w13', 'w44', 'w74', 'w229'];
 
   /* =====================================================================
      마케팅 설정 — data/marketing.json 에 ID를 넣으면 자동 활성화
