@@ -350,6 +350,17 @@ def load_posts(cfg: dict) -> list[dict]:
             dt = datetime.now(KST)
         cat = resolve_category(cfg, meta.get("category", ""))
         cover = meta.get("cover", "cover.jpg")
+        # cover 는 (1) 글 폴더 기준 파일명(cover.jpg), (2) 사이트 루트 경로(/assets/...),
+        # (3) 절대 URL(https://...) 모두 허용한다.
+        if cover.startswith(("http://", "https://")):
+            cover_url = cover
+            cover_path = cover
+        elif cover.startswith("/"):
+            cover_url = f"{cfg['baseUrl']}{cover}"
+            cover_path = cover
+        else:
+            cover_url = f"{cfg['baseUrl']}/blog/{slug}/images/{cover}"
+            cover_path = f"/blog/{slug}/images/{cover}"
         html_body = inject_dims(md_to_html(body), folder)
         text = strip_tags(html_body)
         reading = meta.get("readingMinutes") or estimate_reading_minutes(text)
@@ -373,8 +384,8 @@ def load_posts(cfg: dict) -> list[dict]:
                 "body": html_body,
                 "url": f"{cfg['baseUrl']}/blog/{slug}/",
                 "path": f"/blog/{slug}/",
-                "cover_url": f"{cfg['baseUrl']}/blog/{slug}/images/{cover}",
-                "cover_path": f"/blog/{slug}/images/{cover}",
+                "cover_url": cover_url,
+                "cover_path": cover_path,
             }
         )
     posts.sort(key=lambda p: (p["date"], p["slug"]), reverse=True)
@@ -1103,11 +1114,12 @@ def main() -> int:
             for f in files:
                 shutil.copy2(f, dst_dir / f.name)
             print(f"  copied {len(files)} images → blog/{p['slug']}/images/")
-        cover_src = p["folder"] / p["cover"]
-        cover_dst = dst_dir / p["cover"]
-        if cover_src.exists() and not cover_dst.exists():
-            cover_dst.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copy2(cover_src, cover_dst)
+        if not p["cover"].startswith(("http://", "https://", "/")):
+            cover_src = p["folder"] / p["cover"]
+            cover_dst = dst_dir / p["cover"]
+            if cover_src.exists() and not cover_dst.exists():
+                cover_dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(cover_src, cover_dst)
 
     print("완료.")
     return 0

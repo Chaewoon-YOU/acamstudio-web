@@ -21,21 +21,51 @@
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/category/trend/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/category/case/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://acamstudio.co.kr/blog/barrier-free-video-accessibility-guide/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://acamstudio.co.kr/blog/barrier-free-video-accessibility-guide/images/cover.jpg</image:loc>
+      <image:title>배리어프리 영상 가이드 | 자막·수어·화면해설, 기관·기업이 확인할 2026 기준</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://acamstudio.co.kr/blog/video-production-cost-and-timeline-guide/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://acamstudio.co.kr/blog/3d-product-video-case/images/cover.jpg</image:loc>
+      <image:title>영상제작 비용·기간 가이드 | 견적이 달라지는 7가지 기준</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://acamstudio.co.kr/blog/suwon-video-production-company-guide/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://acamstudio.co.kr/assets/img/hero/hero-2.jpg</image:loc>
+      <image:title>수원 영상제작 업체 고르는 기준 | 포트폴리오보다 먼저 볼 6가지</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/3d-product-video-case/</loc>
@@ -66,19 +96,5 @@
       <image:loc>https://acamstudio.co.kr/blog/eum-barrier-free-case/images/cover.jpg</image:loc>
       <image:title>배리어프리·사회적기업 홍보영상 제작 사례 | (주)이음커뮤니티센터 영상 4편·홈페이지·교재를 한 팀에서</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://acamstudio.co.kr/blog/video-production-cost-and-timeline-guide/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://acamstudio.co.kr/blog/3d-product-video-case/images/cover.jpg</image:loc><image:title>영상제작 비용·기간 가이드 — 3D 제품 홍보영상 제작 컷</image:title></image:image>
-  </url>
-  <url>
-    <loc>https://acamstudio.co.kr/blog/suwon-video-production-company-guide/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://acamstudio.co.kr/assets/img/hero/hero-2.jpg</image:loc><image:title>수원 영상제작 업체 고르는 기준 — 촬영 현장 이미지</image:title></image:image>
   </url>
 </urlset>

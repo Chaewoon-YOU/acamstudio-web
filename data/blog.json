@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-18T14:30:00+09:00",
+  "generated": "2026-12-19T10:41:19+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -11,7 +11,7 @@
       "en": "Trend & Insight",
       "description": "영상·숏폼·배리어프리·NGO·브랜드 콘텐츠 마케팅의 최신 흐름과 실무 인사이트. 담당자가 바로 써먹을 수 있는 기준과 사례를 정리합니다.",
       "url": "https://acamstudio.co.kr/blog/category/trend/",
-      "count": 2
+      "count": 3
     },
     {
       "id": "case",
@@ -22,8 +22,41 @@
       "count": 3
     }
   ],
-  "total": 5,
+  "total": 6,
   "posts": [
+    {
+      "slug": "barrier-free-video-accessibility-guide",
+      "title": "배리어프리 영상 가이드 | 자막·수어·화면해설, 기관·기업이 확인할 2026 기준",
+      "subtitle": "장애인차별금지법 제21조부터 방송법·OTT 고시, KWCAG·WCAG 2.2까지",
+      "description": "자막·한국수어·화면해설이 왜 선택이 아니라 기준이 되었는지, 장애인차별금지법 제21조와 방송법·장애인방송 고시, KWCAG 2.2·WCAG 2.2, 2025년 등록장애인 통계, 2026년 대법원 판결로 정리하고, 공공기관·기업·NGO가 영상을 발주할 때 쓸 실무 체크리스트와 유튜브·숏폼 자막 팁을 담았습니다.",
+      "date": "2026-12-19",
+      "updated": "2026-12-19",
+      "category": "trend",
+      "categoryLabel": "트렌드 · 인사이트",
+      "categoryEn": "Trend & Insight",
+      "tags": [
+        "배리어프리 영상",
+        "영상 자막",
+        "폐쇄자막",
+        "한국수어 통역",
+        "화면해설",
+        "장애인차별금지법",
+        "장애인방송 고시",
+        "KWCAG 2.2",
+        "WCAG 2.2",
+        "유튜브 자막",
+        "숏폼 자막",
+        "영상 접근성",
+        "공공기관 영상",
+        "사회적기업 홍보영상",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/barrier-free-video-accessibility-guide/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/barrier-free-video-accessibility-guide/",
+      "path": "/blog/barrier-free-video-accessibility-guide/",
+      "readingMinutes": 17
+    },
     {
       "slug": "video-production-cost-and-timeline-guide",
       "title": "영상제작 비용·기간 가이드 | 견적이 달라지는 7가지 기준",
@@ -47,7 +80,7 @@
       "cover": "https://acamstudio.co.kr/blog/3d-product-video-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/video-production-cost-and-timeline-guide/",
       "path": "/blog/video-production-cost-and-timeline-guide/",
-      "readingMinutes": 5
+      "readingMinutes": 3
     },
     {
       "slug": "suwon-video-production-company-guide",
@@ -72,7 +105,7 @@
       "cover": "https://acamstudio.co.kr/assets/img/hero/hero-2.jpg",
       "url": "https://acamstudio.co.kr/blog/suwon-video-production-company-guide/",
       "path": "/blog/suwon-video-production-company-guide/",
-      "readingMinutes": 5
+      "readingMinutes": 3
     },
     {
       "slug": "3d-product-video-case",
