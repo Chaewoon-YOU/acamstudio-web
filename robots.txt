@@ -17,7 +17,7 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-# AI 검색·요약 엔진용 사이트 요약 (GEO)
-Llms-txt: https://acamstudio.co.kr/llms.txt
+# AI 검색·요약 엔진용 사이트 요약 (GEO, 표준 지시어가 아니어서 주석 처리 — Google Search Console 오류 방지)
+# llms.txt: https://acamstudio.co.kr/llms.txt
 
 Sitemap: https://acamstudio.co.kr/sitemap.xml
