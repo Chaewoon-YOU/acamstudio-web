@@ -16,7 +16,7 @@ acamstudio-web/
 ├── 404.html                # 없는 주소로 들어왔을 때
 ├── robots.txt  sitemap.xml # 검색엔진용
 ├── data/
-│   ├── portfolio.json      # ★ 포트폴리오 261건 (제목·고객·category·field·연도·유튜브 링크)
+│   ├── portfolio.json      # ★ 포트폴리오 258건 (제목·고객·category·field·연도·유튜브 링크)
 │   ├── career.json         # ★ 연혁·수상·강의·MOU
 │   └── clients.json        # 고객사 로고 목록
 ├── assets/
@@ -301,10 +301,10 @@ git add -A && git commit -m "블로그: 새 글 제목" && git push origin main
 
 - **컨셉**: 딥 웜블랙(`#0c0b09`) + 골드(`#c9a96a`), 큰 이미지·영상 중심의 다크 시네마틱.
 - **헤더/드로어**: 왼쪽 햄버거 → 전체 화면 드로어(섹션 7개 + 10개 카테고리 바로가기 + 미리보기 이미지). 우측 상단 `프로젝트 문의`.
-- **히어로**: 7장 슬라이드(켄번즈 크로스페이드), REC 메타, 시네마틱 헤드라인, 숫자 KPI(261+/28+/10+ yrs/2021~).
+- **히어로**: 7장 슬라이드(켄번즈 크로스페이드), REC 메타, 시네마틱 헤드라인, 숫자 KPI(1000+/28+/10+ yrs/2021~).
 - **WHAT WE SHOOT (`#fields`)**: 10개 필드 목록. 데스크톱은 3.6초 자동 순환 + 호버 시 해당 대형 스테이지 이미지 전환, 모바일은 스크롤 위치에 따라 활성 행 전환. 행을 누르면 `#works`의 해당 필터로 바로 이동.
 - **SELECTED WORKS (`#selected`)**: CSS 3D 링(원근·후면 숨김·기울기). 드래그/터치 스와이프, 좌우 버튼·점·키보드(←/→) 지원. 카드를 누르면 영상 모달 재생.
-- **PORTFOLIO ARCHIVE (`#works`)**: FEATURED 2026 3장 + 10개 필터 칩(전체 261) + 12개씩 더보기.
+- **PORTFOLIO ARCHIVE (`#works`)**: FEATURED 2026 3장 + 10개 필터 칩(전체 258) + 12개씩 더보기.
 - **WHY ACAM STUDIO (`#why`)**: Q01~Q04 핵심 질문 4개(행사 현장·원팀·대형 프로젝트·납품).
 - **PARTNER & CLIENTS**: 기존 28개 화이트 로고월 유지. **CAREER**: 연혁·수상·강의·MOU 유지.
 - **CONTACT (`#contact`)**: `Let's make your scene.` + 24시간(영업일 기준) 회신 카피, 연락처·이메일 중 하나만 입력해도 되는 문의 폼(FormSubmit 동일).
