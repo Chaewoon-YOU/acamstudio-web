@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-19T10:41:19+09:00",
+  "generated": "2026-12-20T10:44:12+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -19,11 +19,44 @@
       "en": "Case Study",
       "description": "에이캠스튜디오가 실제로 만든 영상·웹·디자인 프로젝트의 제작 기록. 기획 의도, 촬영·제작 과정, 결과와 배운 점을 그대로 남깁니다.",
       "url": "https://acamstudio.co.kr/blog/category/case/",
-      "count": 3
+      "count": 4
     }
   ],
-  "total": 6,
+  "total": 7,
   "posts": [
+    {
+      "slug": "acat-barrier-free-travel-video-case",
+      "title": "무장애여행 영상 제작 사례 | 에이캣(ACAT) 시리즈 35편 — 휠체어로 다닌 수원화성·남이섬·별빛정원우주",
+      "subtitle": "본편 24편 · 하이라이트 5편 · 360 VR 4편 — 현장에서 확인한 접근성과 그 한계까지",
+      "description": "휠체어 사용자와 전국 30여 곳을 직접 다니며 만든 무장애여행 콘텐츠 '에이캣(ACAT)' 시리즈 35편의 제작 기록. 수원화성·별빛정원우주·남이섬·DMZ 곤돌라에서 확인한 동선·경사로 정보를 영상으로 남기는 법, 본편·하이라이트·360 VR 확장과 관광지 담당자 체크리스트까지.",
+      "date": "2026-12-20",
+      "updated": "2026-12-20",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "무장애여행",
+        "무장애 여행 영상",
+        "배리어프리 여행",
+        "휠체어 여행",
+        "에이캣",
+        "ACAT",
+        "열린관광지",
+        "무장애 관광",
+        "수원화성 무장애",
+        "별빛정원우주",
+        "남이섬 무장애",
+        "360 VR 여행",
+        "관광지 홍보영상",
+        "여행 콘텐츠 제작",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/acat-barrier-free-travel-video-case/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/acat-barrier-free-travel-video-case/",
+      "path": "/blog/acat-barrier-free-travel-video-case/",
+      "readingMinutes": 20
+    },
     {
       "slug": "barrier-free-video-accessibility-guide",
       "title": "배리어프리 영상 가이드 | 자막·수어·화면해설, 기관·기업이 확인할 2026 기준",

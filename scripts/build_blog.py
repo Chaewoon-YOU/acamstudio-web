@@ -310,6 +310,68 @@ def estimate_reading_minutes(text: str) -> int:
     return max(1, round(chars / READING_CHARS_PER_MIN))
 
 
+FAQ_HEADING = re.compile(r"자주\s*묻는\s*질문|FAQ", re.IGNORECASE)
+
+
+def _plain_inline(text: str) -> str:
+    """FAQ 답변용으로 마크다운 인라인 문법을 걷어낸 평문."""
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"\*\*(.+?)\*\*", r"\1", text)
+    text = re.sub(r"\*(.+?)\*", r"\1", text)
+    text = re.sub(r"`([^`]+)`", r"\1", text)
+    text = re.sub(r"^[-*·•]\s+", "", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def extract_faq(body_md: str) -> list[dict]:
+    """본문의 '자주 묻는 질문' H2 섹션에서 H3 질문 + 이어지는 문단을 Q/A로 추출한다.
+
+    FAQPage JSON-LD 스키마로 검색엔진·AI 답변에 구조화해 전달한다.
+    """
+    lines = body_md.replace("\r\n", "\n").split("\n")
+    faqs: list[dict] = []
+    in_faq = False
+    question: str | None = None
+    answer: list[str] = []
+
+    def flush() -> None:
+        nonlocal question, answer
+        if question:
+            text = _plain_inline(" ".join(answer))
+            if text:
+                faqs.append(
+                    {
+                        "@type": "Question",
+                        "name": question,
+                        "acceptedAnswer": {"@type": "Answer", "text": text},
+                    }
+                )
+        question = None
+        answer = []
+
+    for raw in lines:
+        s = raw.strip()
+        m = re.match(r"^(#{2,4})\s+(.*)$", s)
+        if m:
+            level, title = len(m.group(1)), m.group(2).strip()
+            if level == 2:
+                flush()
+                in_faq = bool(FAQ_HEADING.search(title))
+            elif in_faq and level == 3:
+                flush()
+                question = _plain_inline(title)
+            elif in_faq:
+                flush()
+            continue
+        if in_faq and question is not None and s:
+            if s.startswith(("@video", "![", "|", ">", "---")):
+                continue
+            answer.append(s)
+    flush()
+    return faqs
+
+
 def inject_dims(html_body: str, folder: Path) -> str:
     """본문 이미지에 width/height 를 붙여 레이아웃 시프트(CLS)를 막는다."""
     if not HAS_PIL:
@@ -368,6 +430,8 @@ def load_posts(cfg: dict) -> list[dict]:
             {
                 "slug": slug,
                 "folder": folder,
+                "body_md": body,
+                "faqs": extract_faq(body),
                 "title": meta.get("title", slug),
                 "subtitle": meta.get("subtitle", ""),
                 "description": meta.get("description", ""),
@@ -859,6 +923,14 @@ def build_post(cfg: dict, post: dict, posts: list[dict]) -> str:
         },
         org_jsonld(cfg),
     ]
+    if post.get("faqs"):
+        jsonld.append(
+            {
+                "@type": "FAQPage",
+                "@id": f"{post['url']}#faq",
+                "mainEntity": post["faqs"],
+            }
+        )
 
     subtitle = f'<p class="article__sub">{esc(post["subtitle"])}</p>' if post["subtitle"] else ""
 
