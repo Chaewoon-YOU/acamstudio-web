@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-20T10:44:12+09:00",
+  "generated": "2026-12-21T10:40:33+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -19,11 +19,43 @@
       "en": "Case Study",
       "description": "에이캠스튜디오가 실제로 만든 영상·웹·디자인 프로젝트의 제작 기록. 기획 의도, 촬영·제작 과정, 결과와 배운 점을 그대로 남깁니다.",
       "url": "https://acamstudio.co.kr/blog/category/case/",
-      "count": 4
+      "count": 5
     }
   ],
-  "total": 7,
+  "total": 8,
   "posts": [
+    {
+      "slug": "neca-health-info-motion-graphics-case",
+      "title": "보건의료 공공정보 영상 제작 사례 | 한국보건의료연구원(NECA) 모션그래픽 3편·기관 홍보 콘텐츠 2편",
+      "subtitle": "비타민C 정맥주사·쏘팔메토·성장호르몬 주사 — 3분에 담은 '근거'와 '전문가 상담'",
+      "description": "한국보건의료연구원(NECA)의 대국민 건강정보 모션그래픽 3편과 기관 홍보 콘텐츠 2편을 만든 제작 기록. 비타민C 정맥주사·쏘팔메토·성장호르몬 주사의 근거와 한계를 3분 영상으로 정리하는 5칸 구조, 신입사원 1인칭 브이로그 형식의 기관 홍보, 공공기관 발주 체크리스트까지.",
+      "date": "2026-12-21",
+      "updated": "2026-12-21",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "보건의료 공공정보",
+        "한국보건의료연구원",
+        "NECA",
+        "의료기술평가",
+        "의료기술재평가",
+        "공공기관 홍보영상",
+        "모션그래픽 제작",
+        "건강정보 영상",
+        "근거 기반 의학",
+        "체계적 문헌고찰",
+        "기관 홍보 콘텐츠",
+        "브이로그 형식",
+        "정보그래픽 영상",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/neca-health-info-motion-graphics-case/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/neca-health-info-motion-graphics-case/",
+      "path": "/blog/neca-health-info-motion-graphics-case/",
+      "readingMinutes": 26
+    },
     {
       "slug": "acat-barrier-free-travel-video-case",
       "title": "무장애여행 영상 제작 사례 | 에이캣(ACAT) 시리즈 35편 — 휠체어로 다닌 수원화성·남이섬·별빛정원우주",
