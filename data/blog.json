@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-21T10:40:33+09:00",
+  "generated": "2026-12-22T10:40:23+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -11,7 +11,7 @@
       "en": "Trend & Insight",
       "description": "영상·숏폼·배리어프리·NGO·브랜드 콘텐츠 마케팅의 최신 흐름과 실무 인사이트. 담당자가 바로 써먹을 수 있는 기준과 사례를 정리합니다.",
       "url": "https://acamstudio.co.kr/blog/category/trend/",
-      "count": 3
+      "count": 4
     },
     {
       "id": "case",
@@ -22,8 +22,40 @@
       "count": 5
     }
   ],
-  "total": 8,
+  "total": 9,
   "posts": [
+    {
+      "slug": "corporate-pr-video-guide-2026",
+      "title": "기업홍보영상 가이드 2026 | 목적별 유형·3분 구성·채널별 버전·발주 체크리스트",
+      "subtitle": "B2B·중소기업·기관 담당자가 발주 전에 확인할 것 — 2026년 조사·사례·법령 기준",
+      "description": "2026년 기업홍보영상의 변화와 기획·구성 방법을 목적별 유형 비교, 3분 표준 구성표, 채널별 규격·버전 매트릭스, 길이별 시청 데이터, AI 활용·표시 의무, 발주 전 체크리스트, FAQ로 정리했습니다.",
+      "date": "2026-12-22",
+      "updated": "2026-12-22",
+      "category": "trend",
+      "categoryLabel": "트렌드 · 인사이트",
+      "categoryEn": "Trend & Insight",
+      "tags": [
+        "기업홍보영상",
+        "기업 홍보영상 제작",
+        "B2B 영상",
+        "기업 영상 기획",
+        "3분 홍보영상",
+        "채용 홍보영상",
+        "제품 홍보영상",
+        "기업 유튜브",
+        "숏폼",
+        "영상 제작 가이드",
+        "AI 영상",
+        "인공지능기본법",
+        "영상 접근성",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/corporate-pr-video-guide-2026/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/corporate-pr-video-guide-2026/",
+      "path": "/blog/corporate-pr-video-guide-2026/",
+      "readingMinutes": 34
+    },
     {
       "slug": "neca-health-info-motion-graphics-case",
       "title": "보건의료 공공정보 영상 제작 사례 | 한국보건의료연구원(NECA) 모션그래픽 3편·기관 홍보 콘텐츠 2편",
