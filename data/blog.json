@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-22T10:42:45+09:00",
+  "generated": "2026-12-22T10:56:53+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -54,7 +54,7 @@
       "cover": "https://acamstudio.co.kr/blog/corporate-pr-video-guide-2026/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/corporate-pr-video-guide-2026/",
       "path": "/blog/corporate-pr-video-guide-2026/",
-      "readingMinutes": 34
+      "readingMinutes": 35
     },
     {
       "slug": "neca-health-info-motion-graphics-case",
