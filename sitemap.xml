@@ -21,21 +21,31 @@
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/category/trend/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/category/case/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://acamstudio.co.kr/blog/kangsters-wheely-x-rehab-brand-video-case/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://acamstudio.co.kr/blog/kangsters-wheely-x-rehab-brand-video-case/images/cover.jpg</image:loc>
+      <image:title>재활·휠체어 피트니스 브랜드 영상 제작 사례 | 캥스터즈 &#x27;휠리엑스&#x27; — 론칭 캠페인부터 e스포츠 대회까지 20편</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/corporate-pr-video-guide-2026/</loc>
