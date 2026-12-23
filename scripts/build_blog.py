@@ -160,7 +160,41 @@ UL = re.compile(r"^[-*·•]\s+(.+)$")
 OL = re.compile(r"^(\d+)[.)]\s+(.+)$")
 HEADING = re.compile(r"^(#{2,4})\s+(.*)$")
 VIDEO = re.compile(r"^@video\[([A-Za-z0-9_-]{6,})\|?(.*?)\]\s*$")
-IMAGE_ONLY = re.compile(r"^!\[([^\]]*)\]\(([^)\s]+)\)\s*$")
+IMAGE_LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+
+
+def parse_image_line(line: str):
+    """`![alt](src)` 한 줄을 (alt, src)로 분리한다.
+
+    캡션(alt) 안에 `[링크](주소)`가 들어가도 되도록 대괄호 깊이를 세어 닫는 `]`를 찾는다.
+    """
+    s = line.strip()
+    if not s.startswith("!["):
+        return None
+    depth = 0
+    end = -1
+    i = 2
+    while i < len(s):
+        ch = s[i]
+        if ch == "[":
+            depth += 1
+        elif ch == "]":
+            if depth == 0:
+                end = i
+                break
+            depth -= 1
+        i += 1
+    if end < 0 or end + 1 >= len(s) or s[end + 1] != "(":
+        return None
+    close = s.find(")", end + 2)
+    if close < 0:
+        return None
+    src = s[end + 2 : close]
+    if not src or any(c.isspace() for c in src):
+        return None
+    if s[close + 1 :].strip():
+        return None
+    return s[2:end], src
 
 
 def md_to_html(body: str) -> str:
@@ -178,7 +212,7 @@ def md_to_html(body: str) -> str:
             or UL.match(s)
             or OL.match(s)
             or VIDEO.match(s)
-            or IMAGE_ONLY.match(s)
+            or parse_image_line(s) is not None
         )
 
     while i < n:
@@ -220,14 +254,16 @@ def md_to_html(body: str) -> str:
             i += 1
             continue
 
-        m = IMAGE_ONLY.match(s)
-        if m:
-            alt, src = m.group(1), m.group(2)
+        image = parse_image_line(s)
+        if image:
+            alt, src = image
             caption = re.sub(r"^▲\s*", "", alt).strip()
+            # alt 속성은 화면 낭독기용이므로 캡션 안의 마크다운 링크는 글자만 남긴다.
+            plain_alt = IMAGE_LINK.sub(r"\1", alt)
             cap = f"<figcaption>▲ {inline(caption)}</figcaption>" if caption else ""
             out.append(
                 '<figure class="prose__figure">'
-                f'<img src="{src}" alt="{esc(alt)}" loading="lazy" decoding="async">{cap}'
+                f'<img src="{src}" alt="{esc(plain_alt)}" loading="lazy" decoding="async">{cap}'
                 "</figure>"
             )
             i += 1
