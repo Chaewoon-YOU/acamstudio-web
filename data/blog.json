@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-23T10:53:43+09:00",
+  "generated": "2026-12-24T07:09:26+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -11,7 +11,7 @@
       "en": "Trend & Insight",
       "description": "영상·숏폼·배리어프리·NGO·브랜드 콘텐츠 마케팅의 최신 흐름과 실무 인사이트. 담당자가 바로 써먹을 수 있는 기준과 사례를 정리합니다.",
       "url": "https://acamstudio.co.kr/blog/category/trend/",
-      "count": 5
+      "count": 6
     },
     {
       "id": "case",
@@ -22,8 +22,40 @@
       "count": 6
     }
   ],
-  "total": 11,
+  "total": 12,
   "posts": [
+    {
+      "slug": "brand-film-vs-ad-video-guide",
+      "title": "브랜드필름 vs 광고영상 가이드 2026 | 언제 무엇을 찍어야 할까 — 목적·KPI·길이·채널·제작 판단 기준",
+      "subtitle": "B2B·스타트업·기관 담당자가 발주 전에 정할 것 — 2026년 효능 연구·플랫폼 공식 기준",
+      "description": "브랜드필름과 광고영상(퍼포먼스·캠페인)의 차이를 목적·KPI·길이·구성·채널·제작 방식으로 비교하고, Binet & Field 60:40, dentsu The Brand Reset 2026, Think with Google, Kantar, Google Ads 규격, LinkedIn B2B Institute 자료를 근거로 언제 무엇을 찍어야 하는지 판단 기준과 체크리스트, FAQ로 정리했습니다.",
+      "date": "2026-12-24",
+      "updated": "2026-12-24",
+      "category": "trend",
+      "categoryLabel": "트렌드 · 인사이트",
+      "categoryEn": "Trend & Insight",
+      "tags": [
+        "브랜드필름",
+        "광고영상",
+        "퍼포먼스 광고",
+        "브랜드 마케팅",
+        "브랜드필름 vs 광고영상",
+        "기업 영상 기획",
+        "YouTube 광고",
+        "YouTube ABCD",
+        "숏폼 광고",
+        "B2B 영상",
+        "브랜드 검색량",
+        "마케팅 KPI",
+        "영상 제작 가이드",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/brand-film-vs-ad-video-guide/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/brand-film-vs-ad-video-guide/",
+      "path": "/blog/brand-film-vs-ad-video-guide/",
+      "readingMinutes": 30
+    },
     {
       "slug": "ngo-social-enterprise-video-checklist",
       "title": "NGO·사회적기업 홍보영상 제작 | 사례로 보는 기획 체크리스트",
