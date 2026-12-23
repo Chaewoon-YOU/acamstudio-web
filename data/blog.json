@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-24T07:22:36+09:00",
+  "generated": "2026-12-24T07:32:13+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -54,7 +54,7 @@
       "cover": "https://acamstudio.co.kr/blog/brand-film-vs-ad-video-guide/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/brand-film-vs-ad-video-guide/",
       "path": "/blog/brand-film-vs-ad-video-guide/",
-      "readingMinutes": 31
+      "readingMinutes": 32
     },
     {
       "slug": "ngo-social-enterprise-video-checklist",
