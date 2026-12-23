@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-23T09:36:30+09:00",
+  "generated": "2026-12-23T10:53:43+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -19,10 +19,10 @@
       "en": "Case Study",
       "description": "에이캠스튜디오가 실제로 만든 영상·웹·디자인 프로젝트의 제작 기록. 기획 의도, 촬영·제작 과정, 결과와 배운 점을 그대로 남깁니다.",
       "url": "https://acamstudio.co.kr/blog/category/case/",
-      "count": 5
+      "count": 6
     }
   ],
-  "total": 10,
+  "total": 11,
   "posts": [
     {
       "slug": "ngo-social-enterprise-video-checklist",
@@ -51,6 +51,41 @@
       "url": "https://acamstudio.co.kr/blog/ngo-social-enterprise-video-checklist/",
       "path": "/blog/ngo-social-enterprise-video-checklist/",
       "readingMinutes": 11
+    },
+    {
+      "slug": "kangsters-wheely-x-rehab-brand-video-case",
+      "title": "재활·휠체어 피트니스 브랜드 영상 제작 사례 | 캥스터즈 '휠리엑스' — 론칭 캠페인부터 e스포츠 대회까지 20편",
+      "subtitle": "2021년 사전 챌린지 모집부터 2025년 전국 대회까지 — 한 제품의 5년을 3개 채널·20편으로 기록한 방법",
+      "description": "캥스터즈(주) 휠체어 전용 러닝머신 '휠리엑스(Wheely-X)'의 브랜드 영상 제작 기록. 2021년 홈트 챌린지 모집, 2022년 론칭 CF·의학 인터뷰·한양대 ERICA 공동연구 캠페인, 2023년 제품·앱 광고와 'Why we make wheely X'(6:15), 2024~2025년 e스포츠 대회·파리 패럴림픽·HCR 도쿄까지 20편의 유형별 문법과 발주 체크리스트, FAQ.",
+      "date": "2026-12-23",
+      "updated": "2026-12-23",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "재활기기 영상",
+        "의료기기 브랜드 영상",
+        "휠체어 피트니스",
+        "휠리엑스",
+        "Wheely-X",
+        "캥스터즈",
+        "제품 CF",
+        "브랜드 필름",
+        "제품 광고 영상",
+        "인터뷰 영상",
+        "대회 스케치 영상",
+        "장애인 e스포츠",
+        "스타트업 영상 마케팅",
+        "배리어프리 콘텐츠",
+        "홈피트니스",
+        "재활의료기관 홍보영상",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/kangsters-wheely-x-rehab-brand-video-case/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/kangsters-wheely-x-rehab-brand-video-case/",
+      "path": "/blog/kangsters-wheely-x-rehab-brand-video-case/",
+      "readingMinutes": 44
     },
     {
       "slug": "corporate-pr-video-guide-2026",
