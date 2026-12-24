@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-24T07:32:13+09:00",
+  "generated": "2026-12-25T08:25:35+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -19,11 +19,42 @@
       "en": "Case Study",
       "description": "에이캠스튜디오가 실제로 만든 영상·웹·디자인 프로젝트의 제작 기록. 기획 의도, 촬영·제작 과정, 결과와 배운 점을 그대로 남깁니다.",
       "url": "https://acamstudio.co.kr/blog/category/case/",
-      "count": 6
+      "count": 7
     }
   ],
-  "total": 12,
+  "total": 13,
   "posts": [
+    {
+      "slug": "event-live-video-production-case",
+      "title": "행사·생중계 영상 제작 사례 | 스페셜올림픽코리아·2022 저널리즘 주간·울산 전국체전 — 스케치·하이라이트·LIVE 3트랙",
+      "subtitle": "기업·기관·지자체 담당자가 행사 전에 정할 것 — 현장 스케치·하이라이트·실시간 생중계의 차이와 발주 기준",
+      "description": "스페셜올림픽코리아 전국동계대회·국제통합스포츠대회 5편, 2022 저널리즘 주간 3일 LIVE(한국언론진흥재단), 제103회 전국체육대회·제42회 전국장애인체육대회 성화봉송 생중계(울산광역시) 등 실제 제작 사례를 바탕으로 행사 스케치·하이라이트·생중계의 차이, 촬영·송출 준비, 발주 체크리스트와 FAQ를 정리했습니다.",
+      "date": "2026-12-25",
+      "updated": "2026-12-25",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "행사 영상 제작",
+        "생중계",
+        "라이브 중계",
+        "행사 스케치 영상",
+        "하이라이트 영상",
+        "스페셜올림픽코리아",
+        "2022 저널리즘 주간",
+        "전국체전 성화봉송",
+        "유튜브 생중계",
+        "기관 행사 영상",
+        "지자체 행사 영상",
+        "대회 영상 제작",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/event-live-video-production-case/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/event-live-video-production-case/",
+      "path": "/blog/event-live-video-production-case/",
+      "readingMinutes": 37
+    },
     {
       "slug": "brand-film-vs-ad-video-guide",
       "title": "브랜드필름 vs 광고영상 가이드 2026 | 언제 무엇을 찍어야 할까 — 목적·KPI·길이·채널·제작 판단 기준",
