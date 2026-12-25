@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-25T08:25:35+09:00",
+  "generated": "2026-12-26T08:16:33+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -11,7 +11,7 @@
       "en": "Trend & Insight",
       "description": "영상·숏폼·배리어프리·NGO·브랜드 콘텐츠 마케팅의 최신 흐름과 실무 인사이트. 담당자가 바로 써먹을 수 있는 기준과 사례를 정리합니다.",
       "url": "https://acamstudio.co.kr/blog/category/trend/",
-      "count": 6
+      "count": 7
     },
     {
       "id": "case",
@@ -22,8 +22,39 @@
       "count": 7
     }
   ],
-  "total": 13,
+  "total": 14,
   "posts": [
+    {
+      "slug": "ai-video-vs-live-action-guide-2026",
+      "title": "AI 영상 제작 vs 실사 촬영 가이드 2026 | 어디까지 AI로, 어디부터 카메라로 — 기업·기관 담당자 판단 기준",
+      "subtitle": "2026년 AI 영상 트렌드와 소비자 신뢰 데이터로 정리한 장면별 판단 기준 · 하이브리드 제작 · 표시 규제 체크리스트",
+      "description": "2026년 국내외 AI 영상 제작 데이터와 소비자 신뢰 조사, 인공지능기본법·공정위 가상인물 표시·YouTube AI 라벨까지 확인해 기업·기관 담당자가 '어떤 장면을 AI로, 어떤 장면을 실사로 찍을지' 판단하는 기준과 하이브리드 제작 흐름, 발주 전 체크리스트, FAQ를 정리했습니다.",
+      "date": "2026-12-26",
+      "updated": "2026-12-26",
+      "category": "trend",
+      "categoryLabel": "트렌드 · 인사이트",
+      "categoryEn": "Trend & Insight",
+      "tags": [
+        "AI 영상 제작",
+        "실사 촬영",
+        "하이브리드 영상 제작",
+        "AI 광고",
+        "AI 영상 신뢰",
+        "인공지능기본법",
+        "가상인물 표시",
+        "YouTube AI 라벨",
+        "기업홍보영상",
+        "브랜드필름",
+        "영상 제작 트렌드",
+        "공공기관 영상",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/ai-video-vs-live-action-guide-2026/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/ai-video-vs-live-action-guide-2026/",
+      "path": "/blog/ai-video-vs-live-action-guide-2026/",
+      "readingMinutes": 46
+    },
     {
       "slug": "event-live-video-production-case",
       "title": "행사·생중계 영상 제작 사례 | 스페셜올림픽코리아·2022 저널리즘 주간·울산 전국체전 — 스케치·하이라이트·LIVE 3트랙",

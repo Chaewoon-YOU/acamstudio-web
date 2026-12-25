@@ -21,21 +21,31 @@
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/category/trend/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/category/case/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://acamstudio.co.kr/blog/ai-video-vs-live-action-guide-2026/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://acamstudio.co.kr/blog/ai-video-vs-live-action-guide-2026/images/cover.jpg</image:loc>
+      <image:title>AI 영상 제작 vs 실사 촬영 가이드 2026 | 어디까지 AI로, 어디부터 카메라로 — 기업·기관 담당자 판단 기준</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/event-live-video-production-case/</loc>
