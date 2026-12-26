@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-26T08:16:33+09:00",
+  "generated": "2026-12-27T08:22:58+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -19,11 +19,42 @@
       "en": "Case Study",
       "description": "에이캠스튜디오가 실제로 만든 영상·웹·디자인 프로젝트의 제작 기록. 기획 의도, 촬영·제작 과정, 결과와 배운 점을 그대로 남깁니다.",
       "url": "https://acamstudio.co.kr/blog/category/case/",
-      "count": 7
+      "count": 8
     }
   ],
-  "total": 14,
+  "total": 15,
   "posts": [
+    {
+      "slug": "product-branding-tvc-video-case",
+      "title": "제품 브랜딩·TVC 영상 제작 사례 | 뷰티·식품·패션·리빙·펫 12곳 — 15초부터 3분까지 제품을 설명하는 법",
+      "subtitle": "15초 TVC · 30초 제품 광고 · 1~2분 브랜딩 · 2~3분 제품소개 — 직접 확인한 유튜브 영상 12편의 러닝타임·구성·제작 기록",
+      "description": "에이캠스튜디오가 제작한 제품 브랜딩·TVC·제품소개 영상 12편을 공개합니다. 0:15 더마샴푸 TVC부터 3:00 감각 발달 놀이 카드 소개까지 — 뷰티·식품·헬스·리빙·패션·펫·공간·키즈 12개 클라이언트의 유튜브 영상 제목·공개일·러닝타임과 길이별 4형식, 컷 설계, 제작 5단계, 발주 전 체크리스트, FAQ를 정리했습니다.",
+      "date": "2026-12-27",
+      "updated": "2026-12-27",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "제품 홍보영상",
+        "제품 브랜딩 영상",
+        "TVC 제작",
+        "제품소개영상",
+        "제품 영상 제작",
+        "브랜딩 영상 사례",
+        "기업홍보영상",
+        "뷰티 광고",
+        "식품 광고",
+        "펫 광고",
+        "유튜브 광고",
+        "숏폼 광고",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/product-branding-tvc-video-case/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/product-branding-tvc-video-case/",
+      "path": "/blog/product-branding-tvc-video-case/",
+      "readingMinutes": 33
+    },
     {
       "slug": "ai-video-vs-live-action-guide-2026",
       "title": "AI 영상 제작 vs 실사 촬영 가이드 2026 | 어디까지 AI로, 어디부터 카메라로 — 기업·기관 담당자 판단 기준",
