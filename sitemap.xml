@@ -21,21 +21,31 @@
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/category/trend/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/category/case/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://acamstudio.co.kr/blog/welfare-public-interest-video-case/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://acamstudio.co.kr/blog/welfare-public-interest-video-case/images/cover.jpg</image:loc>
+      <image:title>복지·공익·기관 영상 제작 사례 | 한생명복지재단·밀알복지재단·안산희망재단 — 후원 캠페인부터 15분 다큐·아카이브까지 4형식</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://acamstudio.co.kr/blog/product-branding-tvc-video-case/</loc>

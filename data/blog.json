@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-27T08:22:58+09:00",
+  "generated": "2026-12-28T08:20:47+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -19,11 +19,41 @@
       "en": "Case Study",
       "description": "에이캠스튜디오가 실제로 만든 영상·웹·디자인 프로젝트의 제작 기록. 기획 의도, 촬영·제작 과정, 결과와 배운 점을 그대로 남깁니다.",
       "url": "https://acamstudio.co.kr/blog/category/case/",
-      "count": 8
+      "count": 9
     }
   ],
-  "total": 15,
+  "total": 16,
   "posts": [
+    {
+      "slug": "welfare-public-interest-video-case",
+      "title": "복지·공익·기관 영상 제작 사례 | 한생명복지재단·밀알복지재단·안산희망재단 — 후원 캠페인부터 15분 다큐·아카이브까지 4형식",
+      "subtitle": "0:30 후원 캠페인 · 1:49~5:08 인터뷰·프로필 · 6:06~15:47 현장 다큐·아카이브 · 23:15~3:11:30 강연 기록 — 직접 확인한 유튜브 영상 28편(13개 클라이언트)의 러닝타임·구성과 제작 기준",
+      "description": "에이캠스튜디오가 확인한 복지·공익·기관 영상 28편(13개 클라이언트)을 공개합니다. 한생명복지재단 미혼한부모 후원 캠페인 0:30과 2년의 건축·선교 다큐 시리즈, 밀알복지재단 독고사 후원 캠페인, 안산희망재단 희망배달, 성호박물관 아카이브, 액터카메라·푸드어셈블·NASPA 인터뷰, 고려인너머·청년창업가협회 강연 기록, 제주투브이알 360VR까지 — 길이별 4형식과 제작 5단계, 발주 체크리스트, 촬영 동의·보호 체크리스트, FAQ를 정리했습니다.",
+      "date": "2026-12-28",
+      "updated": "2026-12-28",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "복지 홍보영상",
+        "공익 캠페인 영상",
+        "후원 캠페인 영상",
+        "비영리단체 영상",
+        "NGO 영상",
+        "기관 홍보영상",
+        "아카이브 영상",
+        "다큐멘터리 제작",
+        "인터뷰 영상 제작",
+        "360VR",
+        "유튜브 영상",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/welfare-public-interest-video-case/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/welfare-public-interest-video-case/",
+      "path": "/blog/welfare-public-interest-video-case/",
+      "readingMinutes": 39
+    },
     {
       "slug": "product-branding-tvc-video-case",
       "title": "제품 브랜딩·TVC 영상 제작 사례 | 뷰티·식품·패션·리빙·펫 12곳 — 15초부터 3분까지 제품을 설명하는 법",
