@@ -209,7 +209,7 @@ coverAlt: 숏폼·릴스 제작 가이드 2026 — 3초에 멈추고 3분 안에
 | 5 | w84 | 누엘아토 | 시흥 맛집 누엘아토를 담아왔습니다 | shortform | 0:36 · 2026-05-14 |
 | 6 | w85 | 카페더블랙 | 카페더블랙 촬영 비하인드 #BTS | shortform | 0:56 · 2026-05-13 (KST) |
 | 7 | w232 | 에이캠스튜디오 | (G)I-DLE (여자아이들) TOMBOYㅣ댄스 커버 COVER DANCE | music | 2:57 · 2022-04-15 |
-| 8 | w241 | 에이캠스튜디오 | [ACAM] 공주송(Kids ver.) \| 커버댄스 Dance Cover | music | 제목·설명 확인 (길이 미확인) |
+| 8 | w241 | 에이캠스튜디오 | [ACAM] 공주송(Kids ver.) — 커버댄스 Dance Cover | music | 제목·설명 확인 (길이 미확인) |
 | 9 | w61 | Lil Jerry | 만 원의 행복 (feat. 행주) Official MV | music | 2:45 · 2023-04-17 |
 | 10 | w243 | 에이캠스튜디오 | 에이캠스튜디오 쇼릴 (Native Ad Show-reel) | tvc | 2:10 · 2024-01-05 |
 | 11 | w204 | 롯데백화점 | 신관 홍보 영상 | corporate | 0:30 · 2023-08-17 |
