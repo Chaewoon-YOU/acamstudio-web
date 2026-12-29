@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-29T08:23:35+09:00",
+  "generated": "2026-12-30T08:21:58+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -19,11 +19,44 @@
       "en": "Case Study",
       "description": "에이캠스튜디오가 실제로 만든 영상·웹·디자인 프로젝트의 제작 기록. 기획 의도, 촬영·제작 과정, 결과와 배운 점을 그대로 남깁니다.",
       "url": "https://acamstudio.co.kr/blog/category/case/",
-      "count": 9
+      "count": 10
     }
   ],
-  "total": 17,
+  "total": 18,
   "posts": [
+    {
+      "slug": "dance-cover-live-vr-sports-video-case",
+      "title": "댄스커버·라이브·360 VR·스포츠 영상 제작 사례 | 호리존 스튜디오에서 설원까지 — 움직임을 담는 12편",
+      "subtitle": "K-POP 댄스 커버 5편 · 라이브·뮤직비디오 2편 · 360 VR 1편 · 스포츠·레저 현장 4편 — 직접 확인한 유튜브 영상 12편(8개 클라이언트)의 러닝타임·구도·촬영 세팅",
+      "description": "에이캠스튜디오가 유튜브에서 직접 확인한 댄스커버·라이브·360 VR·스포츠·레저 영상 12편(8개 클라이언트)을 공개합니다. 호리존 스튜디오에서 찍은 IZ*ONE FIESTA·aespa savage·STAYC STEREOTYPE·BLACKPINK Lovesick Girls 키즈 커버댄스, 태백김치 아동모델 IU 라일락 댄스 커버, Suitz 12분 풀앨범 라이브, 도리토리 라이브 클립, 제주투브이알 360 VR, 제이스키 강사 프로모, 스페셜올림픽코리아 동계대회, 현대 N 페스티벌, IPC Sports Night까지 — 프레임레이트·180° 셔터·호리존 조명·360 VR 메타데이터·발주 체크리스트·FAQ를 정리했습니다.",
+      "date": "2026-12-30",
+      "updated": "2026-12-30",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "댄스커버",
+        "댄스커버 제작",
+        "호리존 스튜디오",
+        "뮤직비디오 제작",
+        "라이브 클립",
+        "360 VR",
+        "360도 영상",
+        "VR 영상 제작",
+        "스포츠 영상",
+        "레저 영상",
+        "스페셜올림픽",
+        "프레임레이트",
+        "셔터 스피드",
+        "영상 제작 사례",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/dance-cover-live-vr-sports-video-case/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/dance-cover-live-vr-sports-video-case/",
+      "path": "/blog/dance-cover-live-vr-sports-video-case/",
+      "readingMinutes": 44
+    },
     {
       "slug": "shortform-reels-production-guide-2026",
       "title": "숏폼·릴스 제작 가이드 2026 | 기업·기관 담당자를 위한 기획·촬영·세로 비율·알고리즘 신호 체크리스트",
