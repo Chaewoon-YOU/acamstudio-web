@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-30T08:21:58+09:00",
+  "generated": "2026-12-31T08:14:31+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -19,11 +19,43 @@
       "en": "Case Study",
       "description": "에이캠스튜디오가 실제로 만든 영상·웹·디자인 프로젝트의 제작 기록. 기획 의도, 촬영·제작 과정, 결과와 배운 점을 그대로 남깁니다.",
       "url": "https://acamstudio.co.kr/blog/category/case/",
-      "count": 10
+      "count": 11
     }
   ],
-  "total": 18,
+  "total": 19,
   "posts": [
+    {
+      "slug": "acamstudio-2026-production-case-roundup",
+      "title": "에이캠스튜디오 2026 제작 사례 총정리 | 258건 포트폴리오를 9개 분야로 — 분야별 대표 사례 12선과 아티클 18편",
+      "subtitle": "캠페인 65 · TVC 36 · 기업 홍보 33 · 라이브 31 · 행사 26 · 360 VR 25 · 뮤직 24 · 숏폼 9 · 3D·모션 7 · 웹 2 — 258건의 분포와 9개 분야, 유튜브에서 2026-12-31 직접 확인한 대표 사례 12편, 2026년에 발행한 아티클 18편 인덱스",
+      "description": "에이캠스튜디오가 2026년 한 해 홈페이지에 정리한 제작 사례를 한 편으로 총정리했습니다. data/portfolio.json 258건(2026-12-17 생성)을 9개 분야로 나눠 분포와 주요 클라이언트를 보여주고, 유튜브에서 2026-12-31 직접 확인한 새 프로젝트 12편(디딤터 어울림 체육센터·[교육영상] 3부작·에어패스 아이핏 플로어·SPS 3D 모델링·서울시 x 베트남 교류 행사·안산시 기부앤슛·ScoLL x Suitz·구주 킬링보이스·이하린 킬링벌스·B.I Waterfall 댄스 커버)의 공개일·러닝타임을 표로 정리했습니다. 2026년 발행 아티클 18편 인덱스, 2026년에 확인한 5가지 흐름, 2027년 발주 체크리스트 12항목, 제작 5단계, FAQ 7문항 포함.",
+      "date": "2026-12-31",
+      "updated": "2026-12-31",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "영상 제작 사례",
+        "영상제작 사례 모음",
+        "포트폴리오",
+        "2026 결산",
+        "에이캠스튜디오",
+        "기업홍보영상",
+        "제품 광고",
+        "캠페인 영상",
+        "교육영상",
+        "3D 모델링",
+        "360 VR",
+        "라이브 클립",
+        "댄스 커버",
+        "숏폼",
+        "수원 영상제작"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/acamstudio-2026-production-case-roundup/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/acamstudio-2026-production-case-roundup/",
+      "path": "/blog/acamstudio-2026-production-case-roundup/",
+      "readingMinutes": 40
+    },
     {
       "slug": "dance-cover-live-vr-sports-video-case",
       "title": "댄스커버·라이브·360 VR·스포츠 영상 제작 사례 | 호리존 스튜디오에서 설원까지 — 움직임을 담는 12편",
