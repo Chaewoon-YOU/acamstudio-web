@@ -3,22 +3,22 @@ title: AI 영상 제작 vs 실사 촬영 가이드 2026 | 어디까지 AI로, �
 subtitle: 2026년 AI 영상 트렌드와 소비자 신뢰 데이터로 정리한 장면별 판단 기준 · 하이브리드 제작 · 표시 규제 체크리스트
 description: 2026년 국내외 AI 영상 제작 데이터와 소비자 신뢰 조사, 인공지능기본법·공정위 가상인물 표시·YouTube AI 라벨까지 확인해 기업·기관 담당자가 '어떤 장면을 AI로, 어떤 장면을 실사로 찍을지' 판단하는 기준과 하이브리드 제작 흐름, 발주 전 체크리스트, FAQ를 정리했습니다.
 date: 2026-12-26
-updated: 2026-12-26
+updated: 2027-01-01
 category: trend
 tags: AI 영상 제작, 실사 촬영, 하이브리드 영상 제작, AI 광고, AI 영상 신뢰, 인공지능기본법, 가상인물 표시, YouTube AI 라벨, 기업홍보영상, 브랜드필름, 영상 제작 트렌드, 공공기관 영상, 수원 영상제작, 에이캠스튜디오
 cover: cover.jpg
 coverAlt: AI 영상 제작 vs 실사 촬영 가이드 2026 — AI 생성 프레임과 실사 카메라 프레임, 실사가 기준 AI는 확장 원칙, 국내 생성형 AI 광고 8편에서 243편, AI 외주 선택 31.9%, 신뢰 77.9% 대 3.5% 도식
 ---
 
-**AI 영상 제작**은 생성형 AI로 화면·음성·자막을 만들거나 보정하는 방식이고, **실사 촬영**은 카메라로 실제 사람·제품·공간을 기록하는 방식입니다. 2026년 기준으로 기업·기관 영상의 정답은 둘 중 하나를 고르는 것이 아니라 **"실사가 기준, AI는 확장"**이라는 하이브리드입니다. 보는 사람이 사실로 받아들이는 장면 — 제품 실물, 공장·매장, 대표·직원 인터뷰, 고객 후기, 행사·현장 — 은 카메라로 찍고, 카메라가 닿지 못하는 장면 — 출시 전 제품·공간, 눈에 보이지 않는 제품 원리, 옛 자료 복원, 다국어 더빙, 콘티 — 만 AI로 채웁니다.
+"이 영상, AI로 만들면 안 되나요?"라는 질문을 요즘 자주 받습니다. 대답은 "무엇을 보여주려는 영상인가"에 달려 있습니다. **AI 영상 제작**은 생성형 AI로 화면·음성·자막을 만들거나 보정하는 방식이고, **실사 촬영**은 카메라로 실제 사람·제품·공간을 기록하는 방식입니다. 2026년 기준으로 기업·기관 영상의 정답은 둘 중 하나를 고르는 것이 아니라 **"실사가 기준, AI는 확장"**이라는 하이브리드입니다. 보는 사람이 사실로 받아들이는 장면 — 제품 실물, 공장·매장, 대표·직원 인터뷰, 고객 후기, 행사·현장 — 은 카메라로 찍고, 카메라가 닿지 못하는 장면 — 출시 전 제품·공간, 눈에 보이지 않는 제품 원리, 옛 자료 복원, 다국어 더빙, 콘티 — 만 AI로 채웁니다.
 
 **핵심 요약**: ① 국내 생성형 AI 활용 광고 제작은 2023년 8편에서 2025년 243편으로 늘었고(한국광고총연합회), ② 2026년 3분기 영상 외주 요청의 **31.9%**가 AI 제작을 선택했지만 그 절반은 **실사·그래픽과 함께** 고른 방식이며(드롭샷매치), ③ 소비자의 **36%**는 AI 생성 영상이 브랜드 신뢰를 낮춘다고 답했고 실제 사람이 나오는 영상 신뢰(77.9%)와 전면 AI 영상 신뢰(3.5%)는 크게 갈립니다(Animoto 2026). ④ 소비자의 **74%**는 AI 사용을 알릴 의무가 있다고 답했고, ⑤ 제작비 중앙값은 AI 300만 원·실사 500만 원으로 AI가 낮지만 **AI 사례의 19%는 1,000만 원을 넘었습니다**(드롭샷매치 2026년 1~9월 공개 사례). ⑥ 2026년에는 인공지능기본법(1월 22일)·공정위 가상인물 표시(6월 1일)·식약처 가상 전문가 금지(11월 27일)·YouTube AI 라벨 확대(5월 27일)가 새로 적용됐습니다.
 
-2026년 12월 26일 직접 확인한 국내외 1차 자료 — 한국광고총연합회·KOBACO 조사, 드롭샷매치 외주 데이터, Animoto·Cint·IAB·Getty Images·Wistia·Wyzowl 설문, 정부·플랫폼 공식 문서 — 를 기준으로 정리했습니다. 본문에 넣은 포트폴리오 스틸 12장은 모두 에이캠스튜디오가 실제로 제작한 영상에서 뽑은 컷이며, 포트폴리오에 등록된 클라이언트·프로젝트명 그대로 표기했습니다. 자체 제작 금액 구간은 공개하지 않습니다(공개된 시장 통계만 인용).
+이 글은 국내외 1차 자료 — 한국광고총연합회·KOBACO 조사, 드롭샷매치 외주 데이터, Animoto·Cint·IAB·Getty Images·Wistia·Wyzowl 설문, 정부·플랫폼 공식 문서 — 를 기준으로 정리했습니다. 본문의 포트폴리오 스틸 12장은 모두 에이캠스튜디오가 실제로 제작한 영상에서 뽑은 컷입니다.
 
 ![AI 영상 제작 vs 실사 촬영 가이드 2026 — AI로 만들 것인가, 카메라로 찍을 것인가. 실사가 기준 AI는 확장 원칙과 국내 생성형 AI 광고 8편→243편, AI 외주 선택 31.9%, 신뢰 77.9% 대 3.5%, 36% 수치 도식](images/00-thumb-cta.jpg)
 
-## 1. 한눈에 보는 핵심 요약 — AI 생성 · 실사 촬영 · 하이브리드
+## 한눈에 보는 핵심 요약 — AI 생성 · 실사 촬영 · 하이브리드
 
 세 가지 방식의 차이는 "무엇이 더 멋있는가"가 아니라 **무엇을 증명해야 하는가**에서 갈립니다. AI 생성은 없는 장면을 빠르게 만들고, 실사 촬영은 있는 것을 그대로 기록하며, 하이브리드는 한 번의 기획으로 둘을 나눠 씁니다.
 
@@ -35,9 +35,9 @@ coverAlt: AI 영상 제작 vs 실사 촬영 가이드 2026 — AI 생성 프레�
 
 ![AI 생성·실사 촬영·하이브리드 3방식 비교 매트릭스 — 질문·강점·약점·맞는 길이·비용·수정 방식·신뢰·투명성·어울리는 영상 8항목 도식](images/01-three-way-matrix.jpg)
 
-이 표를 한 문장으로 줄이면 이렇습니다. **"실물과 사람이 사실대로 보여야 하는 영상은 실사, 실물이 없거나 카메라가 닿지 못하는 장면은 AI·3D, 기업·기관 영상은 대부분 하이브리드."** 아래에서는 이 판단의 근거를 2026년 숫자로 확인합니다.
+이 표를 한 문장으로 줄이면 이렇습니다. **"실물과 사람이 사실대로 보여야 하는 영상은 실사, 실물이 없거나 카메라가 닿지 못하는 장면은 AI·3D, 기업·기관 영상은 대부분 하이브리드."**
 
-## 2. 2026년 AI 영상, 숫자로 보는 현실
+## 2026년 AI 영상, 숫자로 보는 현실
 
 ### 국내 — AI는 이미 광고 제작 현장의 도구다
 
@@ -66,7 +66,7 @@ Wistia 「2026 State of Video Report」(2026년 4월 22일, 실무자 900여 명
 
 Wyzowl 「State of Video Marketing 2027」(2026년 말 설문, 233명)은 AI 사용률이 2025년 51% → 2026년 63% → 2027년 **86%**로 뛰었다고 보고합니다. 그러나 사용 방식은 **보조**에 가깝습니다. AI로 **완전한 영상을 생성**한다는 응답은 **26%**에 그쳤고, **57%**는 영상이 여전히 사람이 주도(전부 또는 대부분)해 만든다고 답했습니다. AI 사용자의 78%가 제작 시간이 줄었다고, 71%가 품질이 좋아졌다고, 66%가 비용이 줄었다고 답했지만, 가장 큰 어려움은 **품질·일관성·통제(64%)**였습니다. 한편 약 5명 중 1명꼴로 AI가 오히려 제작을 **느리게(19%)** 또는 **비싸게(18%)** 만들었다고 답했습니다.
 
-| 2026년 AI 영상 핵심 지표 | 수치 | 출처·확인일 |
+| 2026년 AI 영상 핵심 지표 | 수치 | 출처 |
 | --- | --- | --- |
 | 국내 생성형 AI 활용 광고 제작 | 2023년 8편 → 2024년 36편 → 2025년 243편 | 한국광고총연합회·한국경제 (2026-12-01) |
 | 광고주 사내 AI 도구 활용 경험 | 84.3% (광고주 70곳) | 한국광고총연합회 (2026-12-01) |
@@ -87,13 +87,13 @@ Wyzowl 「State of Video Marketing 2027」(2026년 말 설문, 233명)은 AI 사
 
 이 숫자들이 말하는 결론은 분명합니다. **AI 도입은 이미 보편화됐지만, 쓰이는 곳은 기획·콘티·자막·후반 같은 "보조" 영역**이고, 사람·실물·현장을 화면에 담는 일은 여전히 촬영이 맡습니다.
 
-![인천광역시 '인천세계도시브랜드포럼 홍보영상 — 이병진 편' 실제 스틸(에이캠스튜디오 제작) — 인천 상징 조형물 앞에서 캐릭터·인물이 함께한 지자체 캠페인 영상 · [작업물 더 보기](/#works)](images/03-insert-campaign-incheon.jpg)
+![인천광역시 '인천세계도시브랜드포럼 홍보영상 — 이병진 편' 실제 스틸 — 인천 상징 조형물 앞에서 캐릭터·인물이 함께한 지자체 캠페인 영상 · [작업물 더 보기](/#works)](images/03-insert-campaign-incheon.jpg)
 
-![닥터뷔라클 '비타민 화장품 브랜딩 영상' 실제 스틸(에이캠스튜디오 제작) — 오렌지 톤 스튜디오에서 촬영한 제품 라인업 컷 · [작업물 더 보기](/#works)](images/04-insert-product-drvracle.jpg)
+![닥터뷔라클 '비타민 화장품 브랜딩 영상' 실제 스틸 — 오렌지 톤 스튜디오에서 촬영한 제품 라인업 컷 · [작업물 더 보기](/#works)](images/04-insert-product-drvracle.jpg)
 
 인천광역시의 도시브랜드 캠페인(위)처럼 **지역·장소·인물이 함께 나오는 영상**은 그 장소에서 실제로 촬영해야 합니다. 반대로 닥터뷔라클 화장품 브랜딩 영상(아래)처럼 **제품 실물의 색·라벨·질감**이 핵심인 컷은 AI로 대체하면 로고와 텍스트가 미묘하게 달라져 브랜드 신뢰를 깎는 대표적인 영역입니다.
 
-## 3. "AI로 다 만들면 되죠?" — 소비자 신뢰가 먼저다
+## "AI로 다 만들면 되죠?" — 소비자 신뢰가 먼저다
 
 AI 도입은 빠르지만, **소비자 반응은 광고주 생각보다 훨씬 냉정**합니다.
 
@@ -128,13 +128,13 @@ Cint·Advertising Week 조사(2026년 10월, 미국 소비자 약 1,000명, 2026
 | AI 광고임을 알아도 구매 의향은 늘거나 차이가 없다 | 73% | IAB 2026-01 |
 | 코카콜라 AI 광고 댓글 중 명시적 부정 반응 | 80.9% (7,822개) | JRCS 2026-08-24 |
 
-![RIVO '시각장애인 모바일 기기 홍보영상' 실제 스틸(에이캠스튜디오 제작) — 실제 사용자가 기기와 앱 화면을 함께 쓰는 장면 · [작업물 더 보기](/#works)](images/06-insert-corporate-rivo.jpg)
+![RIVO '시각장애인 모바일 기기 홍보영상' 실제 스틸 — 실제 사용자가 기기와 앱 화면을 함께 쓰는 장면 · [작업물 더 보기](/#works)](images/06-insert-corporate-rivo.jpg)
 
-![Happy Bridge '기업소개 및 PR영상' 실제 스틸(에이캠스튜디오 제작) — 실제 인물의 표정과 온기가 신뢰를 만드는 장면 · [작업물 더 보기](/#works)](images/07-insert-pr-happybridge.jpg)
+![Happy Bridge '기업소개 및 PR영상' 실제 스틸 — 실제 인물의 표정과 온기가 신뢰를 만드는 장면 · [작업물 더 보기](/#works)](images/07-insert-pr-happybridge.jpg)
 
 RIVO의 시각장애인 모바일 기기 홍보영상(위)처럼 **"이 사람이 실제로 쓴다"**는 사실이 핵심인 영상은 AI로 대체할 수 없습니다. Happy Bridge의 기업소개·PR영상(아래)처럼 사람 표정에서 오는 신뢰도 마찬가지입니다. 소비자는 AI의 완성도보다 **"이게 진짜 사람 이야기인가"**를 먼저 봅니다.
 
-## 4. AI가 유리한 장면 vs 실사가 유리한 장면
+## AI가 유리한 장면 vs 실사가 유리한 장면
 
 ### 기준은 하나 — "보는 사람이 사실로 받아들이는가"
 
@@ -150,11 +150,11 @@ RIVO의 시각장애인 모바일 기기 홍보영상(위)처럼 **"이 사람�
 4. **고객 후기·사용 장면** — 경험적 사실과 어긋나면 부당 표시·광고 문제로 이어질 수 있습니다.
 5. **행사·대회·생중계** — 일어난 일을 그대로 기록하는 것이 목적입니다.
 
-![WBSC '이승엽 재단 대표이사 인터뷰' 실제 스틸(에이캠스튜디오 제작) — 실제 인물 인터뷰는 표정과 목소리가 메시지의 신뢰를 만든다 · [작업물 더 보기](/#works)](images/08-insert-interview-wbsc.jpg)
+![WBSC '이승엽 재단 대표이사 인터뷰' 실제 스틸 — 실제 인물 인터뷰는 표정과 목소리가 메시지의 신뢰를 만든다 · [작업물 더 보기](/#works)](images/08-insert-interview-wbsc.jpg)
 
-![더다믐 '김칩스 제품 홍보영상' 실제 스틸(에이캠스튜디오 제작) — 어둡고 시네마틱한 제품 클로즈업, 질감과 색을 정확히 담은 실사 컷 · [작업물 더 보기](/#works)](images/09-insert-tvc-kimchips.jpg)
+![더다믐 '김칩스 제품 홍보영상' 실제 스틸 — 어둡고 시네마틱한 제품 클로즈업, 질감과 색을 정확히 담은 실사 컷 · [작업물 더 보기](/#works)](images/09-insert-tvc-kimchips.jpg)
 
-![한국콘텐츠진흥원 '직장 내 성희롱 예방교육 영상' 실제 스틸(에이캠스튜디오 제작) — 공공기관 정보 전달 영상은 실제 강사·슬라이드·자막을 함께 쓰는 실사+그래픽 형식 · [작업물 더 보기](/#works)](images/11-insert-campaign-kocca.jpg)
+![한국콘텐츠진흥원 '직장 내 성희롱 예방교육 영상' 실제 스틸 — 공공기관 정보 전달 영상은 실제 강사·슬라이드·자막을 함께 쓰는 실사+그래픽 형식 · [작업물 더 보기](/#works)](images/11-insert-campaign-kocca.jpg)
 
 ### AI가 유리한 5가지 장면
 
@@ -187,7 +187,7 @@ RIVO의 시각장애인 모바일 기기 홍보영상(위)처럼 **"이 사람�
 
 이 기준표는 드롭샷매치가 2026년 1~9월 외주 요청을 분석해 제시한 것입니다. 기업·기관 담당자라면 여기에 **"신뢰가 필요한가(인터뷰·제품·현장)"**, **"규제 업종인가(식품·화장품·의약품·의료기기)"** 두 줄을 더해 판단하면 거의 틀리지 않습니다.
 
-## 5. 하이브리드 제작 — 실사가 기준, AI는 확장
+## 하이브리드 제작 — 실사가 기준, AI는 확장
 
 ### 5단계 제작 흐름
 
@@ -213,17 +213,17 @@ Wistia 「2026 State of Video Report」도 같은 방향을 보여 줍니다. AI
 | 후반 | 편집·색보정·사운드 믹스 | 자막·다국어 더빙·업스케일·옛 자료 복원·배경 확장·원리 3D | 본편·요약·클립 |
 | 검수·배포 | 자막·표기 검수 | AI 장면 목록·라벨·표시 점검 | 납품본·표시 기록 |
 
-![네이처리스 '남도들녘애 1번지 쌀 TVC' 실제 스틸(에이캠스튜디오 제작) — 황금 들녘의 역광을 실제 로케이션에서 담은 로컬·농산물 TVC 컷 · [작업물 더 보기](/#works)](images/12-insert-tvc-natureliss.jpg)
+![네이처리스 '남도들녘애 1번지 쌀 TVC' 실제 스틸 — 황금 들녘의 역광을 실제 로케이션에서 담은 로컬·농산물 TVC 컷 · [작업물 더 보기](/#works)](images/12-insert-tvc-natureliss.jpg)
 
-![피플러스 '버니프렌즈 리뉴얼 광고' 실제 스틸(에이캠스튜디오 제작) — 2D 그래픽 키비주얼로 완성한 캐릭터 광고 컷(인물 없음) · [작업물 더 보기](/#works)](images/13-insert-graphic-bunnyfriends.jpg)
+![피플러스 '버니프렌즈 리뉴얼 광고' 실제 스틸 — 2D 그래픽 키비주얼로 완성한 캐릭터 광고 컷(인물 없음) · [작업물 더 보기](/#works)](images/13-insert-graphic-bunnyfriends.jpg)
 
-![디비디비 '애견이동가방 바이럴 콘텐츠' 실제 스틸(에이캠스튜디오 제작) — 반려견과 제품을 함께 담은 SNS 바이럴·숏폼 컷 · [작업물 더 보기](/#works)](images/14-insert-viral-dbdp.jpg)
+![디비디비 '애견이동가방 바이럴 콘텐츠' 실제 스틸 — 반려견과 제품을 함께 담은 SNS 바이럴·숏폼 컷 · [작업물 더 보기](/#works)](images/14-insert-viral-dbdp.jpg)
 
-![휴먼에이스 '기업 브랜딩 홍보영상' 실제 스틸(에이캠스튜디오 제작) — 실제 직원이 태블릿을 보며 협업하는 장면, 기업 브랜딩의 실사 인터뷰·현장 컷 · [작업물 더 보기](/#works)](images/16-insert-branding-humanace.jpg)
+![휴먼에이스 '기업 브랜딩 홍보영상' 실제 스틸 — 실제 직원이 태블릿을 보며 협업하는 장면, 기업 브랜딩의 실사 인터뷰·현장 컷 · [작업물 더 보기](/#works)](images/16-insert-branding-humanace.jpg)
 
 네이처리스 쌀 TVC(위)처럼 **로케이션의 빛과 계절감**은 실사가 유리하고, 피플러스 버니프렌즈 광고처럼 **캐릭터·그래픽 키비주얼**은 2D·3D·AI가 잘 맞는 영역입니다. 디비디비 애견이동가방 콘텐츠는 반려동물·제품의 실제 사용감이 핵심이라 촬영이 필요하고, 휴먼에이스 기업 브랜딩 영상처럼 직원의 협업 장면은 기업 문화를 "진짜"로 보여 주는 실사 자산입니다.
 
-## 6. 표시·규제 체크리스트 — 2026년에 새로 생긴 것
+## 표시·규제 체크리스트 — 2026년에 새로 생긴 것
 
 AI 영상을 쓴다고 해서 모든 규정이 제작사에 직접 적용되는 것은 아닙니다. 그러나 **"법이 제작사 대상이 아니다"**와 **"표시를 안 해도 된다"**는 다릅니다. 2026년 기준으로 확인해야 할 규칙은 다음 여섯 가지입니다.
 
@@ -263,7 +263,7 @@ YouTube는 2025년 7월 15일 "repetitious content" 정책을 "inauthentic conte
 | YouTube inauthentic content | 2025-07-15 | 대량 생산·반복 AI 콘텐츠 수익화 불가 | 독자적 기획·촬영 가치로 차별화 |
 | 저작권 등록 안내서 | 2025-06 | 인간 창작 기여 없는 AI 산출물 등록 불가 | 촬영·편집·구성 등 인간 기여 기록 보관 |
 
-## 7. 발주 전 체크리스트 12항목
+## 발주 전 체크리스트 12항목
 
 ![AI·실사 혼합 발주 전 체크리스트 12항목 — 목적 한 문장, 장면표, 길이·버전, 수정 빈도, 실사 촬영 목록, AI 장면 목록, 출연·초상권, 도구 약관, 표시·라벨, 금지 연출, 톤 통일, 검수·권리와 발주서 예시 도식](images/18-checklist.jpg)
 
@@ -282,11 +282,11 @@ YouTube는 2025년 7월 15일 "repetitious content" 정책을 "inauthentic conte
 
 발주서에는 예를 들어 이렇게 적습니다: **"기업 소개 3분 · 실사 인터뷰 2명 + 공장·제품 촬영 1일 · AI 장면 3컷(연혁·비전) · AI 자막·영문 더빙 · 수정 2회 · AI 장면 목록 첨부"**. 이렇게 적으면 견적과 일정이 훨씬 정확해지고, 표시·규제 리스크도 줄어듭니다.
 
-![상명대학교 '바이오헬스 혁신융합대학 광고영상' 실제 스틸(에이캠스튜디오 제작) — 대학·교육 광고는 실제 학생·캠퍼스·로고를 정확히 담는 실사가 기준 · [작업물 더 보기](/#works)](images/19-insert-ad-sangmyung.jpg)
+![상명대학교 '바이오헬스 혁신융합대학 광고영상' 실제 스틸 — 대학·교육 광고는 실제 학생·캠퍼스·로고를 정확히 담는 실사가 기준 · [작업물 더 보기](/#works)](images/19-insert-ad-sangmyung.jpg)
 
 상명대학교 광고영상(위)처럼 **학교·브랜드 로고와 실제 캠퍼스·학생**이 들어가는 영상은 AI로 대체하면 로고·글자·표정이 틀어지기 쉽습니다. 반대로 같은 학교의 "비전" 장면처럼 아직 없는 공간·개념은 AI·3D로 확장할 수 있습니다.
 
-## 8. 자주 묻는 질문
+## 자주 묻는 질문
 
 ### AI로 기업 홍보영상을 만들면 실사 촬영보다 정말 저렴한가요?
 
@@ -316,17 +316,16 @@ YouTube는 2025년 7월 15일 "repetitious content" 정책을 "inauthentic conte
 
 ① 목적(소개·신뢰·전환), ② 길이(1분 이하 / 3분 이상), ③ 수정 빈도, ④ 신뢰가 필요한 장면(인터뷰·제품·현장)의 비중, ⑤ 규제 업종 여부 — 다섯 가지로 판단합니다. 다섯 중 하나라도 "사람·실물·현장이 사실대로 보여야 한다"에 해당하면 실사를 기준으로 잡고, 카메라가 닿지 못하는 장면만 AI·3D로 확장하는 **하이브리드**가 답입니다. 관련 기준은 [브랜드필름 vs 광고영상 가이드 2026](/blog/brand-film-vs-ad-video-guide/), [기업홍보영상 가이드 2026](/blog/corporate-pr-video-guide-2026/), [3D 제품·기업홍보영상 제작 사례](/blog/3d-product-video-case/)를 함께 보시면 좋습니다.
 
-## 9. 문의
+## 에이캠스튜디오와 함께해 보세요
 
 AI 장면과 실사 장면을 어떻게 나눌지, 또는 한 번의 촬영과 AI 제작을 함께 준비하려면 **영상 목적·길이·공개 채널, 꼭 담아야 할 장면(제품·인터뷰·현장), 예산과 일정**만 알려 주세요. 범위와 일정을 확인해 작업 항목과 견적을 함께 정리해 드립니다. **기획부터 촬영·편집·AI·3D·홈페이지까지 한 팀에서** 진행합니다.
 
-- 온라인 문의 : [프로젝트 문의하기](https://acamstudio.co.kr/#inquiry)
-- 전화 : [010-3270-8588](tel:+821032708588)
+- 온라인 문의 : [문의](/#inquiry)
+- 전화 : 010-3270-8588
 - 이메일 : acamstudio@naver.com
 - 인스타그램 : https://www.instagram.com/acam.studio/
-- 포트폴리오 : [에이캠스튜디오 작업물](https://acamstudio.co.kr/#works)
-
-에이캠스튜디오 | 영상·웹·디자인 올인원 프로덕션 — 경기도 수원시 당진로 31번길 51-20 10층 3호
+- 주소 : 경기도 수원시 권선구 당진로31번길 51-20 10층 3호
+- 포트폴리오 : [에이캠스튜디오 작업물](/#works)
 
 **에이캠스튜디오가 실제로 만든 관련 사례**
 
@@ -337,26 +336,25 @@ AI 장면과 실사 장면을 어떻게 나눌지, 또는 한 번의 촬영과 A
 - [배리어프리 영상 가이드 | 자막·수어·화면해설](/blog/barrier-free-video-accessibility-guide/)
 - [NGO·사회적기업 홍보영상 제작 기획 체크리스트](/blog/ngo-social-enterprise-video-checklist/)
 
-## 10. 출처 및 확인일
+## 참고 및 출처
 
-이 글의 수치와 규정은 2026년 12월 26일 아래 1차·공식 자료를 기준으로 정리했습니다. 보도·조사 수치는 조사 시점·표본에 따라 달라지므로 링크와 날짜를 함께 남깁니다.
+- 한국광고총연합회·한국경제 「영상 찍고 CM송도…AI광고 확산」 (2026-12-01 — 국내 생성형 AI 활용 광고 제작 2023년 8편·2024년 36편·2025년 243편, 광고주 70곳 84.3% 사내 AI 활용, 외부 대행사 의존도 감소 27.1%, 롯데웰푸드 「바삭한 도시」 140만 회, 코카콜라·맥도날드 사례) — https://www.hankyung.com/article/2026120125751
+- KOBACO 보도자료 「광고제작 현장, AI 활용은 이미 '진행형'」 (2026-02-10 — 회사 소속 500명·프리랜서 500명, AI 활용 인식 68.8%·64.2%, 스토리보드·콘티 62.9%, 기획·카피 62.5%, 후반작업 자동화 89.2%, 교육 필요 79.9%·64.8%) — https://www.kobaco.co.kr/site/main/board/news/24649 · 연합뉴스 (2026-02-10) https://www.yna.co.kr/view/AKR20260210062200017
+- 드롭샷매치·오픈애즈 「2026년 AI 영상 외주 제작 트렌드」 (2026-10-19 — AI 선택 비중 7%→19.3%→31.9%, 1분 이하 50.6% vs 31.7%, 3~5분 8.9% vs 18.2%, 종류·업종·고객 유형별 비중, 비용 중앙값 300만 원·500만 원, 1,000만 원 초과 19%) — https://www.openads.co.kr/content/contentDetail?contsId=20743
+- Wistia 「State of Video Report 2026」 (2026-04-22 — 실무자 900여 명·영상 1,300만 개·시청 7,900만 시간, AI 사용 38%(전년 41%), 1년 내 도입 계획 포함 62%, 사전 제작 중심, AI 자막 69%, 폐쇄자막 71%, 접근성 조치 90%, 다국어 자막 +82%, 화면해설 +50%) — https://wistia.com/blog/video-marketing-statistics
+- Wyzowl 「State of Video Marketing 2027」 (2026년 말 설문, 233명 — AI 사용률 51%→63%→86%, 완전 영상 생성 26%, 사람 주도 제작 57%, 시간 단축 78%·품질 71%·비용 66%, 품질·일관성·통제 어려움 64%, 느려짐 19%·비싸짐 18%, 품질이 신뢰에 영향 94%, 활용처 아이디어 58%·스크립트 55%·자막 56%·편집 47%·스토리보드 45%·영상 42%·번역 32%) — https://wyzowl.com/video-marketing-statistics/
+- Animoto 「State of Video 2026」 (2026-01-07, 2025년 9월 조사, 460명 — AI 영상이 신뢰를 낮춘다 36%, 실제 사람 영상 신뢰 77.9%, 전면 AI 3.5% vs 사람 주도+AI 보조 77.9%, 마케터 84% AI 사용, AI 의심 영상 시청 82.6%, AI 식별 가능 83%·움직임 67%·인공 음성 55%) — https://animoto.com/state-of-video · https://animoto.com/blog/news/what-people-think-about-ai-video
+- Cint·Advertising Week (2026-10-20, 미국 소비자 약 1,000명, 2026년 8월 조사 — AI 사용 공개 의무 74%, 숨긴 AI 광고 시 신뢰 하락 44%, 숨긴 AI·합성 미디어가 신뢰 상실 1순위 43%, AI로 만든 사람 불호 46%, AI 광고 신뢰하지 않음 36%·비진정성 28%, 신뢰가 구매에 영향 93%) — https://www.cint.com/newsroom/cint-report-finds-74-of-u-s-consumers-believe-brands-should-disclose-ai-use-in-advertising/
+- IAB·Sonata Insights 「The AI Ad Gap Widens」 (2026-01-15, 소비자 505명·광고 임원 104명, 2025-10~2026-01 — AI 광고 목격 71%(2024년 54%), 임원 긍정 인식 82% vs 소비자 긍정 45%, 부정 응답 +12%p, Gen Z 39% vs 밀레니얼 20%, 공개 시 구매 의향 무방·증가 73%, 공개는 주의도 3순위 요인) — https://www.iab.com/insights/the-ai-gap-widens/
+- Getty Images VisualGPS 2026 (2026-01-15 — AI 이미지 78% 비진정성, 74% 사진만큼 사실적 가능, 80% 진짜처럼 보이는 이미지가 브랜드 돋보임, 83% 더 믿을 수 있음, 66% 사람이 만든 콘텐츠가 더 비싸야, 69% 지역 맞춤) — https://www.gettyimages.de/visualgps/creative-trends/kultur/2026-menschliches-koennen-oder-kuenstliche-intelligenz · Getty 「Building Trust in the Age of AI」 (2024-04-30, 25개국 30,000명 — 98% 진정성 있는 이미지가 신뢰에 중요, 10명 중 9명 AI 여부를 알고 싶어 함) — https://newsroom.gettyimages.com/en/getty-images/nearly-90-of-consumers-want-transparency-on-ai-images-finds-getty-images-report
+- Journal of Retailing and Consumer Services 「When AI ads backfire: Deconstructing consumer backlash to GenAI advertising」 (2026-08-24 — 코카콜라 AI 크리스마스 광고 댓글 7,822개, 80.9% 명시적 부정, 비진정성 36.8%·사람 작업보다 못함 33.4%·부정적 브랜드 연상 28.5%·시각·기술 결함 18.9%) — https://doi.org/10.1016/j.jretconser.2026.105058
+- 2026년 AI 슬롭 반발 사례 — Business Insider (2026-02-25, 구찌 AI 캠페인 비판) https://www.businessinsider.com/gucci-ai-ads-backlash-branding-experts-culturally-relevant-2026-2 · Creative Bloq (2026-02-18, 삼성 AI 광고) https://www.creativebloq.com/design/advertising/samsungs-shameless-ai-ads-arent-going-down-well · Sydney Morning Herald (2026-01-15, 진즈웨스트 'AI 쌍둥이') https://www.smh.com.au/business/companies/who-approved-this-twice-collapsed-jeanswest-jeered-on-instagram-and-reddit-over-ai-slop-20260115-p5nu9d.html · Marketing-Interactive (2026-06-29, 홍콩 교정서비스 AI 걸그룹 마약 예방 광고 철회) https://www.marketing-interactive.com/one-puff-and-you-re-in-space-hk-pulls-ai-anti-drug-ad-after-backlash · AdNews (2026-10-13, 태즈메이니아 대중교통 AI 캠페인) https://www.adnews.com.au/news/the-ai-generated-tasmanian-public-transport-campaign-labelled-ai-slop · Creative Bloq (2026-12-24, 2026년 최악의 AI 슬롭) https://www.creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung
+- 과학기술정보통신부 「인공지능기본법 22일 시행…생성형 AI 결과물 표시 의무」 (2026-01-21) — https://www.korea.kr/news/policyNewsView.do?newsId=148958380 · 「인공지능 투명성 확보 안내 지침」 (2026-01-21 — 의무 주체는 AI 사업자, AI를 도구로 쓰는 이용자 제외, 최소 1년 이상 계도기간) · 뉴시스 (2026-01-21, 일문일답) https://www.newsis.com/view/NISX20260121_0003485509 · 인공지능 발전과 신뢰 기반 조성 등에 관한 기본법(법률 제21311호, 2026-01-22 시행) 제31조·제43조
+- 공정거래위원회 「추천·보증 등에 관한 표시·광고 심사지침」 개정·시행 (공정위예규 제499호, 2026-06-01 시행 — AI 가상인물 추천·보증 시 '가상인물' 표시, 영상은 등장 동안 근접 위치 표시) — https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=47547 · https://www.law.go.kr
+- 식품 등의 표시·광고에 관한 법률 제8조 제1항 제11호, 화장품법 제13조, 약사법 제68조 (2026-05-26 공포 · 2026-11-27 시행), 의료기기법 제24조 (2026-06-09 공포 · 2026-12-10 시행) — 코들리에 「AI 가상인물 광고, 밝히면 되는 것과 11월 27일부터 금지되는 것」 (2026-10-14) https://codelier.co.kr/journal/ai-virtual-person-ad · 법제처 국가법령정보센터 https://www.law.go.kr
+- YouTube 고객센터 「Disclosing use of GenAI content」 — https://support.google.com/youtube/answer/14328491 · YouTube Blog 「How we're helping creators disclose altered or synthetic content」 (2024-03-18) https://blog.youtube/news-and-events/disclosing-ai-generated-content/ · 「Improving AI labels for viewers and creators」 (2026-05-27) https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/ · YouTube 고객센터 「YouTube channel monetization policies — Inauthentic content」 (2025-07-15 개정) https://support.google.com/youtube/answer/1311392
+- 한국저작권위원회 「생성형 인공지능 활용 저작물의 저작권 등록 안내서」 (2025-06) — https://www.copyright.or.kr/information-materials/publication/research-report/view.do?brdctsno=54253
+- 설스튜디오 「AI 하이브리드 영상이란 무엇인가」(2026-08-27) — https://seolstudio.co.kr/insight/3618/ · 한국경제 「너드즈필름, 실사 촬영·AI 기술 결합한 영상 제작 방식 도입」(2026-12-08) https://www.hankyung.com/article/202612074522O · 크리에이티브랩 「AI로 홍보영상 만들어도 될까?」(2026-11-28) https://www.c-creativelab.com/articles/ai-corporate-video-guide
+- 관련 가이드 : [브랜드필름 vs 광고영상 가이드 2026](/blog/brand-film-vs-ad-video-guide/), [기업홍보영상 가이드 2026](/blog/corporate-pr-video-guide-2026/), [영상제작 비용·기간 가이드](/blog/video-production-cost-and-timeline-guide/), [수원 영상제작 업체 고르는 기준](/blog/suwon-video-production-company-guide/), [배리어프리 영상 가이드](/blog/barrier-free-video-accessibility-guide/), [행사·생중계 영상 제작 사례](/blog/event-live-video-production-case/)
 
-- 한국광고총연합회·한국경제 「영상 찍고 CM송도…AI광고 확산」 (2026-12-01 — 국내 생성형 AI 활용 광고 제작 2023년 8편·2024년 36편·2025년 243편, 광고주 70곳 84.3% 사내 AI 활용, 외부 대행사 의존도 감소 27.1%, 롯데웰푸드 「바삭한 도시」 140만 회, 코카콜라·맥도날드 사례) — https://www.hankyung.com/article/2026120125751 (확인 2026-12-26)
-- KOBACO 보도자료 「광고제작 현장, AI 활용은 이미 '진행형'」 (2026-02-10 — 회사 소속 500명·프리랜서 500명, AI 활용 인식 68.8%·64.2%, 스토리보드·콘티 62.9%, 기획·카피 62.5%, 후반작업 자동화 89.2%, 교육 필요 79.9%·64.8%) — https://www.kobaco.co.kr/site/main/board/news/24649 · 연합뉴스 (2026-02-10) https://www.yna.co.kr/view/AKR20260210062200017 (확인 2026-12-26)
-- 드롭샷매치·오픈애즈 「2026년 AI 영상 외주 제작 트렌드」 (2026-10-19 — AI 선택 비중 7%→19.3%→31.9%, 1분 이하 50.6% vs 31.7%, 3~5분 8.9% vs 18.2%, 종류·업종·고객 유형별 비중, 비용 중앙값 300만 원·500만 원, 1,000만 원 초과 19%) — https://www.openads.co.kr/content/contentDetail?contsId=20743 (확인 2026-12-26)
-- Wistia 「State of Video Report 2026」 (2026-04-22 — 실무자 900여 명·영상 1,300만 개·시청 7,900만 시간, AI 사용 38%(전년 41%), 1년 내 도입 계획 포함 62%, 사전 제작 중심, AI 자막 69%, 폐쇄자막 71%, 접근성 조치 90%, 다국어 자막 +82%, 화면해설 +50%) — https://wistia.com/blog/video-marketing-statistics (확인 2026-12-26)
-- Wyzowl 「State of Video Marketing 2027」 (2026년 말 설문, 233명 — AI 사용률 51%→63%→86%, 완전 영상 생성 26%, 사람 주도 제작 57%, 시간 단축 78%·품질 71%·비용 66%, 품질·일관성·통제 어려움 64%, 느려짐 19%·비싸짐 18%, 품질이 신뢰에 영향 94%, 활용처 아이디어 58%·스크립트 55%·자막 56%·편집 47%·스토리보드 45%·영상 42%·번역 32%) — https://wyzowl.com/video-marketing-statistics/ (확인 2026-12-26)
-- Animoto 「State of Video 2026」 (2026-01-07, 2025년 9월 조사, 460명 — AI 영상이 신뢰를 낮춘다 36%, 실제 사람 영상 신뢰 77.9%, 전면 AI 3.5% vs 사람 주도+AI 보조 77.9%, 마케터 84% AI 사용, AI 의심 영상 시청 82.6%, AI 식별 가능 83%·움직임 67%·인공 음성 55%) — https://animoto.com/state-of-video · https://animoto.com/blog/news/what-people-think-about-ai-video (확인 2026-12-26)
-- Cint·Advertising Week (2026-10-20, 미국 소비자 약 1,000명, 2026년 8월 조사 — AI 사용 공개 의무 74%, 숨긴 AI 광고 시 신뢰 하락 44%, 숨긴 AI·합성 미디어가 신뢰 상실 1순위 43%, AI로 만든 사람 불호 46%, AI 광고 신뢰하지 않음 36%·비진정성 28%, 신뢰가 구매에 영향 93%) — https://www.cint.com/newsroom/cint-report-finds-74-of-u-s-consumers-believe-brands-should-disclose-ai-use-in-advertising/ (확인 2026-12-26)
-- IAB·Sonata Insights 「The AI Ad Gap Widens」 (2026-01-15, 소비자 505명·광고 임원 104명, 2025-10~2026-01 — AI 광고 목격 71%(2024년 54%), 임원 긍정 인식 82% vs 소비자 긍정 45%, 부정 응답 +12%p, Gen Z 39% vs 밀레니얼 20%, 공개 시 구매 의향 무방·증가 73%, 공개는 주의도 3순위 요인) — https://www.iab.com/insights/the-ai-gap-widens/ (확인 2026-12-26)
-- Getty Images VisualGPS 2026 (2026-01-15 — AI 이미지 78% 비진정성, 74% 사진만큼 사실적 가능, 80% 진짜처럼 보이는 이미지가 브랜드 돋보임, 83% 더 믿을 수 있음, 66% 사람이 만든 콘텐츠가 더 비싸야, 69% 지역 맞춤) — https://www.gettyimages.de/visualgps/creative-trends/kultur/2026-menschliches-koennen-oder-kuenstliche-intelligenz · Getty 「Building Trust in the Age of AI」 (2024-04-30, 25개국 30,000명 — 98% 진정성 있는 이미지가 신뢰에 중요, 10명 중 9명 AI 여부를 알고 싶어 함) — https://newsroom.gettyimages.com/en/getty-images/nearly-90-of-consumers-want-transparency-on-ai-images-finds-getty-images-report (확인 2026-12-26)
-- Journal of Retailing and Consumer Services 「When AI ads backfire: Deconstructing consumer backlash to GenAI advertising」 (2026-08-24 — 코카콜라 AI 크리스마스 광고 댓글 7,822개, 80.9% 명시적 부정, 비진정성 36.8%·사람 작업보다 못함 33.4%·부정적 브랜드 연상 28.5%·시각·기술 결함 18.9%) — https://doi.org/10.1016/j.jretconser.2026.105058 (확인 2026-12-26)
-- 2026년 AI 슬롭 반발 사례 — Business Insider (2026-02-25, 구찌 AI 캠페인 비판) https://www.businessinsider.com/gucci-ai-ads-backlash-branding-experts-culturally-relevant-2026-2 · Creative Bloq (2026-02-18, 삼성 AI 광고) https://www.creativebloq.com/design/advertising/samsungs-shameless-ai-ads-arent-going-down-well · Sydney Morning Herald (2026-01-15, 진즈웨스트 'AI 쌍둥이', "2026 AI 슬롭 반발의 해") https://www.smh.com.au/business/companies/who-approved-this-twice-collapsed-jeanswest-jeered-on-instagram-and-reddit-over-ai-slop-20260115-p5nu9d.html · Marketing-Interactive (2026-06-29, 홍콩 교정서비스 AI 걸그룹 마약 예방 광고 철회) https://www.marketing-interactive.com/one-puff-and-you-re-in-space-hk-pulls-ai-anti-drug-ad-after-backlash · AdNews (2026-10-13, 태즈메이니아 대중교통 AI 캠페인) https://www.adnews.com.au/news/the-ai-generated-tasmanian-public-transport-campaign-labelled-ai-slop · Creative Bloq (2026-12-24, 2026년 최악의 AI 슬롭) https://www.creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung (확인 2026-12-26)
-- 과학기술정보통신부 「인공지능기본법 22일 시행…생성형 AI 결과물 표시 의무」 (2026-01-21) — https://www.korea.kr/news/policyNewsView.do?newsId=148958380 · 「인공지능 투명성 확보 안내 지침」 (2026-01-21 — 의무 주체는 AI 사업자, AI를 도구로 쓰는 이용자 제외, 최소 1년 이상 계도기간) https://www.msit.go.kr (보도자료 2026-01-21) · 뉴시스 (2026-01-21, 일문일답) https://www.newsis.com/view/NISX20260121_0003485509 · 인공지능 발전과 신뢰 기반 조성 등에 관한 기본법(법률 제21311호, 2026-01-22 시행) 제31조·제43조 (확인 2026-12-26)
-- 공정거래위원회 「추천·보증 등에 관한 표시·광고 심사지침」 개정·시행 (공정위예규 제499호, 2026-06-01 시행 — AI 가상인물 추천·보증 시 '가상인물' 표시, 영상은 등장 동안 근접 위치 표시, 경험적 사실 불부합 시 부당 표시·광고 가능) — https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=47547 · https://www.law.go.kr (확인 2026-12-26)
-- 식품 등의 표시·광고에 관한 법률 제8조 제1항 제11호, 화장품법 제13조, 약사법 제68조 (2026-05-26 공포 · 2026-11-27 시행), 의료기기법 제24조 (2026-06-09 공포 · 2026-12-10 시행) — 코들리에 「AI 가상인물 광고, 밝히면 되는 것과 11월 27일부터 금지되는 것」 (2026-10-14, 조문 대조) https://codelier.co.kr/journal/ai-virtual-person-ad · 법제처 국가법령정보센터 https://www.law.go.kr (확인 2026-12-26)
-- YouTube 고객센터 「Disclosing use of GenAI content」 (공개 대상·제외 대상·미공개 시 페널티) — https://support.google.com/youtube/answer/14328491 · YouTube Blog 「How we're helping creators disclose altered or synthetic content」 (2024-03-18) https://blog.youtube/news-and-events/disclosing-ai-generated-content/ · 「Improving AI labels for viewers and creators」 (2026-05-27 — 롱폼 플레이어 아래·Shorts 오버레이 라벨, 2026년 5월 자동 감지, 라벨이 추천·수익화에 영향 없음) https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/ · YouTube 고객센터 「YouTube channel monetization policies — Inauthentic content」 (2025-07-15 개정, 대량 생산·반복 템플릿 AI 콘텐츠·민감 주제 AI 페르소나 수익화 불가) https://support.google.com/youtube/answer/1311392 (확인 2026-12-26)
-- 한국저작권위원회 「생성형 인공지능 활용 저작물의 저작권 등록 안내서」 (2025-06 — 인간 창작적 기여 없는 자동 생성물은 등록 대상 아님, 선택·배열·구성·수정·본인 저작물 활용 프롬프트는 인정) — https://www.copyright.or.kr/information-materials/publication/research-report/view.do?brdctsno=54253 (확인 2026-12-26)
-- 설스튜디오 「AI 하이브리드 영상이란 무엇인가」(2026-08-27 — 실사가 기준, AI는 확장, 기획 단계 장면 설계) — https://seolstudio.co.kr/insight/3618/ · 한국경제 「너드즈필름, 실사 촬영·AI 기술 결합한 영상 제작 방식 도입」(2026-12-08) https://www.hankyung.com/article/202612074522O · 크리에이티브랩 「AI로 홍보영상 만들어도 될까?」(2026-11-28 — "보는 사람이 사실로 받아들이는가" 기준, AI 업스케일 주의, 유튜브 업스케일·색보정 공개 제외 2026-11-27 확인) https://www.c-creativelab.com/articles/ai-corporate-video-guide (확인 2026-12-26)
-- 에이캠스튜디오 포트폴리오 `data/portfolio.json` (258건, 생성 2026-12-17) — 본문 스틸 12장: 인천광역시(w38)·닥터뷔라클(w40)·RIVO(w185)·Happy Bridge(w171)·WBSC(w169)·더다믐(w200)·한국콘텐츠진흥원(w26)·네이처리스(w205)·피플러스(w52)·디비디비(w183)·휴먼에이스(w49)·상명대학교(w65) (확인 2026-12-26)
-- 관련 가이드: [브랜드필름 vs 광고영상 가이드 2026](/blog/brand-film-vs-ad-video-guide/), [기업홍보영상 가이드 2026](/blog/corporate-pr-video-guide-2026/), [영상제작 비용·기간 가이드](/blog/video-production-cost-and-timeline-guide/), [수원 영상제작 업체 고르는 기준](/blog/suwon-video-production-company-guide/), [배리어프리 영상 가이드](/blog/barrier-free-video-accessibility-guide/), [행사·생중계 영상 제작 사례](/blog/event-live-video-production-case/) (확인 2026-12-26)
+법령·플랫폼 정책은 이후 바뀔 수 있으므로, 실제 발주 시점에 최신 기준을 한 번 더 확인하시길 권합니다.

@@ -1,26 +1,26 @@
 ---
 title: 기업홍보영상 가이드 2026 | 목적별 유형·3분 구성·채널별 버전·발주 체크리스트
-subtitle: B2B·중소기업·기관 담당자가 발주 전에 확인할 것 — 2026년 조사·사례·법령 기준
+subtitle: B2B·중소기업·기관 담당자가 발주 전에 알아 두면 좋은 것 — 2026년 조사·사례·법령 기준
 description: 2026년 기업홍보영상의 변화와 기획·구성 방법을 목적별 유형 비교, 3분 표준 구성표, 채널별 규격·버전 매트릭스, 길이별 시청 데이터, AI 활용·표시 의무, 발주 전 체크리스트, FAQ로 정리했습니다.
 date: 2026-12-22
-updated: 2026-12-22
+updated: 2027-01-01
 category: trend
 tags: 기업홍보영상, 기업 홍보영상 제작, B2B 영상, 기업 영상 기획, 3분 홍보영상, 채용 홍보영상, 제품 홍보영상, 기업 유튜브, 숏폼, 영상 제작 가이드, AI 영상, 인공지능기본법, 영상 접근성, 수원 영상제작, 에이캠스튜디오
 cover: cover.jpg
 coverAlt: 기업홍보영상 가이드 2026 — 16:9·9:16·1:1 화면비 카드와 3분 구성 타임라인 도식
 ---
 
-기업홍보영상은 회사의 제품·기술·사람·문화를 한 편의 영상으로 압축해 고객, 파트너, 구직자, 투자자, 발주기관에 보여 주는 콘텐츠입니다. 2026년에는 "한 편의 긴 영상"을 잘 만드는 것보다 **한 번의 촬영으로 채널별 버전을 설계하는 것**이 기업홍보영상의 경쟁력을 가릅니다.
+홈페이지에 걸 기업 소개 영상, 채용 공고에 붙일 조직문화 영상, 전시 부스에서 돌릴 제품 영상 — 같은 회사라도 다 따로 만들어야 할까요? 2026년에는 "한 편의 긴 영상"을 잘 만드는 것보다 **한 번의 촬영으로 채널별 버전을 설계하는 것**이 기업홍보영상의 경쟁력을 가릅니다.
 
 **핵심 요약**: 2026년 기업홍보영상은 ① 3분 내외의 본편(16:9)에 30~60초 요약본과 9:16 세로형을 함께 계획하고, ② 목적을 기업 소개·제품·채용·고객 사례·B2B·기관 캠페인 중 하나로 좁힌 뒤, ③ 첫 15초에 훅, 15~45초에 "무슨 회사인지" 한 문장, 45초~2분 30초에 핵심 장점 2~3개와 사람·수치의 증거, 마지막 30초에 행동 유도(CTA) 하나를 두며, ④ AI는 기획·버전 생성·자막에 쓰되 실제 인물·현장·제품 디테일은 실사로 담고 인공지능기본법과 유튜브 고지 정책에 따라 표시하고, ⑤ 자막·대본을 기본 결과물로 정하는 것입니다.
 
-2026년 12월 22일 직접 확인한 조사·법령·기사 원문을 기준으로, 발주 담당자가 바로 쓸 수 있는 유형 비교표·구성표·규격표·체크리스트로 정리했습니다.
+이 글은 2026년 조사·법령·기사 원문을 바탕으로, 발주 담당자가 바로 쓸 수 있는 유형 비교표·구성표·규격표·체크리스트로 정리했습니다.
 
 ![2026년 기업홍보영상 핵심 숫자 — 91% 기업 영상 활용, 86% AI 사용, 숏폼 78.9%, Z세대 62% 유튜브로 취업 정보](images/01-why-2026.jpg)
 
-## 1. 한눈에 보는 핵심 요약
+## 한눈에 보는 핵심 요약
 
-| 구분 | 2026년 확인된 기준·숫자 | 발주자가 정할 것 |
+| 구분 | 2026년 기준·숫자 | 발주자가 정할 것 |
 | --- | --- | --- |
 | 영상의 위상 | 기업 91%가 마케팅에 영상 사용, 영상 마케터 94%가 "전략의 중요한 부분", 87%가 "좋은 ROI" (Wyzowl 2027, 2026년 말 조사) | 영상으로 바꾸려는 지표 1개(문의·지원·조회·입찰) |
 | 예산 흐름 | 제작 예산은 증가 40%·유지 46%로 "본수는 늘고 예산은 그대로" (Wistia 2026) | 한 번 촬영해 몇 개 버전을 얻을지 |
@@ -33,7 +33,7 @@ coverAlt: 기업홍보영상 가이드 2026 — 16:9·9:16·1:1 화면비 카드
 | 법·플랫폼 | 인공지능기본법 시행(2026.1.22) 제31조 생성형 AI 결과물 표시 의무, YouTube AI 사용 고지 정책 | 설명란·크레딧에 AI 활용 표기, 촬영 원본 보존 |
 | 접근성 | 영상 팀 90%가 접근성 조치 중, 1순위는 자막 (Wistia 2026) | CC 자막 트랙·대본을 기본 결과물로 |
 
-## 2. 2026년, 기업홍보영상의 네 가지 변화
+## 2026년, 기업홍보영상의 네 가지 변화
 
 ### ① 영상은 '있으면 좋은 것'에서 기본값으로
 
@@ -67,7 +67,7 @@ AI를 쓰면 지켜야 할 표시 의무도 생겼습니다. **「인공지능 �
 
 ![목적별 기업홍보영상 유형 비교 — 기업 소개·제품·채용·고객 사례·B2B·기관·행사 티저](images/02-types-matrix.jpg)
 
-## 3. 목적별 기업홍보영상 유형 비교
+## 목적별 기업홍보영상 유형 비교
 
 "기업홍보영상"이라는 말은 넓습니다. 같은 이름이라도 **누구에게 무엇을 남길지**에 따라 길이, 구성, 채널, 성공 지표가 완전히 달라집니다. Wyzowl 2027 보고서에서 가장 많이 만들어진 유형은 SNS 영상 64%, 설명형 59%, 제품 데모 51%, 광고 48%, 세일즈 46%, 프레젠테이션 42%, 티저 40%, 고객 후기 38% 순이었습니다.
 
@@ -83,9 +83,9 @@ AI를 쓰면 지켜야 할 표시 의무도 생겼습니다. **「인공지능 �
 
 유형을 고를 때는 "무엇을 자랑할지"보다 **"본 사람이 다음에 무엇을 하길 원하는지"**를 먼저 정하는 것이 빠릅니다. 홈페이지 첫 화면에 들어갈 기업 소개 영상과, 채용 공고에 붙일 HR 영상, 전시 부스에서 반복 재생할 제품 영상은 같은 회사라도 구성이 달라야 합니다.
 
-![제품·기술 소개 영상의 예 — 정우정밀 기업홍보영상의 스마트 밸브 3D 렌더와 내부 단면 인서트(에이캠스튜디오 제작)](images/08-insert-product-3d.jpg)
+![제품·기술 소개 영상의 예 — 정우정밀 기업홍보영상의 스마트 밸브 3D 렌더와 내부 단면 인서트](images/08-insert-product-3d.jpg)
 
-## 4. 3분 표준 구성표 — 기업홍보영상 한 편의 뼈대
+## 3분 표준 구성표 — 기업홍보영상 한 편의 뼈대
 
 Wistia 2026 보고서는 "거의 모든 형식이 5분 미만에서 가장 잘 작동한다"고 정리합니다. 1~3분 영상의 평균 시청 지속률은 50%, 3~5분 49%였고, 기업 문화 영상은 1~3분 47%, 제품 데모는 1~3분 46%를 기록했습니다. 아래 표는 3분 본편을 기준으로 한 **표준 구성**입니다. 1분·30초·15초 버전은 같은 뼈대에서 덜어내면 됩니다.
 
@@ -113,13 +113,13 @@ Wyzowl 2027 응답에서는 "30~60초 영상이 가장 효과적"이라는 답�
 
 ![3분 표준 구성표 — 훅·정체성·핵심 강점·증거·CTA 5블록 타임라인](images/03-three-minute-structure.jpg)
 
-## 5. 길이와 채널 — 데이터로 정하는 법
+## 길이와 채널 — 데이터로 정하는 법
 
 Wistia 2026 보고서의 1,300만 개 영상 분석은 "짧을수록 시청 지속률이 높다"는 통념을 확인하는 동시에, **놓치기 쉬운 반대편**도 보여 줍니다. 평균 시청 지속률은 1분 미만 52%, 1~3분 50%, 3~5분 49%, 5~30분 40%, 30~60분 29%, 60분 이상 17%로 짧을수록 높습니다. 그런데 **웹페이지에 붙인 영상의 재생률**은 반대입니다. 1분 미만 24%, 1~3분 12%, 3~5분 18%, 5~30분 34%, 30~60분 37%, 60분 이상 52%였습니다. 홈페이지를 방문한 사람은 이미 어느 정도 관심이 있는 사람이라 긴 영상도 누르는 반면, SNS를 넘겨보는 사람은 짧은 영상이어야 멈춥니다.
 
 페이지 종류별 재생률도 참고할 만합니다. **홈페이지 24%, 영상 갤러리 20%, 제품 페이지 15%, 문의 10%, 감사 페이지 10%, 채용 6%, 자료실 6%, 랜딩 6%, 뉴스 5%, 블로그 5%, 회사 소개 2%, 사례 연구 2%, 이벤트 2%**였습니다. 회사 소개 페이지에만 예쁜 영상을 걸어 두는 것보다, 홈페이지·제품 페이지·채용 페이지에서 각각 해야 할 일을 맡기는 편이 효과적입니다.
 
-| 목적 | 권장 길이 | 근거(2026 확인) | 배치할 곳 |
+| 목적 | 권장 길이 | 근거(2026) | 배치할 곳 |
 | --- | --- | --- | --- |
 | 인지·티저·SNS 발견 | 15~60초 | 1분 미만 평균 시청 지속률 52% | Shorts·Reels·LinkedIn·광고 |
 | 홈페이지 첫인상 | 30~90초 무음 자동재생 | 홈페이지 재생률 24% | 첫 화면, 자막·음소거 버튼 필수 |
@@ -132,7 +132,7 @@ Wistia 2026 보고서의 1,300만 개 영상 분석은 "짧을수록 시청 지�
 
 ![길이별 시청 지속률과 페이지별 재생률 — Wistia 2026 데이터](images/04-length-data.jpg)
 
-## 6. 활용 채널별 규격·버전 매트릭스
+## 활용 채널별 규격·버전 매트릭스
 
 한 번의 촬영으로 여러 버전을 얻으려면 **촬영 전에 결과물 목록을 표로 확정**해야 합니다. 아래 매트릭스는 기업홍보영상에서 가장 자주 쓰는 채널별 규격입니다. 해상도·비율은 플랫폼 공통 기준이며, 실제 세부 사양은 업로드 시점의 플랫폼 안내를 한 번 더 확인하는 것이 좋습니다.
 
@@ -162,7 +162,7 @@ Wistia 2026 보고서의 1,300만 개 영상 분석은 "짧을수록 시청 지�
 
 ![채널별 규격·버전 매트릭스 — YouTube·Shorts·Reels·LinkedIn·홈페이지·채용·부스·제안서](images/05-channel-matrix.jpg)
 
-## 7. 2026년 발주 담당자가 꼭 챙길 세 가지 — AI, 접근성, 권리
+## 2026년 발주 담당자가 꼭 챙길 세 가지 — AI, 접근성, 권리
 
 ### ① AI는 '어디에 쓰고, 어떻게 표시할지'를 먼저 정한다
 
@@ -184,14 +184,14 @@ AI로 모든 장면을 대체하는 것이 아니라 **장면별로 맞는 도�
 
 Wistia 2026 보고서에서 **영상 팀의 90%가 접근성 조치를 하고 있다**고 답했고, 가장 먼저 시작하는 곳은 자막이었습니다. 2025년 유럽접근성법(European Accessibility Act) 시행이 배경으로 언급됐습니다. 국내에서도 자막은 시청자 절반의 기본 조건입니다. 방미통위 조사에서 OTT 이용자의 18.7%가 배속재생으로 본다고 답했는데, 배속으로 봐도 놓치지 않으려면 **화면에 읽히는 자막과 정리된 정보 구조**가 필수입니다.
 
-한국 법·기준은 별도 정리가 필요합니다. 장애인차별금지법 제21조와 시행령 제14조는 자막·한국수어 통역·화면해설을 필요한 수단으로 열거하고, 방송법과 장애인방송 고시는 방송·OTT 사업자에 적용됩니다. 자세한 기준과 실무 체크리스트는 이전 글 [배리어프리 영상 가이드 2026](/blog/barrier-free-video-accessibility-guide/)에 정리해 두었습니다. 기업홍보영상 발주에서는 최소한 다음을 결과물 목록에 넣으시길 권합니다.
+한국 법·기준은 별도 정리가 필요합니다. 장애인차별금지법 제21조와 시행령 제14조는 자막·한국수어 통역·화면해설을 필요한 수단으로 열거하고, 방송법과 장애인방송 고시는 방송·OTT 사업자에 적용됩니다. 자세한 기준과 실무 체크리스트는 [배리어프리 영상 가이드 2026](/blog/barrier-free-video-accessibility-guide/)에 정리해 두었습니다. 기업홍보영상 발주에서는 최소한 다음을 결과물 목록에 넣으시길 권합니다.
 
 - 켜고 끌 수 있는 **CC 자막 트랙**(유튜브 업로드용 SRT·SBV 포함)과 대본
 - 화면 안에 굽는 자막(숏폼·무음 자동재생용)은 **CC 트랙과 별도**로
 - 필요 시 화면해설 음성 트랙·한국수어 통역 화면
 - 모든 웹 이미지의 대체 텍스트(alt), 썸네일 대체 설명
 
-![화면 안에 구운 자막 예시 — 한국보건의료연구원(NECA) 모션그래픽 ep.01 실제 화면(에이캠스튜디오 제작)](images/12-insert-caption-still.jpg)
+![화면 안에 구운 자막 예시 — 한국보건의료연구원(NECA) 모션그래픽 ep.01 실제 화면](images/12-insert-caption-still.jpg)
 
 검수 기준은 간단합니다. **"소리를 끄고 끝까지 봐도 내용이 온전히 전달되는가."**
 
@@ -209,7 +209,7 @@ Wistia 2026 보고서에서 **영상 팀의 90%가 접근성 조치를 하고 �
 
 공공기관·의료·금융·식품 분야는 내부 심의·검수 절차가 따로 있습니다. 심의에 걸리는 기간을 촬영·편집 일정에 미리 반영하지 않으면 공개일을 놓치기 쉽습니다.
 
-## 8. 발주 전 체크리스트
+## 발주 전 체크리스트
 
 | 구분 | 체크 항목 | OK 기준 |
 | --- | --- | --- |
@@ -234,9 +234,9 @@ Wistia 2026 보고서에서 **영상 팀의 90%가 접근성 조치를 하고 �
 4. "AI: 자막·번역·콘셉트 이미지에 한정, 실제 인물·현장은 실사 / 표시 문구는 설명란·엔드크레딧"
 5. "접근성: CC 자막 트랙·대본 필수 / 음원·폰트 라이선스·초상권 동의서 납품 시 제출"
 
-이 체크리스트를 그대로 발주서·제안요청서 템플릿으로 쓰고 싶거나, 촬영 전 구성 검토가 필요하면 [프로젝트 문의하기](https://acamstudio.co.kr/#inquiry)로 목적·채널·원하는 결과물을 보내주세요. 본문의 체크 항목을 기준으로 작업 범위와 견적을 정리해 드립니다.
+이 체크리스트를 그대로 발주서·제안요청서 템플릿으로 쓰고 싶거나, 촬영 전 구성 검토가 필요하면 [문의](/#inquiry)로 목적·채널·원하는 결과물을 보내주세요. 본문의 체크 항목을 기준으로 작업 범위와 견적을 정리해 드립니다.
 
-## 9. 자주 묻는 질문
+## 자주 묻는 질문
 
 ### 기업홍보영상은 몇 분이 적당한가요?
 
@@ -260,19 +260,18 @@ Wistia 2026 보고서에서 **영상 팀의 90%가 접근성 조치를 하고 �
 
 ### 기업홍보영상 제작 기간과 비용은 어떻게 정해지나요?
 
-촬영 일수, 장소 수(수도권·지방·해외 이동), 인터뷰·출연 인원, 모션그래픽·3D 분량, 내부 검수·심의 횟수, 결과물 버전 수(16:9·9:16·숏폼·자막·스틸)에 따라 달라집니다. 금액 구간을 일률적으로 안내드리기 어렵고, 목적·타깃·원하는 결과물 목록을 알려주시면 작업 항목과 견적을 함께 정리해 드립니다. 견적이 달라지는 기준은 [영상제작 비용·기간 가이드](/blog/video-production-cost-and-timeline-guide/)에, 제작사 선택 기준은 [수원 영상제작 업체 고르는 기준](/blog/suwon-video-production-company-guide/)에 정리해 두었습니다.
+촬영 일수, 장소 수(수도권·지방·해외 이동), 인터뷰·출연 인원, 모션그래픽·3D 분량, 내부 검수·심의 횟수, 결과물 버전 수(16:9·9:16·숏폼·자막·스틸)에 따라 달라집니다. 목적·타깃·원하는 결과물 목록을 알려주시면 상담 시 작업 항목과 맞춤 견적을 함께 정리해 드립니다. 견적이 달라지는 기준은 [영상제작 비용·기간 가이드](/blog/video-production-cost-and-timeline-guide/)에, 제작사 선택 기준은 [수원 영상제작 업체 고르는 기준](/blog/suwon-video-production-company-guide/)에 정리해 두었습니다.
 
-## 10. 문의
+## 에이캠스튜디오와 함께해 보세요
 
 기업 소개·제품·채용 홍보영상, 3분 본편과 숏폼 버전, 기관·공공기관 홍보영상까지 준비 중이라면 **영상의 목적, 채널, 필요한 결과물(길이·화면비·자막 유무)**만 알려주세요. 범위와 일정을 확인해 작업 항목과 견적을 함께 정리해 드립니다. **기획부터 촬영·편집·홈페이지·상세페이지까지 한 팀에서** 진행합니다.
 
-- 온라인 문의 : [프로젝트 문의하기](https://acamstudio.co.kr/#inquiry)
-- 전화 : [010-3270-8588](tel:+821032708588)
+- 온라인 문의 : [문의](/#inquiry)
+- 전화 : 010-3270-8588
 - 이메일 : acamstudio@naver.com
 - 인스타그램 : https://www.instagram.com/acam.studio/
-- 포트폴리오 : [에이캠스튜디오 작업물](https://acamstudio.co.kr/#works)
-
-에이캠스튜디오 | 영상·웹·디자인 올인원 프로덕션 — 경기도 수원시 당진로 31번길 51-20 10층 3호
+- 주소 : 경기도 수원시 권선구 당진로31번길 51-20 10층 3호
+- 포트폴리오 : [에이캠스튜디오 작업물](/#works)
 
 **에이캠스튜디오가 실제로 만든 기업·기관 홍보영상 사례**
 
@@ -282,29 +281,29 @@ Wistia 2026 보고서에서 **영상 팀의 90%가 접근성 조치를 하고 �
 - [무장애여행 영상 제작 사례](/blog/acat-barrier-free-travel-video-case/) — 에이캣 시리즈 35편
 - [해외촬영 NGO 캠페인 제작기](/blog/kia-nepal-campaign-case/) — 기아대책 네팔 긴급구호·선교사 후원 캠페인
 
-## 11. 출처 및 확인일
+## 참고 및 출처
 
-이 글의 조사 수치·법령·사례는 2026년 12월 22일 직접 확인한 원문을 기준으로 정리했습니다. 설문 조사의 표본·조사 주체는 본문에 함께 밝혔습니다.
+- Wyzowl, 「State of Video Marketing 2027」 (13년 연속 조사, 2026년 말 조사·응답자 233명, 자체 설문) — https://wyzowl.com/video-marketing-statistics/
+- Wistia, 「State of Video Report: Video Marketing Statistics for 2026」 (2026-04-22, 실무자 900여 명 설문·1,300만여 개 영상·7,900만 시간 시청 데이터) — https://wistia.com/blog/video-marketing-statistics
+- Wistia, 「2026 State of Video Report」 PDF — 길이·페이지별 재생률·시청 지속률 벤치마크 — https://downloads.ctfassets.net/j7pfe8y48ry3/5tOf2aVNOvk9CValTgj83h/f577dc1aebb439a6904c253b9f80c23c/Wistia-2026-State-Of-Video-Report.pdf
+- Wistia, 「AI Video Marketing Trends for 2026」 (비디오 마케팅 실무자 503명 설문) — https://assets.ctfassets.net/j7pfe8y48ry3/52tUrnNMkkSs13oAaliBZk/677770b0b75fd170ea816084a5d64a9a/Wistia_AI_Video_Marketing_Trends_for_2026.pdf
+- 방송미디어통신위원회·한국정보통신진흥협회, 「2025 방송매체 이용행태조사」 결과 발표 (2025-12-30, 전국 5,566가구·13세 이상 8,320명 방문면접) — https://www.kmcc.go.kr/user.do?boardId=1113&boardSeq=67869&dc=K00000200&mode=view&page=A05030000
+- 방송미디어통신위원회, 「2025년 방송매체이용행태조사 보고서」 (2026-01-08) — https://www.kmcc.go.kr/user.do?boardId=1027&boardSeq=67915&cp=2&dc=K05030000&mode=view&nop=10&page=A05030000
+- Korea JoongAng Daily, 「'We do big things': Korea's industrial giants turn to YouTube to win young talent」 (2026-12-11) — https://www.koreajoongangdaily.com/business/we-do-big-things-koreas-industrial-giants-turn-to-youtube-to-win-young-talent/13011744
+- 뉴시스, 「'조용한 기업'의 변신…B2B 기업들 대중 소통 나선다」 (2025-07-08) — https://www.newsis.com/view/NISX20250707_0003242374
+- 매일경제, 「LG유플러스 콘텐츠제작 '드림팀' 뜨자 … MWC2026 영상 조회수 300만회 돌파」 (2026-03-24) — https://www.mk.co.kr/news/it/11996912
+- 뉴스투데이, 「[JOB현장에선] "'근무환경'은 텍스트로 확인 못해"...Z세대가 영상으로 취업정보 얻는 이유」 (2026-04-30, 진학사 캐치 Z세대 구직자 3,624명 조사) — https://www.news2day.co.kr/article/20260430500120
+- E동아, 「현직자 하루 영상으로 공개했더니… 공고 조회수·지원자 수 2배 증가」 (2026-08-06, 진학사 캐치 채용 제휴 영상 실적) — https://edu.donga.com/news/articleView.html?idxno=110646
+- 잡포스트, 「"채용도 유튜브 시대"…기업들, 영상 콘텐츠로 구직자 공략」 (2026-08-06) — https://www.job-post.co.kr/news/articleView.html?idxno=223272
+- 오픈애즈(드롭샷매치), 「2026년 AI 영상 외주 제작 트렌드」 (2026-10-19, 2026년 1~9월 매칭 요청서 집계) — https://www.openads.co.kr/content/contentDetail?contsId=20743
+- 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(약칭 인공지능기본법) 제31조·제43조, 시행 2026-01-22, 법률 제21311호 (2026-01-20 일부개정) — https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791
+- 대한민국 정책브리핑(과학기술정보통신부), 「'인공지능기본법' 22일 시행…생성형 AI 결과물 '워터마크' 표시 의무」 (2026-01-21) — https://www.korea.kr/news/policyNewsView.do?newsId=148958380
+- 찾기 쉬운 생활법령정보, 「인공지능산업 지원 — 투명성 확보」 (2026-11-15 기준) — https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldClsfSeq=15&csmfldSeq=2987&itrfldNo=3&itritmNo=2&itrrlNo=1
+- YouTube 고객센터, 「Disclosing use of GenAI content」 — https://support.google.com/youtube/answer/14328491
+- YouTube 고객센터, 「Understanding 'How this content was made' disclosures on YouTube」 — https://support.google.com/youtube/answer/15447836?hl=en
+- 잡코리아, 「2026 기업 선호도 리포트」 안내 (2026-06-02) — https://www.jobkorea.co.kr/help/notice/view?no=15064
+- 디지털투데이, 「잡코리아, '2026 기업 선호도 리포트' 발간… 5년 새 순위 급변」 (2026-06-09, 구직자 3,287명 조사) — https://www.digitaltoday.co.kr/news/articleView.html?idxno=673258
+- 에이캠스튜디오 제작 사례 : [NECA 기관 홍보 콘텐츠·모션그래픽](/blog/neca-health-info-motion-graphics-case/), [3D 제품·기업홍보영상](/blog/3d-product-video-case/), [이음커뮤니티센터](/blog/eum-barrier-free-case/), [에이캣 무장애여행](/blog/acat-barrier-free-travel-video-case/), [기아대책 네팔 캠페인](/blog/kia-nepal-campaign-case/)
+- 관련 가이드 : [영상제작 비용·기간 가이드](/blog/video-production-cost-and-timeline-guide/), [수원 영상제작 업체 고르는 기준](/blog/suwon-video-production-company-guide/), [배리어프리 영상 가이드 2026](/blog/barrier-free-video-accessibility-guide/)
 
-- Wyzowl, 「State of Video Marketing 2027」 (13년 연속 조사, 2026년 말 조사·응답자 233명, 자체 설문) — https://wyzowl.com/video-marketing-statistics/ (확인 2026-12-22)
-- Wistia, 「State of Video Report: Video Marketing Statistics for 2026」 (2026-04-22, 실무자 900여 명 설문·1,300만여 개 영상·7,900만 시간 시청 데이터) — https://wistia.com/blog/video-marketing-statistics (확인 2026-12-22)
-- Wistia, 「2026 State of Video Report」 PDF — 길이·페이지별 재생률·시청 지속률 벤치마크 — https://downloads.ctfassets.net/j7pfe8y48ry3/5tOf2aVNOvk9CValTgj83h/f577dc1aebb439a6904c253b9f80c23c/Wistia-2026-State-Of-Video-Report.pdf (확인 2026-12-22)
-- Wistia, 「AI Video Marketing Trends for 2026」 (비디오 마케팅 실무자 503명 설문) — https://assets.ctfassets.net/j7pfe8y48ry3/52tUrnNMkkSs13oAaliBZk/677770b0b75fd170ea816084a5d64a9a/Wistia_AI_Video_Marketing_Trends_for_2026.pdf (확인 2026-12-22)
-- 방송미디어통신위원회·한국정보통신진흥협회, 「2025 방송매체 이용행태조사」 결과 발표 (2025-12-30, 전국 5,566가구·13세 이상 8,320명 방문면접) — https://www.kmcc.go.kr/user.do?boardId=1113&boardSeq=67869&dc=K00000200&mode=view&page=A05030000 (확인 2026-12-22)
-- 방송미디어통신위원회, 「2025년 방송매체이용행태조사 보고서」 (2026-01-08) — https://www.kmcc.go.kr/user.do?boardId=1027&boardSeq=67915&cp=2&dc=K05030000&mode=view&nop=10&page=A05030000 (확인 2026-12-22)
-- Korea JoongAng Daily, 「'We do big things': Korea's industrial giants turn to YouTube to win young talent」 (2026-12-11) — https://www.koreajoongangdaily.com/business/we-do-big-things-koreas-industrial-giants-turn-to-youtube-to-win-young-talent/13011744 (확인 2026-12-22)
-- 뉴시스, 「'조용한 기업'의 변신…B2B 기업들 대중 소통 나선다」 (2025-07-08) — https://www.newsis.com/view/NISX20250707_0003242374 (확인 2026-12-22)
-- 매일경제, 「LG유플러스 콘텐츠제작 '드림팀' 뜨자 … MWC2026 영상 조회수 300만회 돌파」 (2026-03-24) — https://www.mk.co.kr/news/it/11996912 (확인 2026-12-22)
-- 뉴스투데이, 「[JOB현장에선] "'근무환경'은 텍스트로 확인 못해"...Z세대가 영상으로 취업정보 얻는 이유」 (2026-04-30, 진학사 캐치 Z세대 구직자 3,624명 조사) — https://www.news2day.co.kr/article/20260430500120 (확인 2026-12-22)
-- E동아, 「현직자 하루 영상으로 공개했더니… 공고 조회수·지원자 수 2배 증가」 (2026-08-06, 진학사 캐치 채용 제휴 영상 실적) — https://edu.donga.com/news/articleView.html?idxno=110646 (확인 2026-12-22)
-- 잡포스트, 「"채용도 유튜브 시대"…기업들, 영상 콘텐츠로 구직자 공략」 (2026-08-06) — https://www.job-post.co.kr/news/articleView.html?idxno=223272 (확인 2026-12-22)
-- 오픈애즈(드롭샷매치), 「2026년 AI 영상 외주 제작 트렌드」 (2026-10-19, 2026년 1~9월 매칭 요청서 집계) — https://www.openads.co.kr/content/contentDetail?contsId=20743 (확인 2026-12-22)
-- 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(약칭 인공지능기본법) 제31조·제43조, 시행 2026-01-22, 법률 제21311호 (2026-01-20 일부개정) — https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791 (확인 2026-12-22)
-- 대한민국 정책브리핑(과학기술정보통신부), 「'인공지능기본법' 22일 시행…생성형 AI 결과물 '워터마크' 표시 의무」 (2026-01-21) — https://www.korea.kr/news/policyNewsView.do?newsId=148958380 (확인 2026-12-22)
-- 찾기 쉬운 생활법령정보, 「인공지능산업 지원 — 투명성 확보」 (2026-11-15 기준) — https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getLifeLawDetail.do?csmfldClsfSeq=15&csmfldSeq=2987&itrfldNo=3&itritmNo=2&itrrlNo=1 (확인 2026-12-22)
-- YouTube 고객센터, 「Disclosing use of GenAI content」 (확인 2026-12-22) — https://support.google.com/youtube/answer/14328491
-- YouTube 고객센터, 「Understanding 'How this content was made' disclosures on YouTube」 (확인 2026-12-22) — https://support.google.com/youtube/answer/15447836?hl=en
-- 잡코리아, 「2026 기업 선호도 리포트」 안내 (2026-06-02) — https://www.jobkorea.co.kr/help/notice/view?no=15064 (확인 2026-12-22)
-- 디지털투데이, 「잡코리아, '2026 기업 선호도 리포트' 발간… 5년 새 순위 급변」 (2026-06-09, 구직자 3,287명 조사) — https://www.digitaltoday.co.kr/news/articleView.html?idxno=673258 (확인 2026-12-22)
-- 에이캠스튜디오 제작 사례: [NECA 기관 홍보 콘텐츠·모션그래픽](/blog/neca-health-info-motion-graphics-case/), [3D 제품·기업홍보영상](/blog/3d-product-video-case/), [이음커뮤니티센터](/blog/eum-barrier-free-case/), [에이캣 무장애여행](/blog/acat-barrier-free-travel-video-case/), [기아대책 네팔 캠페인](/blog/kia-nepal-campaign-case/) (확인 2026-12-22)
-- 관련 가이드: [영상제작 비용·기간 가이드](/blog/video-production-cost-and-timeline-guide/), [수원 영상제작 업체 고르는 기준](/blog/suwon-video-production-company-guide/), [배리어프리 영상 가이드 2026](/blog/barrier-free-video-accessibility-guide/) (확인 2026-12-22)
+조사 수치는 발표 시점 기준이며, 법령·플랫폼 정책은 이후 바뀔 수 있습니다.

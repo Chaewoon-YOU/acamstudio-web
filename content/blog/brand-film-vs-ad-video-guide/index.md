@@ -3,20 +3,22 @@ title: 브랜드필름 vs 광고영상 가이드 2026 | 언제 무엇을 찍어�
 subtitle: B2B·스타트업·기관 담당자가 발주 전에 정할 것 — 2026년 효능 연구·플랫폼 공식 기준
 description: 브랜드필름과 광고영상(퍼포먼스·캠페인)의 차이를 목적·KPI·길이·구성·채널·제작 방식으로 비교하고, Binet & Field 60:40, dentsu The Brand Reset 2026, Think with Google, Kantar, Google Ads 규격, LinkedIn B2B Institute 자료를 근거로 언제 무엇을 찍어야 하는지 판단 기준과 체크리스트, FAQ로 정리했습니다.
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2027-01-01
 category: trend
 tags: 브랜드필름, 광고영상, 퍼포먼스 광고, 브랜드 마케팅, 브랜드필름 vs 광고영상, 기업 영상 기획, YouTube 광고, YouTube ABCD, 숏폼 광고, B2B 영상, 브랜드 검색량, 마케팅 KPI, 영상 제작 가이드, 수원 영상제작, 에이캠스튜디오
 cover: cover.jpg
 coverAlt: 브랜드필름 vs 광고영상 가이드 2026 — 16:9 브랜드필름 프레임과 9:16 광고영상 프레임, 60:40 균형 막대 도식
 ---
 
-**브랜드필름**은 회사·브랜드가 누구이고 무엇을 믿는지를 이야기로 남겨 인지·호감·신뢰를 쌓는 영상이고, **광고영상(퍼포먼스·캠페인)**은 지금 무엇을 하면 되는지(구매·문의·클릭·지원)를 15~30초 안에 설득해 행동을 만드는 영상입니다. 같은 카메라로 찍어도 목표·길이·구성·배포·수명·성과 지표가 전부 다릅니다.
+"브랜드 영상도 만들고 싶고, 광고도 돌려야 하는데 예산은 한 번뿐입니다." 발주 담당자가 가장 자주 만나는 고민입니다. 먼저 정할 것은 예산이 아니라 **이 영상을 본 사람이 다음에 무엇을 하길 원하는가**입니다. 그 질문에 답이 다르면 길이, 구성, 채널, 성과 지표까지 전부 달라집니다.
+
+**브랜드필름**은 회사·브랜드가 누구이고 무엇을 믿는지를 이야기로 남겨 인지·호감·신뢰를 쌓는 영상이고, **광고영상(퍼포먼스·캠페인)**은 지금 무엇을 하면 되는지(구매·문의·클릭·지원)를 15~30초 안에 설득해 행동을 만드는 영상입니다. 이 글에서는 2026년 기준 효능 연구와 플랫폼 공식 문서를 근거로, 발주 담당자가 바로 쓸 수 있는 비교표·판단 기준·KPI표·규격표·체크리스트를 정리했습니다.
 
 **핵심 요약**: ① 브랜드필름과 광고영상은 '무엇을 팔 것인가'가 아니라 **본 사람이 다음에 무엇을 하길 원하는가**로 갈리며, ② 한 소재에 두 목표를 겸용하는 '더블 듀티' 소재는 각각 따로 만든 소재보다 성과가 낮고(IPA 2016–24), ③ 성장의 균형은 브랜드 60 : 퍼포먼스 40(Binet & Field)이며, ④ 길이는 인지 15~20초·고려 2:00~3:00·행동 15~20초(Google Ads 권장), 영상 1회 노출은 단기 매출 +2~15%와 3년 장기 +1~5%를 함께 만들고(dentsu 2026), ⑤ 브랜드필름은 조회수가 아니라 브랜드 검색량·시청 지속률·재생률·브랜드 리프트로, 광고영상은 CTR·CPA·ROAS로 판정하며, ⑥ 촬영은 한 번으로 하되 편집은 목적별로 따로 설계하는 것이 2026년의 표준입니다.
 
-2026년 12월 24일 직접 확인한 1차 자료(효능 연구·플랫폼 공식 문서·시장 조사)를 기준으로, 발주 담당자가 바로 쓸 수 있는 비교표·판단 기준·KPI표·규격표·체크리스트로 정리했습니다. 본문에 넣은 사례 스틸은 모두 에이캠스튜디오가 실제로 제작한 브랜드필름·광고영상·모션그래픽에서 뽑은 컷입니다.
+본문의 사례 스틸은 모두 에이캠스튜디오가 실제로 제작한 브랜드필름·광고영상·모션그래픽에서 뽑은 컷입니다.
 
-## 1. 한눈에 보는 핵심 요약
+## 한눈에 보는 비교표
 
 | 구분 | 브랜드필름 | 광고영상 (퍼포먼스 · 캠페인) |
 | --- | --- | --- |
@@ -32,7 +34,7 @@ coverAlt: 브랜드필름 vs 광고영상 가이드 2026 — 16:9 브랜드필�
 
 ![브랜드필름과 광고영상 비교 매트릭스 — 질문·목표·길이·메시지·첫 5초·배포·수명·성과 지표·판정 시점·흔한 실수 10항목](images/01-comparison-matrix.jpg)
 
-## 2. 브랜드필름과 광고영상은 무엇이 다른가
+## 브랜드필름과 광고영상은 무엇이 다른가
 
 ### 정의 — 두 영상은 서로 다른 질문에 답한다
 
@@ -40,13 +42,13 @@ coverAlt: 브랜드필름 vs 광고영상 가이드 2026 — 16:9 브랜드필�
 
 이 구분은 취향이 아니라 **효능 연구의 결론**입니다. Les Binet과 Peter Field는 IPA Effectiveness Awards 데이터(약 1,000개 캠페인·30년)를 분석한 「The Long and the Short of It」(2012)에서 광고를 **장기 브랜드 빌딩(3년 이상)**과 **단기 세일즈 활성화(1년 미만)**로 나눴습니다. 장기 투자는 단기 투자의 두 배 수익을 냈고, 둘을 함께 한 캠페인이 가장 효율적이었습니다. 권장 비율은 브랜드 60 : 퍼포먼스 40이며, 후속 연구에서는 62:38로 좁혀졌지만 큰 틀은 유지됐습니다.
 
-![브랜드의 사람과 태도를 보여 주는 브랜드필름 — Mercedes Benz '벤츠 파이낸셜 홍보영상' 실제 스틸(에이캠스튜디오 제작) · [작업물 더 보기](/#works)](images/02-insert-brand-film-mercedes.jpg)
+![브랜드의 사람과 태도를 보여 주는 브랜드필름 — Mercedes Benz '벤츠 파이낸셜 홍보영상' 실제 스틸 · [작업물 더 보기](/#works)](images/02-insert-brand-film-mercedes.jpg)
 
 ### 한 소재로 둘 다 노리면 안 되는 이유 — '더블 듀티' 함정
 
 Think with Google(2025년 1월, 마크 리트슨)은 가장 흔한 실수 두 가지로 **더블 듀티 소재**와 **브랜드 빌딩 누락**을 꼽았습니다. Binet & Field가 IPA Databank(2016–24)를 분석한 결과, 브랜드와 퍼포먼스 중 하나에 집중한 광고가 둘을 동시에 겨냥한 광고보다 성과가 훨씬 좋았습니다. 같은 글에 소개된 영국 Boots 사례가 대표적입니다. 브랜드 필름 "Take a Hike"는 감정적 연결을 쌓는 역할을 하고, 15초 퍼포먼스 광고는 Advantage 카드 회원에게 10% 할인을 알려 YouTube에 쓴 1파운드당 5파운드를 벌었습니다. 두 영상은 같은 플랫폼에 있지만 **다른 메시지, 다른 목표**로 따로 존재합니다.
 
-![짧은 체험 장면으로 즐거움을 먼저 보여 주는 관광·레저 프로모션 — 비발디파크 스노위랜드 홍보영상 실제 스틸(에이캠스튜디오 제작) · [작업물 더 보기](/#works)](images/03-insert-promo-vivaldipark.jpg)
+![짧은 체험 장면으로 즐거움을 먼저 보여 주는 관광·레저 프로모션 — 비발디파크 스노위랜드 홍보영상 실제 스틸 · [작업물 더 보기](/#works)](images/03-insert-promo-vivaldipark.jpg)
 
 ![성장의 균형 60:40 — Binet & Field IPA 도넛 차트와 Kantar·dentsu The Brand Reset 2026 수치 카드 6개](images/04-evidence-6040-chart.jpg)
 
@@ -56,7 +58,7 @@ Think with Google(2025년 1월, 마크 리트슨)은 가장 흔한 실수 두 �
 - **1회 노출의 힘**: dentsu가 Kantar·Lumen과 함께 미국·영국 40,000명, 20개 브랜드, 10개 디지털 영상 플랫폼과 선형 TV를 분석한 **The Brand Reset**(2026년 4월 9일)에 따르면, 영상 광고 1회 노출은 단기 매출을 **2~15%**, 이후 3년간 **1~5%**(브랜드 인식 변화를 역사적 Kantar 데이터로 모델링한 추정) 끌어올릴 수 있습니다. CTV의 장기 매출 리프트는 **3.21%**로 선형 TV(4.43%)에 근접했습니다.
 - **주의력의 한계**: 같은 연구에서 능동 시청의 브랜드 효과는 **약 20초**를 넘으면 추가 효과가 거의 없었습니다. 반대로 건너뛸 수 있는 형식도 끝까지 보기로 선택한 '자발적 주의'는 강제 노출을 앞섰습니다.
 
-## 3. 무엇부터 찍어야 할까 — 판단 기준 7가지
+## 무엇부터 찍어야 할까 — 판단 기준 7가지
 
 선택 기준은 취향이 아니라 **"지금 회사에 부족한 것이 인지인가, 전환인가"**라는 진단입니다. 아래 신호에서 해당하는 쪽이 3개 이상이면 그쪽이 먼저입니다.
 
@@ -74,13 +76,13 @@ Think with Google(2025년 1월, 마크 리트슨)은 가장 흔한 실수 두 �
 
 둘 다 필요하면 **한 소재를 겸용하지 말고 별도 소재로** 만듭니다. 브랜드필름이 브랜드의 태도를 쌓고, 광고영상이 그 태도의 짧은 행동 버전을 맡을 때 둘이 서로를 강화합니다.
 
-![기관·장소의 브랜드필름 — 돈의문박물관 새단장 콘텐츠 타이틀 컷 '근현대 100년 기억의 보관소'(에이캠스튜디오 제작) · [작업물 더 보기](/#works)](images/06-insert-museum-brand-film.jpg)
+![기관·장소의 브랜드필름 — 돈의문박물관 새단장 콘텐츠 타이틀 컷 '근현대 100년 기억의 보관소' · [작업물 더 보기](/#works)](images/06-insert-museum-brand-film.jpg)
 
-## 4. 성과는 무엇으로 판정하는가 — KPI와 측정
+## 성과는 무엇으로 판정하는가 — KPI와 측정
 
 목적이 다르면 같은 지표로 평가할 때 둘 다 실패작처럼 보입니다. 브랜드필름을 조회수로, 광고영상을 완주율로만 판정하지 않습니다.
 
-![유튜브에서 집행하는 광고영상 — 라이프플래닛 '유튜브 광고 콘텐츠' 실제 스틸(에이캠스튜디오 제작) · [작업물 더 보기](/#works)](images/07-insert-youtube-ad-lifeplanet.jpg)
+![유튜브에서 집행하는 광고영상 — 라이프플래닛 '유튜브 광고 콘텐츠' 실제 스틸 · [작업물 더 보기](/#works)](images/07-insert-youtube-ad-lifeplanet.jpg)
 
 | 지표 | 브랜드필름에서 보는 것 | 광고영상에서 보는 것 | 측정 도구 · 시점 |
 | --- | --- | --- | --- |
@@ -96,7 +98,7 @@ Think with Google(2025년 1월, 마크 리트슨)은 가장 흔한 실수 두 �
 
 한 가지 더, Wyzowl의 「State of Video Marketing 2027」(2026년 말 조사·응답자 233명)에서 영상 마케터가 꼽은 성공 지표 1위는 **참여(engagement) 65%**로, 조회수(58%)를 처음 앞질렀습니다. 그리고 소비자의 **94%가 "영상의 품질이 브랜드에 대한 신뢰에 영향을 준다"**고 답해 직전 조사(89%)보다 올랐습니다. 지표를 정할 때도 '몇 번 봤나'보다 '무엇을 느끼고 했나'를 먼저 두는 흐름입니다.
 
-## 5. 길이와 구성 — 데이터로 정하는 러닝타임
+## 길이와 구성 — 데이터로 정하는 러닝타임
 
 2026년 12월 기준 Google Ads 고객센터는 스킵 가능 인스트림 광고의 **권장 길이를 목적별로** 이렇게 안내합니다: **인지 15~20초, 고려 2:00~3:00, 행동 15~20초**. 같은 문서는 "60~180초 광고가 더 짧은 버전보다 더 많은 고려 리프트를 만든다"고 덧붙입니다. Think with Google(2026년 7월)도 "장편의 경우 **2~3분 길이가 가장 높은 고려 리프트와 비용 효율**을 낸다"고 정리합니다.
 
@@ -123,13 +125,13 @@ Think with Google(2025년 1월, 마크 리트슨)은 가장 흔한 실수 두 �
 | — | — | 0:15–0:24 증거·결과 |
 | 마지막 3~6초 | CTA 한 줄 + 로고 | CTA 한 줄 + 로고 |
 
-![광고영상의 첫 3초는 제품을 그대로 보여 준다 — 태백김치 브랜드 광고 TVC 실제 스틸(에이캠스튜디오 제작) · [작업물 더 보기](/#works)](images/10-insert-product-tvc-taebaek.jpg)
+![광고영상의 첫 3초는 제품을 그대로 보여 준다 — 태백김치 브랜드 광고 TVC 실제 스틸 · [작업물 더 보기](/#works)](images/10-insert-product-tvc-taebaek.jpg)
 
 소리를 꺼도 이해되도록 자막을 기본으로 넣고, 브랜드는 첫 5초와 중간·마지막에 반복합니다(Google·Kantar ABCD의 Branding 원칙). 스킵 가능 인스트림은 5초 뒤 건너뛰기 버튼이 생기므로, 앞 5초 안에 "무엇에 대한 영상인지"와 "왜 봐야 하는지"가 함께 보여야 합니다.
 
-![제품의 질감과 디테일을 클로즈업으로 보여 주는 기업 홍보영상 — 미라지모형 '음식모형기업 홍보영상' 실제 스틸(에이캠스튜디오 제작) · [작업물 더 보기](/#works)](images/11-insert-product-film-mirage.jpg)
+![제품의 질감과 디테일을 클로즈업으로 보여 주는 기업 홍보영상 — 미라지모형 '음식모형기업 홍보영상' 실제 스틸 · [작업물 더 보기](/#works)](images/11-insert-product-film-mirage.jpg)
 
-## 6. 채널과 규격 — 어디에 걸리는 영상인가
+## 채널과 규격 — 어디에 걸리는 영상인가
 
 같은 회사·같은 제품이라도 **재생되는 자리**가 길이·비율·첫 5초·소리 유무를 정합니다. 2026년 12월 Google Ads 고객센터 기준으로 정리하면 다음과 같습니다.
 
@@ -147,13 +149,13 @@ Think with Google(2025년 1월, 마크 리트슨)은 가장 흔한 실수 두 �
 | 전시·부스·IR | 16:9 / 9:16 | 30~90초 | 무음 반복 · 어느 지점에서 들어와도 이해 | 브랜드필름 |
 | Meta 피드·릴스 | 9:16 / 4:5 | 6~15초 | 소리 꺼짐 전제 · 자막 필수 | 퍼포먼스 |
 
-![3D 모델링으로 제품 구조를 풀어 보여 주는 컷 — SPS KIA EV6 터치패널 3D 모델링 실제 화면(에이캠스튜디오 제작) · [작업물 더 보기](/#works)](images/13-insert-3d-touchpanel.jpg)
+![3D 모델링으로 제품 구조를 풀어 보여 주는 컷 — SPS KIA EV6 터치패널 3D 모델링 실제 화면 · [작업물 더 보기](/#works)](images/13-insert-3d-touchpanel.jpg)
 
-![짧은 프로모션 바이럴 콘텐츠 — Expedia '프로모션 바이럴 콘텐츠' 실제 스틸(에이캠스튜디오 제작) · [작업물 더 보기](/#works)](images/14-insert-shortform-promo-expedia.jpg)
+![짧은 프로모션 바이럴 콘텐츠 — Expedia '프로모션 바이럴 콘텐츠' 실제 스틸 · [작업물 더 보기](/#works)](images/14-insert-shortform-promo-expedia.jpg)
 
 YouTube 광고는 **ABCD**라는 공식 창작 원칙으로 진단합니다. Attention(앞 5초에 훅, 오디오·자막으로 보강), Branding(브랜드를 앞에·자주·풍부하게, 음성 언급 병행), Connection(사람·감정·유머, 메시지는 하나), Direction(행동 하나를 화면과 음성으로)입니다. Think with Google(2026년 7월)에 따르면 유럽·중동·아프리카 광고의 **85%가 ABCD 기준에 미달**해, 기준만 지켜도 상위 15%에 듭니다. 같은 글은 세로 영상 3개 이상을 포함한 캠페인이 브랜드 인지 상승에 더 효과적이었고, YouTube 매출 기여의 **60%가 창작 요소**로 설명된다는 Ekimetrics 분석(4개 미국·9개 EMEA 브랜드, 2,096개 캠페인)을 인용합니다. 영상 제작 단가·견적 구조가 궁금하면 [영상제작 비용·기간 가이드](/blog/video-production-cost-and-timeline-guide/)를, 기업홍보영상 유형별 구성은 [기업홍보영상 가이드 2026](/blog/corporate-pr-video-guide-2026/)을 함께 보세요.
 
-## 7. B2B·스타트업·기관이라면
+## B2B·스타트업·기관이라면
 
 B2B 구매자는 소비자보다 더 오래, 더 많은 사람과 함께 결정합니다. Ehrenberg-Bass의 **95-5 규칙**은 "어느 시점에든 카테고리 구매자의 약 95%는 지금 구매하지 않는다"고 말합니다. 리드젠은 지금 사는 5%를 포획하지만, 이들이 고려 대상에 오르려면 그 전에 **기억**되어야 합니다.
 
@@ -169,11 +171,11 @@ WARC와 LinkedIn B2B Institute가 1,000개 이상의 B2B 캠페인(2010~2025)을
 
 스타트업·기관도 다르지 않습니다. LinkedIn 조사(2026년 1월)에서 B2B 마케터의 **78%가 이미 영상을 쓰고 56%가 내년에 늘리겠다**고 했고, 목적은 브랜드 인지(35%), 신뢰·신용(29%), 전환·영업(23%) 순이었습니다. 기관·공공기관은 여기에 접근성(자막·수어·화면해설) 요건이 더해집니다. 사회적기업·NGO라면 [NGO·사회적기업 홍보영상 체크리스트](/blog/ngo-social-enterprise-video-checklist/)와 [배리어프리 영상 가이드](/blog/barrier-free-video-accessibility-guide/)를 참고하세요.
 
-![기관·공공의 브랜드필름 — 국가평생교육진흥원 'NILE 개원기념 홍보영상' 인터뷰 컷(에이캠스튜디오 제작) · [작업물 더 보기](/#works)](images/16-insert-institution-nile.jpg)
+![기관·공공의 브랜드필름 — 국가평생교육진흥원 'NILE 개원기념 홍보영상' 인터뷰 컷 · [작업물 더 보기](/#works)](images/16-insert-institution-nile.jpg)
 
 한국 광고시장도 같은 방향입니다. 한국방송광고진흥공사(KOBACO)의 「AD & MEDIA TREND REPORT」(2026년 1월)에 따르면 2025년 온라인 광고비는 **10조 7,204억 원(+6.1%)**으로 전체의 약 60%를 차지한 반면, 방송 광고는 **2조 774억 원(−13.8%)**으로 줄었고 2026년에도 −7.8% 감소가 전망됩니다. 디지털 영상 안에서 퍼포먼스와 브랜드가 함께 굴러가는 구조입니다.
 
-## 8. 한 번 촬영해서 둘 다 뽑는 법
+## 한 번 촬영해서 둘 다 뽑는 법
 
 브랜드필름과 광고영상은 목적이 달라 **편집은 따로** 해야 하지만, 촬영은 한 번으로 묶을 수 있습니다. 단, 촬영이 끝나면 되돌릴 수 없는 세 가지를 촬영 전에 정합니다.
 
@@ -181,7 +183,7 @@ WARC와 LinkedIn B2B Institute가 1,000개 이상의 B2B 캠페인(2010~2025)을
 2. **컷 목록 표시** — 짧은 광고 버전에 쓸 컷을 미리 표시하고, 그 컷만 두세 테이크 더 찍습니다.
 3. **인터뷰 말하기** — 문장을 짧게 끊어 말해 두면 15초 버전으로 자를 때 문장이 잘리지 않습니다.
 
-![제품 실사용 후기 인터뷰 — 호엠코리아 '앤클루션' 실사용 후기 인터뷰 영상 실제 스틸(에이캠스튜디오 제작) · [작업물 더 보기](/#works)](images/17-insert-product-interview.jpg)
+![제품 실사용 후기 인터뷰 — 호엠코리아 '앤클루션' 실사용 후기 인터뷰 영상 실제 스틸 · [작업물 더 보기](/#works)](images/17-insert-product-interview.jpg)
 
 | 결과물 | 길이·형식 | 쓰는 곳 |
 | --- | --- | --- |
@@ -192,11 +194,11 @@ WARC와 LinkedIn B2B Institute가 1,000개 이상의 B2B 캠페인(2010~2025)을
 | 스틸컷 | 대표 이미지 3~6장 | 블로그·보도자료·SNS 카드 |
 | 원본 | 촬영 원본 보관·파생 편집 권한 | 2차 활용 |
 
-![대표이사 인터뷰 — 로아시크 '대표이사 인터뷰' 실제 스틸(에이캠스튜디오 제작) · [작업물 더 보기](/#works)](images/18-insert-interview-roasique.jpg)
+![대표이사 인터뷰 — 로아시크 '대표이사 인터뷰' 실제 스틸 · [작업물 더 보기](/#works)](images/18-insert-interview-roasique.jpg)
 
-**비용은 왜 금액 구간을 말하지 않는가**: 같은 "영상 1편"이라도 촬영 일수, 장소 수(수도권·지방·해외), 출연자·인터뷰 인원, 모션그래픽·3D 분량, 검수 횟수, 결과물 버전 수에 따라 견적이 달라집니다. 특히 광고영상은 제작비와 별도로 **매체비 예산**이 있어야 성과가 나고, 브랜드필름은 기획·촬영 규모가 견적을 좌우합니다. 목적과 원하는 결과물 목록(길이·화면비·자막·스틸 유무)을 알려 주시면 작업 항목과 견적을 함께 정리해 드립니다. 실제 제작 사례는 [캥스터즈 휠리엑스 브랜드 영상 20편](/blog/kangsters-wheely-x-rehab-brand-video-case/), [3D 제품·기업홍보영상](/blog/3d-product-video-case/), [NECA 기관 홍보·모션그래픽](/blog/neca-health-info-motion-graphics-case/)에 정리해 두었습니다.
+**비용은 왜 영상마다 다를까요?** 같은 "영상 1편"이라도 촬영 일수, 장소 수(수도권·지방·해외), 출연자·인터뷰 인원, 모션그래픽·3D 분량, 검수 횟수, 결과물 버전 수에 따라 견적이 달라집니다. 특히 광고영상은 제작비와 별도로 **매체비 예산**이 있어야 성과가 나고, 브랜드필름은 기획·촬영 규모가 견적을 좌우합니다. 목적과 원하는 결과물 목록(길이·화면비·자막·스틸 유무)을 알려 주시면 상담 시 작업 항목과 맞춤 견적을 함께 정리해 드립니다. 실제 제작 사례는 [캥스터즈 휠리엑스 브랜드 영상 20편](/blog/kangsters-wheely-x-rehab-brand-video-case/), [3D 제품·기업홍보영상](/blog/3d-product-video-case/), [NECA 기관 홍보·모션그래픽](/blog/neca-health-info-motion-graphics-case/)에 정리해 두었습니다.
 
-## 9. 실패 패턴 6가지
+## 실패 패턴 6가지
 
 | 패턴 | 왜 실패하나 | 대안 |
 | --- | --- | --- |
@@ -209,7 +211,7 @@ WARC와 LinkedIn B2B Institute가 1,000개 이상의 B2B 캠페인(2010~2025)을
 
 특히 AI로 만든 장면·가상 음성·영상은 **인공지능기본법**(2026년 1월 22일 시행) 제31조의 생성형 AI 결과물 표시 의무와 YouTube의 AI 사용 고지 정책을 함께 확인해야 합니다. AI로 제작 단가가 내려간 만큼(Think with Google 2026년 7월은 생성형 AI가 제작·외주 비용을 20~50% 낮췄다고 인용) 품질과 표시 책임은 더 중요해졌습니다.
 
-## 10. 발주 전 체크리스트
+## 발주 전 체크리스트
 
 ![발주 전 체크리스트 10항목 — 목적 하나, 타깃, 길이·포맷, 첫 5초, 촬영 설계, 인터뷰, 결과물 목록, 매체비, 측정, 권리·표시](images/19-checklist.jpg)
 
@@ -226,7 +228,7 @@ WARC와 LinkedIn B2B Institute가 1,000개 이상의 B2B 캠페인(2010~2025)을
 
 발주서에는 예를 들어 이렇게 적습니다: "브랜드필름 16:9 120초 · 광고 컷 30초·15초 각 1종 · 9:16 2종 · 자막 SRT · 스틸 5장 · 수정 2회 · 매체비 별도 · 측정 지표 합의 · AI 사용 범위 명시".
 
-## 11. 자주 묻는 질문
+## 자주 묻는 질문
 
 ### 브랜드필름과 광고영상은 무엇이 다른가요?
 
@@ -254,19 +256,18 @@ Google Ads 고객센터는 스킵 가능 인스트림의 권장 길이를 인지
 
 ### 제작 기간과 비용은 어떻게 정해지나요?
 
-촬영 일수, 장소 수, 출연자·인터뷰 인원, 모션그래픽·3D 분량, 검수 횟수, 결과물 버전 수(16:9·9:16·광고 컷·자막·스틸)에 따라 달라집니다. 금액 구간을 일률적으로 안내드리기 어렵고, 목적·타깃·원하는 결과물 목록을 알려 주시면 작업 항목과 견적을 함께 정리해 드립니다. 광고영상은 제작비와 별도로 매체비 예산이 필요합니다. 기준은 [영상제작 비용·기간 가이드](/blog/video-production-cost-and-timeline-guide/)와 [수원 영상제작 업체 고르는 기준](/blog/suwon-video-production-company-guide/)에 정리해 두었습니다.
+촬영 일수, 장소 수, 출연자·인터뷰 인원, 모션그래픽·3D 분량, 검수 횟수, 결과물 버전 수(16:9·9:16·광고 컷·자막·스틸)에 따라 달라집니다. 목적·타깃·원하는 결과물 목록을 알려 주시면 상담 시 작업 항목과 맞춤 견적을 함께 정리해 드립니다. 광고영상은 제작비와 별도로 매체비 예산이 필요합니다. 기준은 [영상제작 비용·기간 가이드](/blog/video-production-cost-and-timeline-guide/)와 [수원 영상제작 업체 고르는 기준](/blog/suwon-video-production-company-guide/)에 정리해 두었습니다.
 
-## 12. 문의
+## 에이캠스튜디오와 함께해 보세요
 
 브랜드필름·광고영상 중 무엇을 먼저 찍을지, 또는 한 번의 촬영으로 둘 다 준비하려면 **영상의 목적(인지·전환), 채널, 필요한 결과물(길이·화면비·자막 유무)**만 알려 주세요. 범위와 일정을 확인해 작업 항목과 견적을 함께 정리해 드립니다. **기획부터 촬영·편집·3D·홈페이지까지 한 팀에서** 진행합니다.
 
-- 온라인 문의 : [프로젝트 문의하기](https://acamstudio.co.kr/#inquiry)
-- 전화 : [010-3270-8588](tel:+821032708588)
+- 온라인 문의 : [문의](/#inquiry)
+- 전화 : 010-3270-8588
 - 이메일 : acamstudio@naver.com
 - 인스타그램 : https://www.instagram.com/acam.studio/
-- 포트폴리오 : [에이캠스튜디오 작업물](https://acamstudio.co.kr/#works)
-
-에이캠스튜디오 | 영상·웹·디자인 올인원 프로덕션 — 경기도 수원시 당진로 31번길 51-20 10층 3호
+- 주소 : 경기도 수원시 권선구 당진로31번길 51-20 10층 3호
+- 포트폴리오 : [에이캠스튜디오 작업물](/#works)
 
 **에이캠스튜디오가 실제로 만든 브랜드필름·광고영상 사례**
 
@@ -276,28 +277,26 @@ Google Ads 고객센터는 스킵 가능 인스트림의 권장 길이를 인지
 - [NGO·사회적기업 홍보영상 기획 체크리스트](/blog/ngo-social-enterprise-video-checklist/)
 - [기업홍보영상 가이드 2026](/blog/corporate-pr-video-guide-2026/) — 목적별 유형·3분 구성·채널별 버전
 
-## 13. 출처 및 확인일
+## 참고 및 출처
 
-이 글의 수치·규격·사례는 2026년 12월 24일 직접 확인한 원문을 기준으로 정리했습니다. 설문·분석의 표본과 조사 주체는 본문에 함께 밝혔습니다.
-
-- Binet & Field, 「The Long and the Short of It」 (IPA, 2012 — IPA Effectiveness Awards 996개 사례·700개 브랜드·83개 카테고리·30년 데이터) — https://www.thinkbox.tv/research/thinkbox-research/the-long-and-the-short-of-it (확인 2026-12-24)
-- Mark Ritson, 「Don't overlook the 'long': building a brand drives performance results」, Think with Google (2025-01) — Boots 사례, 더블 듀티(IPA Databank 2016–24) — https://business.google.com/us/think/search-and-video/brand-building-performance-marketing-digital-video/ (확인 2026-12-24)
-- Kantar, 「A case study on optimizing brand-building on Meta」 — 상단 퍼널 1.6x·동영상 1.78x·주 3회 빈도 — https://www.kantar.com/industries/technology-and-telecoms/-/media/b569fe04865e498abf824b08d8d23c5b.ashx (확인 2026-12-24)
-- dentsu, 「The Brand Reset」 보도자료 (2026-04-09, Kantar·Lumen 공동, 미국·영국 40,000명·20개 브랜드·10개 디지털 영상 플랫폼+선형 TV) — https://www.dentsu.com/news-releases/dentsu-study-reveals-that-underinvestment-in-video-for-brand-building-creates-huge-opportunity-gap (확인 2026-12-24)
-- Modern Marketing, 「Key Takeouts For Brands From Dentsu's Landmark Brand Reset Report」 (2026-04-30) — CTV 3.21%·선형 TV 4.43% 등 세부 수치 — https://modernmarketing.co.za/key-takeouts-for-brands-from-dentsus-landmark-brand-reset-report/ (확인 2026-12-24)
-- Tony Effik, 「3 breakthrough brands that prove storytelling performs on YouTube」, Think with Google (2026-01) — Supergoop·Olaplex·Lucid — https://business.google.com/en-all/think/search-and-video/breakthrough-brand-storytelling-youtube/ (확인 2026-12-24)
-- Ollie Latham, 「How to outsmart the 85% of ads failing the YouTube vibe check」, Think with Google (2026-07) — ABCD 미달 85%·2~3분 고려 리프트·Ekimetrics 창작 60%·세로 3개 — https://business.google.com/us/think/future-of-marketing/how-to-improve-youtube-ad-creative-performance/ (확인 2026-12-24)
-- Igor Bozovic, 「Carlsberg's long-form ad proves storytelling trumps speed…」, Think with Google (2025-11-26) — 60초 완주율 93%·평균 56.9초·광고 리콜 +2.6%p — https://business.google.com/us/think/measurement/carlsberg-lumen-consumer-attention-model/ (확인 2026-12-24)
-- Google Ads 고객센터, 「About video ad formats」 (2026) — 스킵 가능(5초 후)·스킵 불가(7~15초·16~30초 CTV)·범퍼(5~6초)·Shorts — https://support.google.com/google-ads/answer/2375464 (확인 2026-12-24)
-- Google Ads 고객센터, 「Skippable in-stream ads」 (2026) — 목적별 권장 길이(인지 15~20초·고려 2:00~3:00·행동 15~20초) — https://support.google.com/google-ads/answer/6055025 (확인 2026-12-24)
-- Google Ads 고객센터, 「About the ABCDs of effective video ads」 — Attention·Branding·Connection·Direction — https://support.google.com/google-ads/answer/14783551 (확인 2026-12-24)
-- WARC × LinkedIn B2B Institute, 「Unlocking the Value of B2B Video」 (2026 — LIONS 1,000+ B2B 캠페인·MediaScience 598명) — https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:2221ca1b-dba9-4c92-8e8c-33bce19efbbf/original/as/LinkedIn_B2BInstitute_Video_Buyability_Whitepaper_08242026_v5.pdf (확인 2026-12-24)
-- LinkedIn, 「6 B2B Marketing Insights for 2026」 (2026-01-06) — B2B 마케터 78% 영상 사용·56% 확대 — https://www.linkedin.com/business/marketing/blog/trends-tips/b2b-insights-video-controls-conversation (확인 2026-12-24)
-- LinkedIn B2B Institute, 「Performance Branding」·「How B2B Brands Grow」 — 95-5 규칙 — https://business.linkedin.com/advertise/resources/b2b-institute/b2b-research/trends/performance-branding (확인 2026-12-24)
-- Wyzowl, 「State of Video Marketing 2027」 (2026년 말 조사·233명) — 91% 영상 사용·참여 65% vs 조회수 58%·영상 품질 신뢰 94% — https://wyzowl.com/video-marketing-statistics/ (확인 2026-12-24)
-- Wistia, 「2026 State of Video Report」 (2026-04-22, 실무자 900여 명·영상 1,300만 개) — 길이별 지속률·페이지별 재생률(홈 24%·제품 15%) — https://wistia.com/blog/video-marketing-statistics (확인 2026-12-24)
-- 한국방송광고진흥공사(KOBACO), 「AD & MEDIA TREND REPORT 2026.1 — 성장과 조정이 교차하는 광고시장」 (2026-01, 2025년 추정치) — 온라인 10조 7,204억 원(+6.1%)·방송 2조 774억 원(−13.8%)·2026년 방송 −7.8%·옥외 +2.1%·인쇄 −1.9% — https://www.kobaco.co.kr/site/main/file/download/uu/8a0336a7a7484416aee1e2b374ad24f8 (확인 2026-12-24)
-- 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」 제31조 (시행 2026-01-22, 법률 제21311호) — https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791 (확인 2026-12-22)
-- YouTube 고객센터, 「Disclosing use of GenAI content」 — https://support.google.com/youtube/answer/14328491 (확인 2026-12-22)
-- 에이캠스튜디오 제작 사례: [캥스터즈 휠리엑스](/blog/kangsters-wheely-x-rehab-brand-video-case/), [3D 제품·기업홍보영상](/blog/3d-product-video-case/), [NECA 모션그래픽](/blog/neca-health-info-motion-graphics-case/) (확인 2026-12-24)
-- 관련 가이드: [기업홍보영상 가이드 2026](/blog/corporate-pr-video-guide-2026/), [영상제작 비용·기간 가이드](/blog/video-production-cost-and-timeline-guide/), [수원 영상제작 업체 기준](/blog/suwon-video-production-company-guide/) (확인 2026-12-24)
+- Binet & Field, 「The Long and the Short of It」 (IPA, 2012 — IPA Effectiveness Awards 996개 사례·700개 브랜드·83개 카테고리·30년 데이터) — https://www.thinkbox.tv/research/thinkbox-research/the-long-and-the-short-of-it
+- Mark Ritson, 「Don't overlook the 'long': building a brand drives performance results」, Think with Google (2025-01) — Boots 사례, 더블 듀티(IPA Databank 2016–24) — https://business.google.com/us/think/search-and-video/brand-building-performance-marketing-digital-video/
+- Kantar, 「A case study on optimizing brand-building on Meta」 — 상단 퍼널 1.6x·동영상 1.78x·주 3회 빈도 — https://www.kantar.com/industries/technology-and-telecoms/-/media/b569fe04865e498abf824b08d8d23c5b.ashx
+- dentsu, 「The Brand Reset」 보도자료 (2026-04-09, Kantar·Lumen 공동, 미국·영국 40,000명·20개 브랜드·10개 디지털 영상 플랫폼+선형 TV) — https://www.dentsu.com/news-releases/dentsu-study-reveals-that-underinvestment-in-video-for-brand-building-creates-huge-opportunity-gap
+- Modern Marketing, 「Key Takeouts For Brands From Dentsu's Landmark Brand Reset Report」 (2026-04-30) — CTV 3.21%·선형 TV 4.43% 등 세부 수치 — https://modernmarketing.co.za/key-takeouts-for-brands-from-dentsus-landmark-brand-reset-report/
+- Tony Effik, 「3 breakthrough brands that prove storytelling performs on YouTube」, Think with Google (2026-01) — Supergoop·Olaplex·Lucid — https://business.google.com/en-all/think/search-and-video/breakthrough-brand-storytelling-youtube/
+- Ollie Latham, 「How to outsmart the 85% of ads failing the YouTube vibe check」, Think with Google (2026-07) — ABCD 미달 85%·2~3분 고려 리프트·Ekimetrics 창작 60%·세로 3개 — https://business.google.com/us/think/future-of-marketing/how-to-improve-youtube-ad-creative-performance/
+- Igor Bozovic, 「Carlsberg's long-form ad proves storytelling trumps speed…」, Think with Google (2025-11-26) — 60초 완주율 93%·평균 56.9초·광고 리콜 +2.6%p — https://business.google.com/us/think/measurement/carlsberg-lumen-consumer-attention-model/
+- Google Ads 고객센터, 「About video ad formats」 (2026) — 스킵 가능(5초 후)·스킵 불가(7~15초·16~30초 CTV)·범퍼(5~6초)·Shorts — https://support.google.com/google-ads/answer/2375464
+- Google Ads 고객센터, 「Skippable in-stream ads」 (2026) — 목적별 권장 길이(인지 15~20초·고려 2:00~3:00·행동 15~20초) — https://support.google.com/google-ads/answer/6055025
+- Google Ads 고객센터, 「About the ABCDs of effective video ads」 — Attention·Branding·Connection·Direction — https://support.google.com/google-ads/answer/14783551
+- WARC × LinkedIn B2B Institute, 「Unlocking the Value of B2B Video」 (2026 — LIONS 1,000+ B2B 캠페인·MediaScience 598명) — https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:2221ca1b-dba9-4c92-8e8c-33bce19efbbf/original/as/LinkedIn_B2BInstitute_Video_Buyability_Whitepaper_08242026_v5.pdf
+- LinkedIn, 「6 B2B Marketing Insights for 2026」 (2026-01-06) — B2B 마케터 78% 영상 사용·56% 확대 — https://www.linkedin.com/business/marketing/blog/trends-tips/b2b-insights-video-controls-conversation
+- LinkedIn B2B Institute, 「Performance Branding」·「How B2B Brands Grow」 — 95-5 규칙 — https://business.linkedin.com/advertise/resources/b2b-institute/b2b-research/trends/performance-branding
+- Wyzowl, 「State of Video Marketing 2027」 (2026년 말 조사·233명) — 91% 영상 사용·참여 65% vs 조회수 58%·영상 품질 신뢰 94% — https://wyzowl.com/video-marketing-statistics/
+- Wistia, 「2026 State of Video Report」 (2026-04-22, 실무자 900여 명·영상 1,300만 개) — 길이별 지속률·페이지별 재생률(홈 24%·제품 15%) — https://wistia.com/blog/video-marketing-statistics
+- 한국방송광고진흥공사(KOBACO), 「AD & MEDIA TREND REPORT 2026.1 — 성장과 조정이 교차하는 광고시장」 (2026-01, 2025년 추정치) — 온라인 10조 7,204억 원(+6.1%)·방송 2조 774억 원(−13.8%)·2026년 방송 −7.8%·옥외 +2.1%·인쇄 −1.9% — https://www.kobaco.co.kr/site/main/file/download/uu/8a0336a7a7484416aee1e2b374ad24f8
+- 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」 제31조 (시행 2026-01-22, 법률 제21311호) — https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260122&lsiSeq=282791
+- YouTube 고객센터, 「Disclosing use of GenAI content」 — https://support.google.com/youtube/answer/14328491
+- 에이캠스튜디오 제작 사례 : [캥스터즈 휠리엑스](/blog/kangsters-wheely-x-rehab-brand-video-case/), [3D 제품·기업홍보영상](/blog/3d-product-video-case/), [NECA 모션그래픽](/blog/neca-health-info-motion-graphics-case/)
+- 관련 가이드 : [기업홍보영상 가이드 2026](/blog/corporate-pr-video-guide-2026/), [영상제작 비용·기간 가이드](/blog/video-production-cost-and-timeline-guide/), [수원 영상제작 업체 기준](/blog/suwon-video-production-company-guide/)

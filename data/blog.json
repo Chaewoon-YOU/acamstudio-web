@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2027-01-01T08:26:39+09:00",
+  "generated": "2027-01-01T08:52:18+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -27,8 +27,8 @@
     {
       "slug": "thailand-volunteer-mission-documentary-video-case",
       "title": "해외 봉사·선교 다큐 영상 제작 사례 | 태국 치앙라이·상클라부리 태양열가로등 3년 9편 — 선교일기 시즌2·3의 기록",
-      "subtitle": "2024년 치앙라이 & 방콕 9일 · 2025년 미얀마 국경 상클라부리 46명 청년 봉사단 · 2026년 치앙라이 산족마을 점등식 — 유튜브에서 2027-01-01 직접 확인한 9편의 공개일·러닝타임·구성과 해외 촬영 체크리스트 12항목",
-      "description": "에이캠스튜디오가 한생명복지재단 유튜브 채널에서 확인한 태국 태양열가로등 프로젝트 3년 9편(2024~2026)의 제작 사례입니다. 치앙라이·방콕(10:03), 상클라부리 카렌족 3개 마을(46명·5편 47:25), 치앙라이 산족마을 점등식(3편 37:12)의 공개일·러닝타임·구성을 표로 정리하고, 시리즈 설계 5원칙, 해외 촬영 준비 체크리스트 12항목, 제작 5단계, FAQ 7문항을 담았습니다.",
+      "subtitle": "2024년 치앙라이 & 방콕 9일 · 2025년 미얀마 국경 상클라부리 46명 청년 봉사단 · 2026년 치앙라이 산족마을 점등식 — 9편의 공개일·러닝타임·구성과 해외 촬영 체크리스트 12항목",
+      "description": "에이캠스튜디오가 (사)한생명복지재단과 함께 만든 태국 태양열가로등 프로젝트 3년 9편(2024~2026)의 제작 사례입니다. 치앙라이·방콕(10:03), 상클라부리 카렌족 3개 마을(46명·5편 47:25), 치앙라이 산족마을 점등식(3편 37:12)의 구성과 시리즈 설계 5원칙, 해외 촬영 준비 체크리스트 12항목, 제작 5단계, FAQ 7문항을 담았습니다.",
       "date": "2027-01-01",
       "updated": "2027-01-01",
       "category": "case",
@@ -51,15 +51,15 @@
       "cover": "https://acamstudio.co.kr/blog/thailand-volunteer-mission-documentary-video-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/thailand-volunteer-mission-documentary-video-case/",
       "path": "/blog/thailand-volunteer-mission-documentary-video-case/",
-      "readingMinutes": 27
+      "readingMinutes": 26
     },
     {
       "slug": "acamstudio-2026-production-case-roundup",
       "title": "에이캠스튜디오 2026 제작 사례 총정리 | 258건 포트폴리오를 9개 분야로 — 분야별 대표 사례 12선과 아티클 18편",
-      "subtitle": "캠페인 65 · TVC 36 · 기업 홍보 33 · 라이브 31 · 행사 26 · 360 VR 25 · 뮤직 24 · 숏폼 9 · 3D·모션 7 · 웹 2 — 258건의 분포와 9개 분야, 유튜브에서 2026-12-31 직접 확인한 대표 사례 12편, 2026년에 발행한 아티클 18편 인덱스",
-      "description": "에이캠스튜디오가 2026년 한 해 홈페이지에 정리한 제작 사례를 한 편으로 총정리했습니다. data/portfolio.json 258건(2026-12-17 생성)을 9개 분야로 나눠 분포와 주요 클라이언트를 보여주고, 유튜브에서 2026-12-31 직접 확인한 새 프로젝트 12편(디딤터 어울림 체육센터·[교육영상] 3부작·에어패스 아이핏 플로어·SPS 3D 모델링·서울시 x 베트남 교류 행사·안산시 기부앤슛·ScoLL x Suitz·구주 킬링보이스·이하린 킬링벌스·B.I Waterfall 댄스 커버)의 공개일·러닝타임을 표로 정리했습니다. 2026년 발행 아티클 18편 인덱스, 2026년에 확인한 5가지 흐름, 2027년 발주 체크리스트 12항목, 제작 5단계, FAQ 7문항 포함.",
+      "subtitle": "캠페인 65 · TVC 36 · 기업 홍보 33 · 라이브 31 · 행사 26 · 360 VR 25 · 뮤직 24 · 숏폼 9 · 3D·모션 7 · 웹 2 — 258건의 분포와 9개 분야, 대표 사례 12편, 2026년에 발행한 아티클 18편 인덱스",
+      "description": "에이캠스튜디오가 2026년 한 해 동안 만든 제작 사례를 한 편으로 총정리했습니다. 258건의 작업물을 9개 분야로 나눠 분포와 주요 클라이언트를 보여주고, 새로 소개하는 대표 프로젝트 12편(디딤터 어울림 체육센터·[교육영상] 3부작·에어패스 아이핏 플로어·SPS 3D 모델링·서울시 x 베트남 교류 행사·안산시 기부앤슛·ScoLL x Suitz·구주 킬링보이스·이하린 킬링벌스·B.I Waterfall 댄스 커버)의 공개일·러닝타임을 표로 정리했습니다. 2026년 발행 아티클 18편 인덱스, 2026년에 확인한 5가지 흐름, 2027년 발주 체크리스트 12항목, 제작 5단계, FAQ 7문항 포함.",
       "date": "2026-12-31",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "category": "case",
       "categoryLabel": "제작 케이스",
       "categoryEn": "Case Study",
@@ -83,15 +83,15 @@
       "cover": "https://acamstudio.co.kr/blog/acamstudio-2026-production-case-roundup/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/acamstudio-2026-production-case-roundup/",
       "path": "/blog/acamstudio-2026-production-case-roundup/",
-      "readingMinutes": 40
+      "readingMinutes": 37
     },
     {
       "slug": "dance-cover-live-vr-sports-video-case",
       "title": "댄스커버·라이브·360 VR·스포츠 영상 제작 사례 | 호리존 스튜디오에서 설원까지 — 움직임을 담는 12편",
-      "subtitle": "K-POP 댄스 커버 5편 · 라이브·뮤직비디오 2편 · 360 VR 1편 · 스포츠·레저 현장 4편 — 직접 확인한 유튜브 영상 12편(8개 클라이언트)의 러닝타임·구도·촬영 세팅",
-      "description": "에이캠스튜디오가 유튜브에서 직접 확인한 댄스커버·라이브·360 VR·스포츠·레저 영상 12편(8개 클라이언트)을 공개합니다. 호리존 스튜디오에서 찍은 IZ*ONE FIESTA·aespa savage·STAYC STEREOTYPE·BLACKPINK Lovesick Girls 키즈 커버댄스, 태백김치 아동모델 IU 라일락 댄스 커버, Suitz 12분 풀앨범 라이브, 도리토리 라이브 클립, 제주투브이알 360 VR, 제이스키 강사 프로모, 스페셜올림픽코리아 동계대회, 현대 N 페스티벌, IPC Sports Night까지 — 프레임레이트·180° 셔터·호리존 조명·360 VR 메타데이터·발주 체크리스트·FAQ를 정리했습니다.",
+      "subtitle": "K-POP 댄스 커버 5편 · 라이브·뮤직비디오 2편 · 360 VR 1편 · 스포츠·레저 현장 4편 — 제작 영상 12편(8개 클라이언트)의 러닝타임·구도·촬영 세팅",
+      "description": "에이캠스튜디오가 만든 댄스커버·라이브·360 VR·스포츠·레저 영상 12편(8개 클라이언트)을 소개합니다. 호리존 스튜디오에서 찍은 IZ*ONE FIESTA·aespa savage·STAYC STEREOTYPE·BLACKPINK Lovesick Girls 키즈 커버댄스, 태백김치 아동모델 IU 라일락 댄스 커버, Suitz 12분 풀앨범 라이브, 도리토리 라이브 클립, 제주투브이알 360 VR, 제이스키 강사 프로모, 스페셜올림픽코리아 동계대회, 현대 N 페스티벌, IPC Sports Night까지 — 프레임레이트·180° 셔터·호리존 조명·360 VR 메타데이터·발주 체크리스트·FAQ를 정리했습니다.",
       "date": "2026-12-30",
-      "updated": "2026-12-30",
+      "updated": "2027-01-01",
       "category": "case",
       "categoryLabel": "제작 케이스",
       "categoryEn": "Case Study",
@@ -116,7 +116,7 @@
       "cover": "https://acamstudio.co.kr/blog/dance-cover-live-vr-sports-video-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/dance-cover-live-vr-sports-video-case/",
       "path": "/blog/dance-cover-live-vr-sports-video-case/",
-      "readingMinutes": 44
+      "readingMinutes": 40
     },
     {
       "slug": "shortform-reels-production-guide-2026",
@@ -124,7 +124,7 @@
       "subtitle": "유튜브 쇼츠·인스타그램 릴스 최대 3분 · 9:16 세로 · 2026 콘텐츠 이용행태 조사 숏폼 이용률 62.1% · 시청 시간·전송(sends)·완독 — 12개 제작 사례로 보는 기획부터 배포까지",
       "description": "2026 콘텐츠 이용행태 조사 숏폼 이용률 62.1%를 포함해, 유튜브 쇼츠·인스타그램 릴스의 공식 규격(최대 3분, 세로 9:16)과 공개된 알고리즘 신호, 첫 3초 훅·촬영 7원칙·편집 자막·사운드·발주 체크리스트를 에이캠스튜디오 실제 제작 사례 12편과 함께 정리했습니다.",
       "date": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2027-01-01",
       "category": "trend",
       "categoryLabel": "트렌드 · 인사이트",
       "categoryEn": "Trend & Insight",
@@ -146,15 +146,15 @@
       "cover": "https://acamstudio.co.kr/blog/shortform-reels-production-guide-2026/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/shortform-reels-production-guide-2026/",
       "path": "/blog/shortform-reels-production-guide-2026/",
-      "readingMinutes": 38
+      "readingMinutes": 35
     },
     {
       "slug": "welfare-public-interest-video-case",
       "title": "복지·공익·기관 영상 제작 사례 | 한생명복지재단·밀알복지재단·안산희망재단 — 후원 캠페인부터 15분 다큐·아카이브까지 4형식",
-      "subtitle": "0:30 후원 캠페인 · 1:49~5:08 인터뷰·프로필 · 6:06~15:47 현장 다큐·아카이브 · 23:15~3:11:30 강연 기록 — 직접 확인한 유튜브 영상 28편(13개 클라이언트)의 러닝타임·구성과 제작 기준",
-      "description": "에이캠스튜디오가 확인한 복지·공익·기관 영상 28편(13개 클라이언트)을 공개합니다. 한생명복지재단 미혼한부모 후원 캠페인 0:30과 2년의 건축·선교 다큐 시리즈, 밀알복지재단 독고사 후원 캠페인, 안산희망재단 희망배달, 성호박물관 아카이브, 액터카메라·푸드어셈블·NASPA 인터뷰, 고려인너머·청년창업가협회 강연 기록, 제주투브이알 360VR까지 — 길이별 4형식과 제작 5단계, 발주 체크리스트, 촬영 동의·보호 체크리스트, FAQ를 정리했습니다.",
+      "subtitle": "0:30 후원 캠페인 · 1:49~5:08 인터뷰·프로필 · 6:06~15:47 현장 다큐·아카이브 · 23:15~3:11:30 강연 기록 — 제작 영상 28편(13개 클라이언트)의 러닝타임·구성과 제작 기준",
+      "description": "에이캠스튜디오가 만든 복지·공익·기관 영상 28편(13개 클라이언트)을 소개합니다. 한생명복지재단 미혼한부모 후원 캠페인 0:30과 2년의 건축·선교 다큐 시리즈, 밀알복지재단 독고사 후원 캠페인, 안산희망재단 희망배달, 성호박물관 아카이브, 액터카메라·푸드어셈블·NASPA 인터뷰, 고려인너머·청년창업가협회 강연 기록, 제주투브이알 360VR까지 — 길이별 4형식과 제작 5단계, 발주 체크리스트, 촬영 동의·보호 체크리스트, FAQ를 정리했습니다.",
       "date": "2026-12-28",
-      "updated": "2026-12-28",
+      "updated": "2027-01-01",
       "category": "case",
       "categoryLabel": "제작 케이스",
       "categoryEn": "Case Study",
@@ -176,15 +176,15 @@
       "cover": "https://acamstudio.co.kr/blog/welfare-public-interest-video-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/welfare-public-interest-video-case/",
       "path": "/blog/welfare-public-interest-video-case/",
-      "readingMinutes": 39
+      "readingMinutes": 37
     },
     {
       "slug": "product-branding-tvc-video-case",
       "title": "제품 브랜딩·TVC 영상 제작 사례 | 뷰티·식품·패션·리빙·펫 12곳 — 15초부터 3분까지 제품을 설명하는 법",
-      "subtitle": "15초 TVC · 30초 제품 광고 · 1~2분 브랜딩 · 2~3분 제품소개 — 직접 확인한 유튜브 영상 12편의 러닝타임·구성·제작 기록",
-      "description": "에이캠스튜디오가 제작한 제품 브랜딩·TVC·제품소개 영상 12편을 공개합니다. 0:15 더마샴푸 TVC부터 3:00 감각 발달 놀이 카드 소개까지 — 뷰티·식품·헬스·리빙·패션·펫·공간·키즈 12개 클라이언트의 유튜브 영상 제목·공개일·러닝타임과 길이별 4형식, 컷 설계, 제작 5단계, 발주 전 체크리스트, FAQ를 정리했습니다.",
+      "subtitle": "15초 TVC · 30초 제품 광고 · 1~2분 브랜딩 · 2~3분 제품소개 — 실제 제작 영상 12편의 러닝타임·구성·제작 기록",
+      "description": "에이캠스튜디오가 만든 제품 브랜딩·TVC·제품소개 영상 12편을 소개합니다. 0:15 더마샴푸 TVC부터 3:00 감각 발달 놀이 카드 소개까지 — 뷰티·식품·헬스·리빙·패션·펫·공간·키즈 12개 클라이언트의 영상 제목·공개일·러닝타임과 길이별 4형식, 컷 설계, 제작 5단계, 발주 전 체크리스트, FAQ를 정리했습니다.",
       "date": "2026-12-27",
-      "updated": "2026-12-27",
+      "updated": "2027-01-01",
       "category": "case",
       "categoryLabel": "제작 케이스",
       "categoryEn": "Case Study",
@@ -207,7 +207,7 @@
       "cover": "https://acamstudio.co.kr/blog/product-branding-tvc-video-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/product-branding-tvc-video-case/",
       "path": "/blog/product-branding-tvc-video-case/",
-      "readingMinutes": 33
+      "readingMinutes": 30
     },
     {
       "slug": "ai-video-vs-live-action-guide-2026",
@@ -215,7 +215,7 @@
       "subtitle": "2026년 AI 영상 트렌드와 소비자 신뢰 데이터로 정리한 장면별 판단 기준 · 하이브리드 제작 · 표시 규제 체크리스트",
       "description": "2026년 국내외 AI 영상 제작 데이터와 소비자 신뢰 조사, 인공지능기본법·공정위 가상인물 표시·YouTube AI 라벨까지 확인해 기업·기관 담당자가 '어떤 장면을 AI로, 어떤 장면을 실사로 찍을지' 판단하는 기준과 하이브리드 제작 흐름, 발주 전 체크리스트, FAQ를 정리했습니다.",
       "date": "2026-12-26",
-      "updated": "2026-12-26",
+      "updated": "2027-01-01",
       "category": "trend",
       "categoryLabel": "트렌드 · 인사이트",
       "categoryEn": "Trend & Insight",
@@ -238,7 +238,7 @@
       "cover": "https://acamstudio.co.kr/blog/ai-video-vs-live-action-guide-2026/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/ai-video-vs-live-action-guide-2026/",
       "path": "/blog/ai-video-vs-live-action-guide-2026/",
-      "readingMinutes": 46
+      "readingMinutes": 44
     },
     {
       "slug": "event-live-video-production-case",
@@ -246,7 +246,7 @@
       "subtitle": "기업·기관·지자체 담당자가 행사 전에 정할 것 — 현장 스케치·하이라이트·실시간 생중계의 차이와 발주 기준",
       "description": "스페셜올림픽코리아 전국동계대회·국제통합스포츠대회 5편, 2022 저널리즘 주간 3일 LIVE(한국언론진흥재단), 제103회 전국체육대회·제42회 전국장애인체육대회 성화봉송 생중계(울산광역시) 등 실제 제작 사례를 바탕으로 행사 스케치·하이라이트·생중계의 차이, 촬영·송출 준비, 발주 체크리스트와 FAQ를 정리했습니다.",
       "date": "2026-12-25",
-      "updated": "2026-12-25",
+      "updated": "2027-01-01",
       "category": "case",
       "categoryLabel": "제작 케이스",
       "categoryEn": "Case Study",
@@ -269,7 +269,7 @@
       "cover": "https://acamstudio.co.kr/blog/event-live-video-production-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/event-live-video-production-case/",
       "path": "/blog/event-live-video-production-case/",
-      "readingMinutes": 37
+      "readingMinutes": 34
     },
     {
       "slug": "brand-film-vs-ad-video-guide",
@@ -277,7 +277,7 @@
       "subtitle": "B2B·스타트업·기관 담당자가 발주 전에 정할 것 — 2026년 효능 연구·플랫폼 공식 기준",
       "description": "브랜드필름과 광고영상(퍼포먼스·캠페인)의 차이를 목적·KPI·길이·구성·채널·제작 방식으로 비교하고, Binet & Field 60:40, dentsu The Brand Reset 2026, Think with Google, Kantar, Google Ads 규격, LinkedIn B2B Institute 자료를 근거로 언제 무엇을 찍어야 하는지 판단 기준과 체크리스트, FAQ로 정리했습니다.",
       "date": "2026-12-24",
-      "updated": "2026-12-24",
+      "updated": "2027-01-01",
       "category": "trend",
       "categoryLabel": "트렌드 · 인사이트",
       "categoryEn": "Trend & Insight",
@@ -301,15 +301,15 @@
       "cover": "https://acamstudio.co.kr/blog/brand-film-vs-ad-video-guide/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/brand-film-vs-ad-video-guide/",
       "path": "/blog/brand-film-vs-ad-video-guide/",
-      "readingMinutes": 32
+      "readingMinutes": 31
     },
     {
       "slug": "ngo-social-enterprise-video-checklist",
       "title": "NGO·사회적기업 홍보영상 제작 | 사례로 보는 기획 체크리스트",
       "subtitle": "후원·인식개선·모집, 목적이 다르면 장면도 달라집니다 — 기아대책 네팔·이음·한생명복지재단 사례로 정리한 발주 전 기준",
-      "description": "NGO·사회적기업 홍보영상을 기획할 때 먼저 정해야 할 목적·주인공·동의·접근성·납품 채널을 (사)기아대책 네팔 긴급구호, (주)이음커뮤니티센터, (사)한생명복지재단 실제 제작 사례로 정리한 기획 체크리스트입니다.",
+      "description": "NGO·사회적기업 홍보영상을 기획할 때 먼저 정해야 할 목적·주인공·동의·접근성·납품 채널을 (사)기아대책 네팔 긴급구호, (주)이음커뮤니티센터, (사)한생명복지재단 실제 제작 사례로 풀어낸 기획 체크리스트입니다.",
       "date": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2027-01-01",
       "category": "trend",
       "categoryLabel": "트렌드 · 인사이트",
       "categoryEn": "Trend & Insight",
@@ -335,9 +335,9 @@
       "slug": "kangsters-wheely-x-rehab-brand-video-case",
       "title": "재활·휠체어 피트니스 브랜드 영상 제작 사례 | 캥스터즈 '휠리엑스' — 론칭 캠페인부터 e스포츠 대회까지 20편",
       "subtitle": "2021년 사전 챌린지 모집부터 2025년 전국 대회까지 — 한 제품의 5년을 3개 채널·20편으로 기록한 방법",
-      "description": "캥스터즈(주) 휠체어 전용 러닝머신 '휠리엑스(Wheely-X)'의 브랜드 영상 제작 기록. 2021년 홈트 챌린지 모집, 2022년 론칭 CF·의학 인터뷰·한양대 ERICA 공동연구 캠페인, 2023년 제품·앱 광고와 'Why we make wheely X'(6:15), 2024~2025년 e스포츠 대회·파리 패럴림픽·HCR 도쿄까지 20편의 유형별 문법과 발주 체크리스트, FAQ.",
+      "description": "캥스터즈(주) 휠체어 전용 러닝머신 '휠리엑스(Wheely-X)'의 브랜드 영상 제작 사례. 2021년 홈트 챌린지 모집, 2022년 론칭 CF·의학 인터뷰·한양대 ERICA 공동연구 캠페인, 2023년 제품·앱 광고와 'Why we make wheely X'(6:15), 2024~2025년 e스포츠 대회·파리 패럴림픽·HCR 도쿄까지 20편의 유형별 문법과 발주 체크리스트, FAQ.",
       "date": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2027-01-01",
       "category": "case",
       "categoryLabel": "제작 케이스",
       "categoryEn": "Case Study",
@@ -364,15 +364,15 @@
       "cover": "https://acamstudio.co.kr/blog/kangsters-wheely-x-rehab-brand-video-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/kangsters-wheely-x-rehab-brand-video-case/",
       "path": "/blog/kangsters-wheely-x-rehab-brand-video-case/",
-      "readingMinutes": 44
+      "readingMinutes": 43
     },
     {
       "slug": "corporate-pr-video-guide-2026",
       "title": "기업홍보영상 가이드 2026 | 목적별 유형·3분 구성·채널별 버전·발주 체크리스트",
-      "subtitle": "B2B·중소기업·기관 담당자가 발주 전에 확인할 것 — 2026년 조사·사례·법령 기준",
+      "subtitle": "B2B·중소기업·기관 담당자가 발주 전에 알아 두면 좋은 것 — 2026년 조사·사례·법령 기준",
       "description": "2026년 기업홍보영상의 변화와 기획·구성 방법을 목적별 유형 비교, 3분 표준 구성표, 채널별 규격·버전 매트릭스, 길이별 시청 데이터, AI 활용·표시 의무, 발주 전 체크리스트, FAQ로 정리했습니다.",
       "date": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2027-01-01",
       "category": "trend",
       "categoryLabel": "트렌드 · 인사이트",
       "categoryEn": "Trend & Insight",
@@ -396,15 +396,15 @@
       "cover": "https://acamstudio.co.kr/blog/corporate-pr-video-guide-2026/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/corporate-pr-video-guide-2026/",
       "path": "/blog/corporate-pr-video-guide-2026/",
-      "readingMinutes": 35
+      "readingMinutes": 34
     },
     {
       "slug": "neca-health-info-motion-graphics-case",
       "title": "보건의료 공공정보 영상 제작 사례 | 한국보건의료연구원(NECA) 모션그래픽 3편·기관 홍보 콘텐츠 2편",
       "subtitle": "비타민C 정맥주사·쏘팔메토·성장호르몬 주사 — 3분에 담은 '근거'와 '전문가 상담'",
-      "description": "한국보건의료연구원(NECA)의 대국민 건강정보 모션그래픽 3편과 기관 홍보 콘텐츠 2편을 만든 제작 기록. 비타민C 정맥주사·쏘팔메토·성장호르몬 주사의 근거와 한계를 3분 영상으로 정리하는 5칸 구조, 신입사원 1인칭 브이로그 형식의 기관 홍보, 공공기관 발주 체크리스트까지.",
+      "description": "한국보건의료연구원(NECA)의 대국민 건강정보 모션그래픽 3편과 기관 홍보 콘텐츠 2편을 만든 제작 사례. 비타민C 정맥주사·쏘팔메토·성장호르몬 주사의 근거와 한계를 3분 영상으로 정리하는 5칸 구조, 신입사원 1인칭 브이로그 형식의 기관 홍보, 공공기관 발주 체크리스트까지 담았습니다.",
       "date": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2027-01-01",
       "category": "case",
       "categoryLabel": "제작 케이스",
       "categoryEn": "Case Study",
@@ -428,15 +428,15 @@
       "cover": "https://acamstudio.co.kr/blog/neca-health-info-motion-graphics-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/neca-health-info-motion-graphics-case/",
       "path": "/blog/neca-health-info-motion-graphics-case/",
-      "readingMinutes": 26
+      "readingMinutes": 24
     },
     {
       "slug": "acat-barrier-free-travel-video-case",
       "title": "무장애여행 영상 제작 사례 | 에이캣(ACAT) 시리즈 35편 — 휠체어로 다닌 수원화성·남이섬·별빛정원우주",
-      "subtitle": "본편 24편 · 하이라이트 5편 · 360 VR 4편 — 현장에서 확인한 접근성과 그 한계까지",
-      "description": "휠체어 사용자와 전국 30여 곳을 직접 다니며 만든 무장애여행 콘텐츠 '에이캣(ACAT)' 시리즈 35편의 제작 기록. 수원화성·별빛정원우주·남이섬·DMZ 곤돌라에서 확인한 동선·경사로 정보를 영상으로 남기는 법, 본편·하이라이트·360 VR 확장과 관광지 담당자 체크리스트까지.",
+      "subtitle": "본편 24편 · 하이라이트 5편 · 360 VR 4편 — 현장에서 담은 접근성과 그 한계까지",
+      "description": "휠체어 사용자와 전국 30여 곳을 직접 다니며 만든 무장애여행 콘텐츠 '에이캣(ACAT)' 시리즈 35편의 제작 기록. 수원화성·별빛정원우주·남이섬·DMZ 곤돌라에서 확인한 동선·경사로 정보를 영상으로 남기는 법, 본편·하이라이트·360 VR 확장과 관광지 담당자 체크리스트까지 담았습니다.",
       "date": "2026-12-20",
-      "updated": "2026-12-20",
+      "updated": "2027-01-01",
       "category": "case",
       "categoryLabel": "제작 케이스",
       "categoryEn": "Case Study",
@@ -461,7 +461,7 @@
       "cover": "https://acamstudio.co.kr/blog/acat-barrier-free-travel-video-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/acat-barrier-free-travel-video-case/",
       "path": "/blog/acat-barrier-free-travel-video-case/",
-      "readingMinutes": 20
+      "readingMinutes": 19
     },
     {
       "slug": "barrier-free-video-accessibility-guide",
@@ -469,7 +469,7 @@
       "subtitle": "장애인차별금지법 제21조부터 방송법·OTT 고시, KWCAG·WCAG 2.2까지",
       "description": "자막·한국수어·화면해설이 왜 선택이 아니라 기준이 되었는지, 장애인차별금지법 제21조와 방송법·장애인방송 고시, KWCAG 2.2·WCAG 2.2, 2025년 등록장애인 통계, 2026년 대법원 판결로 정리하고, 공공기관·기업·NGO가 영상을 발주할 때 쓸 실무 체크리스트와 유튜브·숏폼 자막 팁을 담았습니다.",
       "date": "2026-12-19",
-      "updated": "2026-12-19",
+      "updated": "2027-01-01",
       "category": "trend",
       "categoryLabel": "트렌드 · 인사이트",
       "categoryEn": "Trend & Insight",
@@ -500,9 +500,9 @@
       "slug": "video-production-cost-and-timeline-guide",
       "title": "영상제작 비용·기간 가이드 | 견적이 달라지는 7가지 기준",
       "subtitle": "금액표보다 먼저 봐야 할 것 — 범위·촬영일수·편집·활용 채널",
-      "description": "영상제작 비용과 기간이 왜 업체마다 다른지, 견적을 결정하는 7가지 기준과 제작 단계별 소요 기간, 문의 전에 준비하면 견적이 빨라지는 체크리스트를 에이캠스튜디오 실제 제작 기준으로 정리했습니다.",
+      "description": "영상제작 비용과 기간이 왜 업체마다 다른지, 견적을 결정하는 7가지 기준과 제작 단계별 소요 기간, 문의 전에 준비하면 견적이 빨라지는 체크리스트를 에이캠스튜디오의 실제 제작 기준으로 정리했습니다.",
       "date": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2027-01-01",
       "category": "trend",
       "categoryLabel": "트렌드 · 인사이트",
       "categoryEn": "Trend & Insight",
@@ -519,15 +519,15 @@
       "cover": "https://acamstudio.co.kr/blog/3d-product-video-case/images/cover.jpg",
       "url": "https://acamstudio.co.kr/blog/video-production-cost-and-timeline-guide/",
       "path": "/blog/video-production-cost-and-timeline-guide/",
-      "readingMinutes": 3
+      "readingMinutes": 4
     },
     {
       "slug": "suwon-video-production-company-guide",
       "title": "수원 영상제작 업체 고르는 기준 | 포트폴리오보다 먼저 볼 6가지",
       "subtitle": "수원·안산·수도권에서 영상 제작사를 고를 때 실패하지 않는 법",
-      "description": "수원 영상제작 업체를 고를 때 포트폴리오 영상미보다 먼저 확인해야 할 6가지 기준 — 기획력, 현장 대응, 채널 이해, 배리어프리·공공 프로젝트 경험, 수정·납품 체계, 문의 응대 속도를 정리했습니다.",
+      "description": "수원 영상제작 업체를 고를 때 화려한 포트폴리오보다 먼저 확인하면 좋은 6가지 — 기획력, 현장 대응, 채널 이해, 배리어프리·공공 프로젝트 경험, 수정·납품 체계, 문의 응대 속도를 담당자 눈높이에서 정리했습니다.",
       "date": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2027-01-01",
       "category": "trend",
       "categoryLabel": "트렌드 · 인사이트",
       "categoryEn": "Trend & Insight",
@@ -544,15 +544,15 @@
       "cover": "https://acamstudio.co.kr/assets/img/hero/hero-2.jpg",
       "url": "https://acamstudio.co.kr/blog/suwon-video-production-company-guide/",
       "path": "/blog/suwon-video-production-company-guide/",
-      "readingMinutes": 3
+      "readingMinutes": 4
     },
     {
       "slug": "3d-product-video-case",
       "title": "3D 제품·기업홍보영상 제작 | 실물로 설명이 안 되는 기술을 화면으로",
       "subtitle": "콘스탄텍 피드체크 · 정우정밀 기업홍보영상 · 에어패스 시설영상 사례",
-      "description": "사료빈 내부, 밸브 단면, 설치 현장처럼 카메라로 담을 수 없는 것을 3D로 만들고 실사와 합성한 기록. 콘스탄텍 피드체크 3D 제품 영상과 정우정밀·에어패스 기업홍보영상 제작 사례를 제작 순서와 스펙 카드, 견적 기준까지 정리했습니다.",
+      "description": "사료빈 내부, 밸브 단면, 설치 현장처럼 카메라로 담을 수 없는 것을 3D로 만들고 실사와 합성한 사례. 콘스탄텍 피드체크 3D 제품 영상과 정우정밀·에어패스 기업홍보영상 제작 과정, 스펙 카드, 견적 기준을 정리했습니다.",
       "date": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2027-01-01",
       "category": "case",
       "categoryLabel": "제작 케이스",
       "categoryEn": "Case Study",
@@ -586,7 +586,7 @@
       "subtitle": "무너진 건물과 진흙 한가운데서, 카메라를 수혜자의 눈높이에 두는 일",
       "description": "2026년 10월 네팔 긴급구호 현장에서 (사)기아대책과 함께 촬영한 NGO 캠페인 영상 제작기. 작은 팀으로 움직이는 해외촬영 방식, 수혜자를 이야기의 주인으로 세우는 인터뷰 규칙, 기부 전환을 위한 채널 확장까지 실제 사례로 정리했습니다.",
       "date": "2026-12-16",
-      "updated": "2026-12-18",
+      "updated": "2027-01-01",
       "category": "case",
       "categoryLabel": "제작 케이스",
       "categoryEn": "Case Study",
@@ -611,9 +611,9 @@
       "slug": "eum-barrier-free-case",
       "title": "배리어프리·사회적기업 홍보영상 제작 사례 | (주)이음커뮤니티센터 영상 4편·홈페이지·교재를 한 팀에서",
       "subtitle": "강사 4인 인터뷰 · 공식 홈페이지 · 교재까지, 한 번의 취재로",
-      "description": "장애인식개선 교육기업 (주)이음커뮤니티센터의 강사 소개 영상 4편과 홈페이지, 교재 디자인을 한 팀에서 만든 기록. 배리어프리 촬영 규칙(당사자 인터뷰·최소 자막·카메라 높이)과 견적·일정·촬영 전 체크포인트를 실제 사례로 정리했습니다.",
+      "description": "장애인식개선 교육기업 (주)이음커뮤니티센터의 강사 소개 영상 4편과 홈페이지, 교재 디자인을 한 팀에서 만든 사례. 배리어프리 촬영 원칙(당사자 인터뷰·최소 자막·카메라 높이)과 일정·견적을 정할 때 도움이 되는 포인트를 담았습니다.",
       "date": "2026-12-16",
-      "updated": "2026-12-18",
+      "updated": "2027-01-01",
       "category": "case",
       "categoryLabel": "제작 케이스",
       "categoryEn": "Case Study",
