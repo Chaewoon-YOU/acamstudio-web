@@ -1,6 +1,6 @@
 {
   "_readme": "scripts/build_blog.py 가 자동 생성합니다. 직접 수정하지 말고 content/blog/<slug>/index.md 를 고치세요.",
-  "generated": "2026-12-31T08:14:31+09:00",
+  "generated": "2027-01-01T08:26:39+09:00",
   "baseUrl": "https://acamstudio.co.kr",
   "blogUrl": "https://acamstudio.co.kr/blog/",
   "rss": "https://acamstudio.co.kr/rss.xml",
@@ -19,11 +19,40 @@
       "en": "Case Study",
       "description": "에이캠스튜디오가 실제로 만든 영상·웹·디자인 프로젝트의 제작 기록. 기획 의도, 촬영·제작 과정, 결과와 배운 점을 그대로 남깁니다.",
       "url": "https://acamstudio.co.kr/blog/category/case/",
-      "count": 11
+      "count": 12
     }
   ],
-  "total": 19,
+  "total": 20,
   "posts": [
+    {
+      "slug": "thailand-volunteer-mission-documentary-video-case",
+      "title": "해외 봉사·선교 다큐 영상 제작 사례 | 태국 치앙라이·상클라부리 태양열가로등 3년 9편 — 선교일기 시즌2·3의 기록",
+      "subtitle": "2024년 치앙라이 & 방콕 9일 · 2025년 미얀마 국경 상클라부리 46명 청년 봉사단 · 2026년 치앙라이 산족마을 점등식 — 유튜브에서 2027-01-01 직접 확인한 9편의 공개일·러닝타임·구성과 해외 촬영 체크리스트 12항목",
+      "description": "에이캠스튜디오가 한생명복지재단 유튜브 채널에서 확인한 태국 태양열가로등 프로젝트 3년 9편(2024~2026)의 제작 사례입니다. 치앙라이·방콕(10:03), 상클라부리 카렌족 3개 마을(46명·5편 47:25), 치앙라이 산족마을 점등식(3편 37:12)의 공개일·러닝타임·구성을 표로 정리하고, 시리즈 설계 5원칙, 해외 촬영 준비 체크리스트 12항목, 제작 5단계, FAQ 7문항을 담았습니다.",
+      "date": "2027-01-01",
+      "updated": "2027-01-01",
+      "category": "case",
+      "categoryLabel": "제작 케이스",
+      "categoryEn": "Case Study",
+      "tags": [
+        "해외 촬영",
+        "해외 봉사 영상",
+        "선교 영상 제작",
+        "다큐멘터리 제작",
+        "태국 촬영",
+        "NGO 영상",
+        "비영리단체 영상",
+        "봉사단 영상",
+        "시리즈 영상",
+        "유튜브 영상",
+        "수원 영상제작",
+        "에이캠스튜디오"
+      ],
+      "cover": "https://acamstudio.co.kr/blog/thailand-volunteer-mission-documentary-video-case/images/cover.jpg",
+      "url": "https://acamstudio.co.kr/blog/thailand-volunteer-mission-documentary-video-case/",
+      "path": "/blog/thailand-volunteer-mission-documentary-video-case/",
+      "readingMinutes": 27
+    },
     {
       "slug": "acamstudio-2026-production-case-roundup",
       "title": "에이캠스튜디오 2026 제작 사례 총정리 | 258건 포트폴리오를 9개 분야로 — 분야별 대표 사례 12선과 아티클 18편",
